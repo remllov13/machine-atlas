@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-11-27",
+  "as_of_date": "2026-11-29",
   "chains": [
     "AI stack",
     "Money",
@@ -36,7 +36,8 @@
     "parcel-carriers",
     "email-infrastructure",
     "contractor-payroll",
-    "fraud-prevention"
+    "fraud-prevention",
+    "ad-tech"
   ],
   "roads": [
     {
@@ -266,6 +267,18 @@
       "to": "e-commerce-platforms",
       "what": "Fraud decisioning that online stores plug in to accept payments without absorbing chargeback losses",
       "basis": "industry structure (Signifyd, Riskified and peers integrate directly with Shopify, Adobe Commerce and other platforms)"
+    },
+    {
+      "from": "ad-tech",
+      "to": "digital-advertising",
+      "what": "The DSP/SSP/exchange software that automates the buying and selling of the ad inventory the ad market runs on",
+      "basis": "industry structure (programmatic ads trade through DSPs, exchanges and SSPs; The Trade Desk, Magnite and PubMatic power the open-web and CTV marketplace)"
+    },
+    {
+      "from": "cloud",
+      "to": "ad-tech",
+      "what": "Compute, storage and low-latency infrastructure to run billions of real-time auctions a day",
+      "basis": "industry structure (ad-tech platforms run real-time bidding on cloud infrastructure)"
     }
   ],
   "locked": [
@@ -372,14 +385,6 @@
       "naics": "518210",
       "rel": "supplier",
       "target": "video-platforms"
-    },
-    {
-      "id": "ad-tech",
-      "name": "Ad tech (DSPs, SSPs, exchanges)",
-      "chain": "Media",
-      "naics": "541890",
-      "rel": "supplier",
-      "target": "digital-advertising"
     },
     {
       "id": "ad-measurement",
@@ -492,6 +497,22 @@
       "naics": "561611",
       "rel": "supplier",
       "target": "contractor-payroll"
+    },
+    {
+      "id": "identity-resolution",
+      "name": "Identity resolution & data clean rooms",
+      "chain": "Media",
+      "naics": "518210",
+      "rel": "supplier",
+      "target": "ad-tech"
+    },
+    {
+      "id": "retail-media-networks",
+      "name": "Retail media networks",
+      "chain": "Media",
+      "naics": "541810",
+      "rel": "customer",
+      "target": "ad-tech"
     }
   ],
   "focus": {

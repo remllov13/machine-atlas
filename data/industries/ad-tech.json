@@ -1,0 +1,129 @@
+{
+  "id": "ad-tech",
+  "name": "Ad tech (DSPs, SSPs & exchanges)",
+  "chain": "Media",
+  "stage": 2,
+  "naics": {
+    "code": "541890",
+    "title": "Other Services Related to Advertising"
+  },
+  "one_line": "The software plumbing that buys and sells ads automatically. Buyers bid through demand-side platforms into publishers' supply-side platforms and exchanges, and each middleman takes a cut of the trade.",
+  "sells": "Real-time auction software and services: demand-side platforms (DSPs) for advertisers, and supply-side platforms (SSPs) and ad exchanges for publishers",
+  "customers": "Advertisers and agencies on the buy side; website, app, and streaming/CTV publishers on the sell side",
+  "suppliers": "Cloud compute and bandwidth, audience and identity data, ad measurement and verification, and the content and platforms that supply ad inventory",
+  "revenue": {
+    "value_usd": 35000000000.0,
+    "display": "~$35B",
+    "metric": "ad-tech platform revenue: Google's ad network (~$30B) plus the main independent platforms (~$5B net)",
+    "period": "FY2024 (Google) / FY2025 (independents)",
+    "basis": "industry (mixed sources, approximate)",
+    "confidence": "low",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+    "note": "No clean single-source total exists. The figure sums Google Network revenue (~$30.4B FY2024, the closest disclosed proxy for Google's ad-tech stack) and the combined net revenue of the main public independents (The Trade Desk, Criteo, Magnite, PubMatic ~$5B net/ex-TAC FY2025); private players and Amazon's in-house DSP add more. These tools route far larger throughput: US programmatic ad spend was near $180B in 2025 (eMarketer, https://www.emarketer.com/content/programmatic-ad-spending-set-reach-nearly-180-billion-by-2025). The ISBA/PwC programmatic supply-chain study found publishers receive only about half of advertiser spend, the rest absorbed by this ad-tech chain (https://www.isba.org.uk/system/files/media/documents/2020-12/executive-summary-programmatic-supply-chain-transparency-study.pdf).",
+    "as_of_date": "2026-11-29"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "Google is the dominant ad-tech company: a federal court ruled in 2025 that it illegally monopolizes both the publisher ad-server and the ad-exchange markets. In September 2026 the judge ordered interoperability changes but stopped short of forcing a breakup. Independents compete around it - The Trade Desk on the buy side, Magnite and PubMatic on the sell side.",
+    "hhi": null,
+    "hhi_note": "No comparable market-share series exists. The firms report revenue on different bases (gross vs net of traffic-acquisition cost) and sit on opposite sides of the trade (buyers' DSPs vs publishers' SSPs), and Google does not break out its ad-tech revenue, so an honest HHI can't be computed."
+  },
+  "econ": "Every programmatic ad passes through a chain of middlemen - a demand-side platform for the advertiser, an exchange, and a supply-side platform for the publisher - and each one takes a fee. Because these markups stack on top of each other (what economists call double marginalization), a large share of the advertiser's budget is absorbed before it reaches the publisher, which is why big advertisers keep pushing to shorten the chain and buy inventory more directly.",
+  "companies": [
+    {
+      "name": "Google (Alphabet)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 30360000000.0,
+      "revenue_display": "~$30.4B Google Network (FY2024)",
+      "rank": 1,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+      "as_of_date": "2026-11-29",
+      "teardown": null,
+      "note": "The dominant ad-tech stack across buy and sell sides. A 2025 federal ruling found Google illegally monopolizes the publisher ad-server and ad-exchange markets; in Sept 2026 the judge ordered interoperability changes but no forced breakup. Google Network revenue bundles more than pure ad tech and is not comparable to the pure-plays.",
+      "products": [
+        "Google Ad Manager (DFP)",
+        "AdX (ad exchange)",
+        "Display & Video 360 (DSP)",
+        "AdSense / AdMob"
+      ]
+    },
+    {
+      "name": "The Trade Desk",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 2896284000.0,
+      "revenue_display": "$2.9B revenue 2025 ($13.4B gross spend)",
+      "rank": 2,
+      "source_url": "https://www.businesswire.com/news/home/20260225420796/en/The-Trade-Desk-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results",
+      "as_of_date": "2026-11-29",
+      "teardown": null,
+      "note": "The largest independent demand-side platform; buys ad inventory on behalf of advertisers and owns no media, so it is the main independent alternative to the walled gardens. Revenue grew ~18% in 2025.",
+      "products": [
+        "DSP (programmatic buying)",
+        "Kokai (AI buying)",
+        "UID2 (identity)",
+        "OpenPath"
+      ]
+    },
+    {
+      "name": "Criteo",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 1944901000.0,
+      "revenue_display": "$1.9B revenue / $1.2B ex-TAC 2025",
+      "rank": 3,
+      "source_url": "https://criteo.investorroom.com/2026-02-11-CRITEO-REPORTS-FOURTH-QUARTER-2025-RESULTS",
+      "as_of_date": "2026-11-29",
+      "teardown": null,
+      "note": "Pivoted from web retargeting to commerce and retail media. Reported 'revenue' includes media cost; Contribution ex-TAC (~$1.2B) is the comparable net figure.",
+      "products": [
+        "Commerce Max (retail media DSP)",
+        "Retail Media network",
+        "Commerce Grid (SSP)",
+        "Retargeting"
+      ]
+    },
+    {
+      "name": "Magnite",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 713953000.0,
+      "revenue_display": "$714M revenue / $670M ex-TAC 2025",
+      "rank": 4,
+      "source_url": "https://www.stocktitan.net/news/MGNI/magnite-reports-fourth-quarter-and-full-year-2025-165ombydt4na.html",
+      "as_of_date": "2026-11-29",
+      "teardown": null,
+      "note": "The largest independent supply-side platform, strongest in connected-TV (CTV). Sells inventory for publishers and streamers. Contribution ex-TAC (~$670M) is the net figure.",
+      "products": [
+        "Magnite Streaming (CTV SSP)",
+        "SpringServe (ad serving)",
+        "Demand Manager",
+        "ClearLine"
+      ]
+    },
+    {
+      "name": "PubMatic",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 282926000.0,
+      "revenue_display": "$283M revenue 2025",
+      "rank": 5,
+      "source_url": "https://www.businesswire.com/news/home/20260225924949/en/PubMatic-Announces-Fourth-Quarter-and-Fiscal-Year-Ended-2025-Financial-Results",
+      "as_of_date": "2026-11-29",
+      "teardown": null,
+      "note": "Independent SSP that owns its own infrastructure. Revenue dipped ~3% in 2025.",
+      "products": [
+        "Sell-side platform (SSP)",
+        "Activate (supply-path for buyers)",
+        "Convert (commerce media)",
+        "Connect (data)"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-11-29",
+  "rank_basis": "2025 revenue; Google shown by its Google Network segment (FY2024), a bundled proxy that is not comparable to the independents' figures",
+  "rank_short": "revenue",
+  "products_note": "Flagship products as of Nov 2026, checked against each company's site and 2025-2026 earnings coverage. Shares are left null: the firms report revenue on different bases and sit on different sides of the programmatic trade, and Google does not disclose its ad-tech revenue, so no honest single-source market-share series exists. Beyond those listed, a fragmented tail (Amazon's in-house DSP, Index Exchange, OpenX, Microsoft/Xandr, and mobile monetizers like AppLovin and Google AdMob) splits the rest."
+}
