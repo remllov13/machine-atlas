@@ -37,7 +37,8 @@
     "email-infrastructure",
     "contractor-payroll",
     "fraud-prevention",
-    "ad-tech"
+    "ad-tech",
+    "retail-media-networks"
   ],
   "roads": [
     {
@@ -279,6 +280,18 @@
       "to": "ad-tech",
       "what": "Compute, storage and low-latency infrastructure to run billions of real-time auctions a day",
       "basis": "industry structure (ad-tech platforms run real-time bidding on cloud infrastructure)"
+    },
+    {
+      "from": "ad-tech",
+      "to": "retail-media-networks",
+      "what": "The DSP/SSP and auction software retailers run their ad networks on (e.g. Walmart's DSP built on The Trade Desk)",
+      "basis": "industry structure (retail media networks license or partner on ad-tech; Walmart Connect's DSP is built on The Trade Desk, 2024-2026 coverage)"
+    },
+    {
+      "from": "cloud",
+      "to": "retail-media-networks",
+      "what": "Compute, storage and low-latency infrastructure to run real-time ad auctions and serve ads against shopper data",
+      "basis": "industry structure (retail media runs real-time bidding and ad serving on cloud infrastructure)"
     }
   ],
   "locked": [
@@ -507,12 +520,12 @@
       "target": "ad-tech"
     },
     {
-      "id": "retail-media-networks",
-      "name": "Retail media networks",
+      "id": "retail-media-tech",
+      "name": "Commerce media platforms (retail-media tech)",
       "chain": "Media",
-      "naics": "541810",
-      "rel": "customer",
-      "target": "ad-tech"
+      "naics": "513210",
+      "rel": "supplier",
+      "target": "retail-media-networks"
     }
   ],
   "focus": {

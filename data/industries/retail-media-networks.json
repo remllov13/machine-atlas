@@ -1,0 +1,121 @@
+{
+  "id": "retail-media-networks",
+  "name": "Retail media networks",
+  "chain": "Media",
+  "stage": 3,
+  "naics": {
+    "code": "516210",
+    "title": "Media Streaming Distribution Services, Social Networks, and Other Media Networks"
+  },
+  "one_line": "Retailers sell ads against their own shoppers and purchase data. The checkout line becomes an ad network.",
+  "sells": "Ad placements on the retailer's sites, apps, stores and off-site/CTV inventory - sponsored search, display and video - sold against first-party shopper and purchase data",
+  "customers": "Brands and sellers that want to reach shoppers: consumer-goods makers (CPG) and the retailer's own marketplace sellers",
+  "suppliers": "Cloud compute, ad-tech (DSP/SSP software), first-party shopper data, CTV and off-site ad inventory",
+  "revenue": {
+    "value_usd": 74400000000.0,
+    "display": "~$74B/yr (US)",
+    "metric": "US retail media ad spending",
+    "period": "2026 (forecast)",
+    "basis": "industry (US, national)",
+    "confidence": "high",
+    "source_url": "https://www.emarketer.com/content/faq-on-retail-media-networks-how-marketers-should-allocate-budgets-2026",
+    "note": "EMARKETER August 2026 forecast, US only; up 22.6% year over year. The 2027 forecast is $88.34B. A global figure is larger but was not in the source checked.",
+    "as_of_date": "2026-11-30"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "Amazon Ads takes about four of every five US retail media dollars; Walmart is a distant second and everyone else fights over a thin remainder.",
+    "hhi_note": "Sum of squared shares of the three networks with published US shares (Amazon, Walmart, Target; EMARKETER 2026). It omits the long tail of smaller networks, so it is a slight lower bound - but Amazon's share alone puts it near 6,300.",
+    "hhi": 6388
+  },
+  "econ": "Economies of scope and first-party data. A retailer already has the shoppers and their purchase histories from its core business, so selling ads against them adds almost no cost and carries very high margins; and because the retailer sees the actual sale, it can prove an ad caused a purchase (closed-loop attribution) in a way rivals without the data cannot, which is why the retailer with the most shoppers keeps pulling away.",
+  "companies": [
+    {
+      "name": "Amazon Ads",
+      "share_pct": 79.4,
+      "share_basis": "share of US retail media ad spending, 2026 (EMARKETER)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.emarketer.com/content/faq-on-retail-media-networks-how-marketers-should-allocate-budgets-2026",
+      "as_of_date": "2026-11-30",
+      "teardown": null,
+      "products": [
+        "Sponsored Products",
+        "Sponsored Brands",
+        "Amazon DSP",
+        "Prime Video ads"
+      ]
+    },
+    {
+      "name": "Walmart Connect",
+      "share_pct": 9.0,
+      "share_basis": "share of US retail media ad spending, 2026 (EMARKETER)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.emarketer.com/content/faq-on-retail-media-networks-how-marketers-should-allocate-budgets-2026",
+      "as_of_date": "2026-11-30",
+      "teardown": null,
+      "note": "Expanding off-site and into CTV through its Vizio acquisition.",
+      "products": [
+        "Sponsored Products",
+        "Walmart DSP",
+        "Vizio CTV ads",
+        "Off-site display"
+      ]
+    },
+    {
+      "name": "Target Roundel",
+      "share_pct": 1.5,
+      "share_basis": "share of US retail media ad spending, 2026 (EMARKETER)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.emarketer.com/content/faq-on-retail-media-networks-how-marketers-should-allocate-budgets-2026",
+      "as_of_date": "2026-11-30",
+      "teardown": null,
+      "products": [
+        "Roundel sponsored product ads",
+        "Off-site programmatic display",
+        "In-store media"
+      ]
+    },
+    {
+      "name": "Instacart Ads",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": ">$1.2B US ad revenue, 2026 (EMARKETER)",
+      "rank": null,
+      "source_url": "https://www.emarketer.com/content/faq-on-retail-media-networks-how-marketers-should-allocate-budgets-2026",
+      "as_of_date": "2026-11-30",
+      "teardown": null,
+      "note": "Also runs Carrot Ads, the retail-media engine behind many grocers' own ad networks.",
+      "products": [
+        "Sponsored Products",
+        "Carrot Ads",
+        "Display ads"
+      ]
+    },
+    {
+      "name": "DoorDash Ads",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": ">$1.2B US ad revenue, 2026 (EMARKETER)",
+      "rank": null,
+      "source_url": "https://www.emarketer.com/content/faq-on-retail-media-networks-how-marketers-should-allocate-budgets-2026",
+      "as_of_date": "2026-11-30",
+      "teardown": null,
+      "products": [
+        "Sponsored Listings",
+        "Sponsored Brand",
+        "Display ads"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-11-30",
+  "products_note": "Flagship ad products as of Nov 2026, checked against each network's advertising site and 2026 trade coverage (Walmart Connect/Vizio NewFronts, Instacart Carrot Ads, DoorDash advertising). Shares and revenues are EMARKETER's August 2026 US forecast; Instacart and DoorDash have no published percentage share, so share_pct is left null and the 'All others' block carries the remainder."
+}
