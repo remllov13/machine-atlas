@@ -1,0 +1,85 @@
+{
+  "id": "music-publishing",
+  "name": "Music publishing & royalties",
+  "chain": "Media",
+  "stage": 1,
+  "naics": {
+    "code": "512230",
+    "title": "Music Publishers"
+  },
+  "one_line": "Owns and licenses the songs themselves - the compositions behind every recording - and collects a royalty each time one is streamed, performed, broadcast or covered.",
+  "sells": "Licenses to use musical compositions (the underlying songs, not the recordings): mechanical, performance, synchronisation and digital royalties, collected and paid out to songwriters and publishers",
+  "customers": "Streaming and video services, radio and TV, film/TV/advertising (sync), live venues and anyone who reproduces or performs a song - mostly reached through collecting societies",
+  "suppliers": "Songwriters and composers (who assign or license their copyrights) and the collecting societies / performance-rights organisations that track usage and collect the money",
+  "revenue": {
+    "value_usd": 11000000000.0,
+    "display": "~$11B/yr",
+    "metric": "global music publishing revenue (net publisher revenue)",
+    "period": "2024",
+    "basis": "industry (derived)",
+    "confidence": "medium",
+    "source_url": "https://www.musicbusinessworldwide.com/indie-music-publishers-saw-revenues-grow-5-1-to-2-9bn-in-2024-impf/",
+    "note": "No single authoritative music-only global publishing total is published. Derived from IMPF's figure that independent publishers (excluding BMG and Kobalt) collected EUR2.7B / $2.9B in 2024, holding 26.3% of global music-publisher revenue (the three majors 60.6%); $2.9B / 0.263 implies a market of about $11B. For scale, CISAC separately collected $13.6B of songwriter-and-publisher royalties across all repertoire in 2024 (music the large majority), a broader measure that also includes songwriters' performance royalties collected directly by societies.",
+    "as_of_date": "2026-12-01"
+  },
+  "structure": {
+    "type": "Oligopoly",
+    "why": "Three major publishers - Sony Music Publishing, Universal (UMPG) and Warner Chappell - take about 62% of global publishing revenue, with Sony and UMPG almost level at the top. The rest is a fragmented independent tail; its largest members, BMG and Kobalt, each hold more than 5% but are not broken out with a comparable published share.",
+    "hhi_note": "HHI from the three majors' shares only (SMP 25.9, UMPG 23.6, WCM 12.2). The ~38% independent remainder (BMG, Kobalt, Concord and a long tail) has no comparable published single-firm shares, so this is a lower bound.",
+    "hhi": 1377
+  },
+  "econ": "Music publishing earns a royalty every time a song is streamed, performed, broadcast or covered. Once a song is written, each extra use costs the copyright owner almost nothing, so the business is economic rent on intellectual property: a deep back catalog is a long-lived, annuity-like asset, which is why owning the biggest catalogs is the moat and why they change hands at high multiples.",
+  "companies": [
+    {
+      "name": "Sony Music Publishing",
+      "share_pct": 25.9,
+      "share_basis": "share of the global music publishing market, 2025 (Music & Copyright / Omdia annual survey)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://musicandcopyright.wordpress.com/2026/04/27/annual-market-share-survey-reveals-the-recorded-music-and-music-publishing-winners-and-losers/",
+      "as_of_date": "2026-12-01",
+      "teardown": null,
+      "products": [
+        "EMI Music Publishing catalog",
+        "Extreme Music (production music)"
+      ],
+      "note": "The world's largest music publisher; Music & Copyright reports its share rose to 25.9% from 25.2%."
+    },
+    {
+      "name": "Universal Music Publishing Group (UMPG)",
+      "share_pct": 23.6,
+      "share_basis": "share of the global music publishing market, 2025 (Music & Copyright / Omdia annual survey)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://musicandcopyright.wordpress.com/2026/04/27/annual-market-share-survey-reveals-the-recorded-music-and-music-publishing-winners-and-losers/",
+      "as_of_date": "2026-12-01",
+      "teardown": null,
+      "products": [
+        "UMPG songwriter roster",
+        "Universal Production Music"
+      ],
+      "note": "Music & Copyright reports UMPG's share at a record 23.6%, up from 23.2%, just behind Sony."
+    },
+    {
+      "name": "Warner Chappell Music (WCM)",
+      "share_pct": 12.2,
+      "share_basis": "share of the global music publishing market, 2025 (Music & Copyright / Omdia annual survey)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://musicandcopyright.wordpress.com/2026/04/27/annual-market-share-survey-reveals-the-recorded-music-and-music-publishing-winners-and-losers/",
+      "as_of_date": "2026-12-01",
+      "teardown": null,
+      "products": [
+        "Warner Chappell catalog",
+        "Warner Chappell Production Music"
+      ],
+      "note": "The third major; Music & Copyright reports a flat year at an unchanged 12.2% share."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-01",
+  "products_note": "Flagship publishing divisions and brands as of Nov 2026, from the publishers' own sites (long-standing divisions, not individually cited). Shares are Music & Copyright / Omdia's 2025 annual-survey estimates of each firm's share of the global music publishing market, measured on the same basis across the three; the map's 'All others' block (~38%) is the independent tail (BMG, Kobalt, Concord and many smaller publishers), which has no comparable published single-firm share."
+}

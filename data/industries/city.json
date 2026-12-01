@@ -38,9 +38,22 @@
     "contractor-payroll",
     "fraud-prevention",
     "ad-tech",
-    "retail-media-networks"
+    "retail-media-networks",
+    "music-publishing"
   ],
   "roads": [
+    {
+      "from": "music-publishing",
+      "to": "recorded-music",
+      "what": "Licenses to the underlying compositions (mechanical and sync rights) that labels must clear to release and exploit recordings",
+      "basis": "industry structure (a recording embeds a composition; labels pay mechanical and sync royalties to publishers and songwriters)"
+    },
+    {
+      "from": "music-publishing",
+      "to": "music-streaming",
+      "what": "Mechanical and performance royalties on the underlying songs; streaming services pay publishers and societies on top of what they pay the labels",
+      "basis": "industry structure (streaming royalties split between the recording owner (labels) and the composition owner (publishers/songwriters); US mechanical rates are set by the Copyright Royalty Board)"
+    },
     {
       "from": "email-infrastructure",
       "to": "e-commerce-platforms",
@@ -448,12 +461,20 @@
       "target": "fraud-prevention"
     },
     {
-      "id": "music-publishing",
-      "name": "Music publishing & royalties",
+      "id": "performance-rights-orgs",
+      "name": "Collecting societies & PROs",
+      "chain": "Media",
+      "naics": "512290",
+      "rel": "supplier",
+      "target": "music-publishing"
+    },
+    {
+      "id": "production-music",
+      "name": "Production & royalty-free music libraries",
       "chain": "Media",
       "naics": "512230",
       "rel": "supplier",
-      "target": "recorded-music"
+      "target": "video-platforms"
     },
     {
       "id": "warehouse-automation",
