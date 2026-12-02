@@ -39,7 +39,8 @@
     "fraud-prevention",
     "ad-tech",
     "retail-media-networks",
-    "music-publishing"
+    "music-publishing",
+    "ad-measurement"
   ],
   "roads": [
     {
@@ -305,6 +306,18 @@
       "to": "retail-media-networks",
       "what": "Compute, storage and low-latency infrastructure to run real-time ad auctions and serve ads against shopper data",
       "basis": "industry structure (retail media runs real-time bidding and ad serving on cloud infrastructure)"
+    },
+    {
+      "from": "ad-measurement",
+      "to": "digital-advertising",
+      "what": "Independent verification and measurement (viewability, invalid-traffic filtering, brand safety, attention) that advertisers require before they trust and pay for an impression",
+      "basis": "industry structure (advertisers and agencies attach DoubleVerify or IAS tags to campaigns across the walled gardens and open web; MRC-accredited verification is a standard line item)"
+    },
+    {
+      "from": "cloud",
+      "to": "ad-measurement",
+      "what": "Compute and storage to score and classify billions of ad impressions a day in real time",
+      "basis": "industry structure (verification runs pre-bid and in-ad measurement on cloud infrastructure)"
     }
   ],
   "locked": [
@@ -413,10 +426,10 @@
       "target": "video-platforms"
     },
     {
-      "id": "ad-measurement",
-      "name": "Ad measurement & verification",
+      "id": "ad-serving",
+      "name": "Ad servers & campaign management",
       "chain": "Media",
-      "naics": "541910",
+      "naics": "513210",
       "rel": "supplier",
       "target": "digital-advertising"
     },

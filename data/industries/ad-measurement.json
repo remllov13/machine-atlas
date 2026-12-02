@@ -1,0 +1,177 @@
+{
+  "id": "ad-measurement",
+  "name": "Ad measurement & verification",
+  "chain": "Media",
+  "stage": 2,
+  "naics": {
+    "code": "541910",
+    "title": "Marketing Research and Public Opinion Polling"
+  },
+  "one_line": "The independent referees of digital advertising: they verify an ad was actually loaded, seen by a real person, in a safe place, and count who saw it. The proof advertisers buy before they trust a number.",
+  "sells": "Verification and measurement of ad delivery - viewability, invalid-traffic (fraud) filtering, brand safety and suitability, attention, and audience counts - sold per impression or by subscription",
+  "customers": "Advertisers and their agencies, plus the ad platforms and ad-tech firms that embed verification to win advertisers' trust",
+  "suppliers": "Cloud compute to score billions of impressions, identity and panel data, and the ad servers and exchanges whose logs they analyze",
+  "revenue": {
+    "value_usd": 1750000000.0,
+    "display": "~$1.75B (2025)",
+    "metric": "global ad verification software revenue",
+    "period": "2025",
+    "basis": "industry (third-party market-research estimate)",
+    "confidence": "medium",
+    "source_url": "https://growthmarketreports.com/blog/doubleverify-vs-ias-vs-human-vs-pixalate",
+    "note": "This is the verification core (viewability, fraud, brand safety); the estimate reconciles with the two leaders' revenue (DoubleVerify ~$748M + IAS ~$590M run-rate make up most of it). Audience measurement (Nielsen, private; Comscore ~$0.36B) is a larger adjacent layer that is now merging in via M&A and is not included in this number. Forecast to reach ~$3.71B by 2034 (CAGR ~8.7%).",
+    "as_of_date": "2026-12-02"
+  },
+  "structure": {
+    "type": "Duopoly",
+    "why": "Two firms, DoubleVerify and IAS, together take roughly three-quarters of ad-verification revenue; a tail of fraud and brand-safety specialists (HUMAN, Pixalate, Zefr, Peer39) splits the rest. In 2025-2026 both leaders changed hands - IAS went private under Novacap and Nielsen agreed to buy DoubleVerify - folding verification into the big audience-measurement firms.",
+    "hhi": null,
+    "hhi_note": "No per-company shares are published on a comparable basis; the only share figure is DoubleVerify and IAS together at about 77% (Growth Market Reports, Sep 2026), so an HHI can't be computed. Companies are ranked by position in the verification market instead."
+  },
+  "econ": "Ad quality is hidden at the moment of sale: an advertiser can't see whether its impression was loaded, seen by a real person, and placed beside safe content. Independent verifiers sell proof of that hidden quality, and because advertisers and platforms both want one trusted, accredited referee, the work concentrates into a very short list of firms.",
+  "rank_basis": "position in ad verification (viewability, invalid traffic, brand safety), by revenue and analyst coverage (Growth Market Reports, Sep 2026, which puts DoubleVerify and IAS together at ~77%)",
+  "rank_short": "ad-verification position",
+  "companies": [
+    {
+      "name": "DoubleVerify",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 748300000.0,
+      "revenue_display": "$748.3M 2025 revenue (+14%)",
+      "rank": 1,
+      "source_url": "https://www.financialcontent.com/article/gnwcq-2026-2-26-doubleverify-reports-fourth-quarter-and-full-year-2025-financial-results",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "The verification leader (segments: Activation, Measurement, Supply-side). Nielsen agreed to acquire it in 2026 (reported ~$13.60/share).",
+      "products": [
+        "DV Authentic Ad (verification)",
+        "Fraud & invalid-traffic protection",
+        "Brand Safety & Suitability",
+        "Scibids / Authentic Attention (AI activation)"
+      ]
+    },
+    {
+      "name": "Integral Ad Science (IAS)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 530100000.0,
+      "revenue_display": "$530.1M 2024 revenue; ~$438M in the first 9 months of 2025 (+16%)",
+      "rank": 2,
+      "source_url": "https://stockanalysis.com/stocks/ias/financials/income-statement/",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Taken private by Novacap (~$1.9B) in Dec 2025, so 2025 full-year results are no longer public. Strong in brand safety/suitability and contextual.",
+      "products": [
+        "Brand Safety & Suitability",
+        "Viewability & ad fraud",
+        "Context Control (contextual targeting)",
+        "Quality Attention"
+      ]
+    },
+    {
+      "name": "HUMAN",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://www.humansecurity.com/newsroom/human-launches-ai-powered-ad-verification/",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Private (formerly White Ops). Built on bot and ad-fraud defense; launched an AI-powered Ad Integrity Suite in 2026 to challenge DV and IAS head-on.",
+      "products": [
+        "Ad Fraud Defense (bot / invalid traffic)",
+        "MediaGuard (pre-bid fraud)",
+        "Ad Integrity Suite"
+      ]
+    },
+    {
+      "name": "Pixalate",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://growthmarketreports.com/blog/doubleverify-vs-ias-vs-human-vs-pixalate",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Private. MRC-accredited fraud and invalid-traffic detection, strongest in CTV and mobile apps.",
+      "products": [
+        "Ad fraud & invalid-traffic detection",
+        "CTV & mobile-app fraud ratings",
+        "MRC-accredited filtering"
+      ]
+    },
+    {
+      "name": "Zefr",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": "https://growthmarketreports.com/blog/doubleverify-vs-ias-vs-human-vs-pixalate",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Private. Content-level brand safety and suitability on the big social platforms, aligned to GARM standards.",
+      "products": [
+        "Content-level brand safety & suitability",
+        "Suitability measurement on YouTube, Meta, TikTok",
+        "Cognition AI"
+      ]
+    },
+    {
+      "name": "Peer39",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 6,
+      "source_url": "https://growthmarketreports.com/blog/doubleverify-vs-ias-vs-human-vs-pixalate",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Private. Contextual targeting and pre-bid brand safety across the open web.",
+      "products": [
+        "Contextual targeting",
+        "Pre-bid brand safety & suitability",
+        "Made-for-advertising (MFA) avoidance"
+      ]
+    },
+    {
+      "name": "Nielsen",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.nielsen.com/news-center/2026/nielsen-to-acquire-doubleverify/",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Private; the dominant audience-measurement firm (TV and cross-media), not a verification player on its own. Agreed to acquire DoubleVerify in 2026, pulling ad verification into audience measurement - which is why it is listed here.",
+      "products": [
+        "Nielsen ONE (cross-media)",
+        "Digital Ad Ratings (DAR)",
+        "TV audience ratings"
+      ]
+    },
+    {
+      "name": "Comscore",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 357500000.0,
+      "revenue_display": "$357.5M 2025 revenue (mostly audience & cross-platform measurement)",
+      "rank": null,
+      "source_url": "https://comscore.com/Insights/Press-Releases/2026/3/Comscore-Reports-Fourth-Quarter-and-Full-Year-2025-Results",
+      "as_of_date": "2026-12-02",
+      "teardown": null,
+      "note": "Public. Cross-platform audience and campaign measurement; overlaps the verification players on ad measurement rather than on fraud or viewability.",
+      "products": [
+        "Comscore Campaign Ratings (cross-platform)",
+        "Proximic (contextual)",
+        "Cross-platform audience measurement"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-02",
+  "products_note": "Flagship products as of Dec 2026, checked against each firm's site and 2025-2026 coverage. DoubleVerify and Comscore figures are from 2025 results, IAS from its last disclosures before going private, and the private specialists (HUMAN, Pixalate, Zefr, Peer39) have no published revenue, so they are ranked by position, not share."
+}
