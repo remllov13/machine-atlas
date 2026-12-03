@@ -1,0 +1,161 @@
+{
+  "id": "sms-messaging",
+  "name": "Communications APIs (CPaaS)",
+  "chain": "Media",
+  "stage": 1,
+  "naics": {
+    "code": "517810",
+    "title": "All Other Telecommunications"
+  },
+  "one_line": "Lets any app send a text, a call or a login code with a few lines of code, by wholesaling the phone carriers' networks.",
+  "sells": "APIs to send SMS, WhatsApp, RCS and voice messages, and to verify users with one-time passcodes, billed per message",
+  "customers": "Any business that messages its users: banks, retailers, apps, and the marketing tools they plug into",
+  "suppliers": "Mobile carriers (who terminate the messages and charge per-message fees) and channel owners like WhatsApp",
+  "revenue": {
+    "value_usd": 14880000000.0,
+    "display": "~$14.9B/yr",
+    "metric": "worldwide CPaaS revenue",
+    "period": "2025 (grew 9.3% year over year, per Gartner)",
+    "basis": "industry",
+    "confidence": "medium",
+    "source_url": "https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/",
+    "note": "Gartner's figure, reported via CXToday. Definitions vary: Juniper Research puts the 2026 market near $21B, a broader scope. Treated as an order-of-magnitude industry size.",
+    "as_of_date": "2026-12-03"
+  },
+  "structure": {
+    "type": "Fragmented",
+    "why": "A handful of global leaders (Twilio, Infobip, Sinch) sit above a long tail of regional and niche players; Gartner's 2026 Magic Quadrant alone covers 15 vendors and no single firm dominates. The core product, A2P SMS, is close to a commodity resold from the carriers.",
+    "hhi_note": "No research firm publishes comparable market shares for CPaaS vendors, so HHI cannot be computed; companies are ranked by analyst standing instead.",
+    "hhi": null
+  },
+  "econ": "Pass-through costs and thin margins: most of what a provider charges to send a text is the carrier termination fee it must pay out, so gross margins on SMS are slim. Providers compete on volume and on climbing to richer, higher-margin channels, such as WhatsApp, RCS and user verification, to escape the commodity.",
+  "rank_basis": "analyst standing: Gartner 2026 Magic Quadrant for CPaaS (Leaders / Ability to Execute) and Juniper Research 2026 CPaaS leaderboard",
+  "rank_short": "analyst standing",
+  "companies": [
+    {
+      "name": "Twilio",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 5067000000.0,
+      "revenue_display": "$5.07B FY2025 total revenue (+14%)",
+      "rank": 1,
+      "source_url": "https://investors.twilio.com/news-releases/news-release-details/twilio-announces-fourth-quarter-and-full-year-2025-results",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "Gartner scores Twilio highest of all vendors on Ability to Execute (2026 MQ). Revenue is the whole company, which also includes SendGrid email and Segment (CDP), not CPaaS alone.",
+      "products": [
+        "Programmable Messaging (SMS/MMS)",
+        "Programmable Voice",
+        "Verify (one-time passcodes)",
+        "SendGrid (email)"
+      ]
+    },
+    {
+      "name": "Infobip",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 1735000000.0,
+      "revenue_display": "€1.735B (2023); ~$1.9B",
+      "rank": 2,
+      "source_url": "https://en.wikipedia.org/wiki/Infobip",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "Croatia-founded, privately held; named the #1 leader on Juniper's 2026 CPaaS leaderboard. Latest public revenue is 2023 (€1.735B); no 2024-2025 figure disclosed.",
+      "products": [
+        "Messaging API (SMS, WhatsApp, RCS)",
+        "Voice & video",
+        "AgentOS (AI agents)",
+        "Moments (omnichannel marketing)"
+      ]
+    },
+    {
+      "name": "Sinch",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 3000000000.0,
+      "revenue_display": "SEK 27.1B FY2025 (~$3.0B)",
+      "rank": 3,
+      "source_url": "https://www.group.sinch.com/media/press-releases-and-news/2026/sinch-reports-fourth-quarter-and-full-year-2025-results--strengthened-financial-performance-and-continued-market-leadership/",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "Swedish, public (STO: SINCH). FY2025 net sales SEK 27,080m; organic growth 1%, with currency a 6% drag. Owns Mailgun and Mailjet for email.",
+      "products": [
+        "A2P SMS (Super Network)",
+        "WhatsApp & RCS messaging",
+        "Mailgun / Mailjet (email)",
+        "Voice & verification"
+      ]
+    },
+    {
+      "name": "Vonage",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "Owned by Ericsson; returned to Gartner's Leaders quadrant in 2026 and is #4 on Juniper's leaderboard. Pushing carrier Network APIs (CAMARA).",
+      "products": [
+        "Communications APIs (Messages, Voice, Verify)",
+        "Video API",
+        "Network APIs"
+      ]
+    },
+    {
+      "name": "Proximus Global",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": "https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "Formed December 2024 from BICS, Telesign and Route Mobile; a Gartner 2026 Leader. Strong in carrier connectivity and verification/fraud (Telesign).",
+      "products": [
+        "A2P messaging (Route Mobile)",
+        "Telesign (verification & fraud)",
+        "BICS carrier connectivity"
+      ]
+    },
+    {
+      "name": "Tata Communications",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 6,
+      "source_url": "https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "India-based; #5 on Juniper's 2026 leaderboard and a Gartner Visionary (moved up from Niche in 2026). CPaaS runs on its Kaleyra acquisition.",
+      "products": [
+        "Kaleyra CPaaS messaging",
+        "DIGO (omnichannel)",
+        "Carrier & voice connectivity"
+      ]
+    },
+    {
+      "name": "Bandwidth",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 7,
+      "source_url": "https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/",
+      "as_of_date": "2026-12-03",
+      "teardown": null,
+      "note": "US, public (NASDAQ: BAND); a Gartner 2026 Challenger. Owns its own telephone network, unusual among CPaaS vendors.",
+      "products": [
+        "Programmable Voice & Messaging APIs",
+        "Emergency (911) services",
+        "Maestro (communications automation)"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-03",
+  "products_note": "Flagship products as of Dec 2026, checked against each company's site and 2026 analyst coverage (Gartner Magic Quadrant, Juniper Research). China's Tencent Cloud and Alibaba Cloud are large CPaaS providers in Asia but are not broken out here."
+}

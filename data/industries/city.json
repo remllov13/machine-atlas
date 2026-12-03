@@ -40,9 +40,22 @@
     "ad-tech",
     "retail-media-networks",
     "music-publishing",
-    "ad-measurement"
+    "ad-measurement",
+    "sms-messaging"
   ],
   "roads": [
+    {
+      "from": "sms-messaging",
+      "to": "email-infrastructure",
+      "what": "SMS and messaging APIs that email and newsletter tools bundle so marketers can text customers alongside email (e.g. Klaviyo's SMS, which rides on a CPaaS)",
+      "basis": "industry structure (email marketing platforms resell CPaaS messaging to add SMS channels)"
+    },
+    {
+      "from": "sms-messaging",
+      "to": "retail-banking",
+      "what": "One-time passcodes and transaction alerts: banks and fintechs are among the largest buyers of A2P authentication messaging",
+      "basis": "industry structure (banks send login and payment-verification codes over SMS and push, routed through CPaaS/verification providers like Twilio Verify and Telesign)"
+    },
     {
       "from": "music-publishing",
       "to": "recorded-music",
@@ -522,12 +535,12 @@
       "target": "email-infrastructure"
     },
     {
-      "id": "sms-messaging",
-      "name": "SMS & messaging APIs",
+      "id": "mobile-carriers",
+      "name": "Mobile network operators",
       "chain": "Media",
-      "naics": "517810",
+      "naics": "517112",
       "rel": "supplier",
-      "target": "email-infrastructure"
+      "target": "sms-messaging"
     },
     {
       "id": "cross-border-payments",
