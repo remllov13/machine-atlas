@@ -1,0 +1,111 @@
+{
+  "id": "identity-verification",
+  "name": "Background screening",
+  "chain": "Online work",
+  "stage": 1,
+  "naics": {
+    "code": "561611",
+    "title": "Investigation Services"
+  },
+  "one_line": "Checks who a stranger really is and what's in their past, so an employer can hire or a platform can onboard them.",
+  "sells": "Criminal, identity, credential and drug checks, priced per screen",
+  "customers": "Employers, staffing firms and gig/freelance platforms hiring workers",
+  "suppliers": "Court-record and criminal databases, identity and credit data, drug-testing labs, cloud",
+  "revenue": {
+    "value_usd": 7990000000.0,
+    "display": "~$8B/yr",
+    "metric": "global background screening market revenue",
+    "period": "2026 estimate (Mordor Intelligence)",
+    "basis": "industry",
+    "confidence": "medium",
+    "source_url": "https://www.mordorintelligence.com/industry-reports/background-screening-market",
+    "note": "Mordor estimates $7.99B in 2026, growing to ~$13.9B by 2031 (11.7% CAGR). Covers employment screening globally; standalone identity verification and tenant screening are adjacent markets.",
+    "as_of_date": "2026-12-04"
+  },
+  "structure": {
+    "type": "Consolidating oligopoly",
+    "why": "A handful of large screeners lead a long tail of regional firms, and the leaders keep buying rivals — First Advantage bought Sterling for $2.2B in Oct 2024, and HireRight went private in 2024.",
+    "hhi_note": "No single source publishes comparable company market shares; the leaders disclose revenue on different bases (First Advantage and HireRight by revenue, Checkr by ARR; Accurate Background is private), so shares and HHI are left null and firms are ranked by scale instead.",
+    "hhi": null
+  },
+  "econ": "Information asymmetry and screening: an employer or platform cannot see a stranger's true identity and history, so it pays a third party to verify them and lower the risk of a costly bad hire. The service exists only because that information is hidden and checking it yourself is slow.",
+  "rank_basis": "latest disclosed annual revenue or ARR (company filings and reports, 2023–2026); private firms ranked by reported scale",
+  "rank_short": "revenue / scale",
+  "companies": [
+    {
+      "name": "First Advantage (incl. Sterling)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 1730000000.0,
+      "revenue_display": "~$1.7B (FY2026 guidance)",
+      "rank": 1,
+      "source_url": "https://www.morningstar.com/news/globe-newswire/9870745/first-advantage-reports-third-quarter-2026-results",
+      "as_of_date": "2026-12-04",
+      "teardown": null,
+      "products": [
+        "Criminal record checks",
+        "Identity verification",
+        "Employment & education verification",
+        "Drug & health screening"
+      ],
+      "note": "Public (NASDAQ: FA). Raised full-year 2026 revenue guidance to $1.72–$1.745B after absorbing Sterling Check (acquired Oct 2024)."
+    },
+    {
+      "name": "HireRight",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 722000000.0,
+      "revenue_display": "$722M (2023)",
+      "rank": 2,
+      "source_url": "https://en.wikipedia.org/wiki/HireRight",
+      "as_of_date": "2026-12-04",
+      "teardown": null,
+      "products": [
+        "Employment screening",
+        "Drug & health screening",
+        "I-9 & employment eligibility",
+        "Continuous workforce monitoring"
+      ],
+      "note": "Taken private by General Atlantic and Stone Point Capital for $1.65B in 2024; latest public revenue figure is 2023."
+    },
+    {
+      "name": "Checkr",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 800000000.0,
+      "revenue_display": "~$800M ARR (2025)",
+      "rank": 3,
+      "source_url": "https://www.arr.club/checkr/checkr-arr-hit-800m",
+      "as_of_date": "2026-12-04",
+      "teardown": null,
+      "products": [
+        "Automated criminal background checks",
+        "Continuous monitoring",
+        "Identity verification",
+        "I-9 verification"
+      ],
+      "note": "Private, last valued ~$5B; ARR figure (~$800M, reported net revenue ~$500M) is a different basis than the public firms' revenue. Built around gig platforms (Uber, Instacart, DoorDash)."
+    },
+    {
+      "name": "Accurate Background",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://www.mordorintelligence.com/industry-reports/background-screening-market",
+      "as_of_date": "2026-12-04",
+      "teardown": null,
+      "products": [
+        "Criminal background checks",
+        "Employment & education verification",
+        "Drug & occupational health testing",
+        "I-9 / E-Verify"
+      ],
+      "note": "Private; revenue not disclosed. Named by Mordor Intelligence as one of the five background-screening market leaders."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-04",
+  "products_note": "Flagship services as of Dec 2026, checked against company sites and 2026 coverage. Company market shares are not published on a comparable basis, so firms are ranked by disclosed revenue or ARR; private-company revenue is shown null where undisclosed."
+}

@@ -41,7 +41,8 @@
     "retail-media-networks",
     "music-publishing",
     "ad-measurement",
-    "sms-messaging"
+    "sms-messaging",
+    "identity-verification"
   ],
   "roads": [
     {
@@ -331,6 +332,18 @@
       "to": "ad-measurement",
       "what": "Compute and storage to score and classify billions of ad impressions a day in real time",
       "basis": "industry structure (verification runs pre-bid and in-ad measurement on cloud infrastructure)"
+    },
+    {
+      "from": "identity-verification",
+      "to": "contractor-payroll",
+      "what": "Identity and criminal/credential checks that EOR and payroll providers run (or require) before onboarding a worker in a new country",
+      "basis": "industry structure (global hiring and EOR platforms embed or mandate background screening as part of compliant onboarding)"
+    },
+    {
+      "from": "identity-verification",
+      "to": "freelance-marketplaces",
+      "what": "Worker identity and criminal checks that gig and freelance platforms run before letting someone take jobs (e.g. Checkr for Uber, Instacart, DoorDash)",
+      "basis": "industry structure (gig marketplaces screen workers at scale through Checkr and peers)"
     }
   ],
   "locked": [
@@ -551,14 +564,6 @@
       "target": "contractor-payroll"
     },
     {
-      "id": "identity-verification",
-      "name": "Identity & background verification",
-      "chain": "Online work",
-      "naics": "561611",
-      "rel": "supplier",
-      "target": "contractor-payroll"
-    },
-    {
       "id": "identity-resolution",
       "name": "Identity resolution & data clean rooms",
       "chain": "Media",
@@ -573,6 +578,22 @@
       "naics": "513210",
       "rel": "supplier",
       "target": "retail-media-networks"
+    },
+    {
+      "id": "court-records-data",
+      "name": "Court & criminal records data",
+      "chain": "Online work",
+      "naics": "519290",
+      "rel": "supplier",
+      "target": "identity-verification"
+    },
+    {
+      "id": "drug-testing-labs",
+      "name": "Drug & occupational health testing",
+      "chain": "Online work",
+      "naics": "621511",
+      "rel": "supplier",
+      "target": "identity-verification"
     }
   ],
   "focus": {
