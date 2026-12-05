@@ -42,7 +42,8 @@
     "music-publishing",
     "ad-measurement",
     "sms-messaging",
-    "identity-verification"
+    "identity-verification",
+    "website-builders"
   ],
   "roads": [
     {
@@ -344,6 +345,18 @@
       "to": "freelance-marketplaces",
       "what": "Worker identity and criminal checks that gig and freelance platforms run before letting someone take jobs (e.g. Checkr for Uber, Instacart, DoorDash)",
       "basis": "industry structure (gig marketplaces screen workers at scale through Checkr and peers)"
+    },
+    {
+      "from": "cloud",
+      "to": "website-builders",
+      "what": "Hosting, compute, storage and CDN bandwidth to serve the millions of sites built on the platforms",
+      "basis": "industry structure (hosted website builders run their editors and serve customer sites on cloud infrastructure)"
+    },
+    {
+      "from": "online-payments-sellers",
+      "to": "website-builders",
+      "what": "Payment acceptance (checkout, cards, payouts) embedded in the builders' commerce and booking features",
+      "basis": "industry structure (Wix, Squarespace and GoDaddy embed PSPs or their own payments so sites can take money)"
     }
   ],
   "locked": [
@@ -594,6 +607,22 @@
       "naics": "621511",
       "rel": "supplier",
       "target": "identity-verification"
+    },
+    {
+      "id": "domain-registrars",
+      "name": "Domain name registrars",
+      "chain": "Online work",
+      "naics": "518210",
+      "rel": "supplier",
+      "target": "website-builders"
+    },
+    {
+      "id": "email-productivity-suites",
+      "name": "Business email & productivity suites",
+      "chain": "Online work",
+      "naics": "513210",
+      "rel": "supplier",
+      "target": "website-builders"
     }
   ],
   "focus": {

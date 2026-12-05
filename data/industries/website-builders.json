@@ -1,0 +1,161 @@
+{
+  "id": "website-builders",
+  "name": "Website builders",
+  "chain": "Online work",
+  "stage": 3,
+  "naics": {
+    "code": "513210",
+    "title": "Software Publishers"
+  },
+  "one_line": "Drag-and-drop tools that let anyone put a professional website online in an afternoon, no code required.",
+  "sells": "All-in-one tools to build and host a web presence — drag-and-drop editors, templates, hosting and a domain — sold mostly by subscription to people who don't want to code",
+  "customers": "Individuals, creators, freelancers and small businesses building a web presence: portfolios, blogs, booking pages, brochure sites and small stores",
+  "suppliers": "Cloud hosting and compute, payment processors (for built-in commerce), domain registrars, business-email and productivity suites, and template and stock-asset providers",
+  "revenue": {
+    "value_usd": 7300000000.0,
+    "display": "~$7B/yr (leading builders)",
+    "metric": "annualized revenue of the leading do-it-yourself website builders (bottom-up)",
+    "period": "2025–2026 (latest reported period per company)",
+    "basis": "industry (bottom-up estimate from leading builders' disclosed revenue)",
+    "confidence": "illustrative",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0001576789/000162828026072477/thirdquarter2026results.htm",
+    "note": "No single clean industry figure exists; this is a bottom-up estimate summing Wix (~$2.0B ARR), GoDaddy's Applications & Commerce segment ($1.89B FY2025, which also carries domains-adjacent apps and email, so it overstates pure builder revenue), Squarespace (~$1.2B) and smaller/private players (Automattic, Webflow, IONOS, Square/Weebly, and a long tail). Third-party market-sizing varies widely (roughly $2B for narrow builder SaaS up to $13B+ on broad definitions) because scope includes or excludes hosting, domains and commerce. See each company entry for its own source.",
+    "as_of_date": "2026-12-05"
+  },
+  "structure": {
+    "type": "Monopolistic competition",
+    "why": "A handful of leaders (Wix, GoDaddy, Squarespace) plus a long tail of differentiated builders (Webflow, IONOS, Square/Weebly, Carrd, Framer, Jimdo, Site123). Barriers to entry are low and the products are close substitutes, yet each builder holds pricing power through brand, design feel and the switching cost of a site already built on it — so no single firm dominates and many players coexist.",
+    "hhi": null,
+    "hhi_note": "HHI not computed: no single comparable market-share series was freshly sourced this run. Usage-share trackers (W3Techs, BuiltWith) measure share of all websites and were not retrievable here, and company revenue is not a clean shared denominator because GoDaddy, IONOS and others bundle domains and hosting with site building."
+  },
+  "econ": "Switching costs. Once a business's site, domain, store and years of content live inside one builder's proprietary system, moving to a rival means rebuilding from scratch, so customers rarely leave and keep paying the subscription year after year. That lock-in is why several differentiated builders can each keep customers and pricing power instead of the cheapest one winning the whole market.",
+  "companies": [
+    {
+      "name": "Wix",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "$570.2M Q3 2026 revenue (+13% y/y); ~$2.02B ARR",
+      "rank": 1,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001576789/000162828026072477/thirdquarter2026results.htm",
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "The largest pure-play builder by revenue; Creative Subscriptions (the site-building business) was $406.7M in Q3 2026, up 14%. Pushing into AI site/app generation with Base44 (ARR approaching $250M).",
+      "products": [
+        "Wix Editor",
+        "Wix Studio",
+        "Wix eCommerce",
+        "Base44 (AI app builder)"
+      ]
+    },
+    {
+      "name": "GoDaddy",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "$1.89B FY2025 Applications & Commerce revenue (+14%)",
+      "rank": 2,
+      "source_url": "https://s23.q4cdn.com/406380394/files/doc_financials/2025/q4/GDDY-Q4-2025-Earnings-Release.pdf",
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "Largest by customer base (20.4M total customers at end-2025). Its Websites + Marketing / Airo builder sits in the Applications & Commerce segment ($1.89B); total company revenue was $4.95B FY2025, most of it domains and hosting, so the builder is only part of this.",
+      "products": [
+        "Websites + Marketing",
+        "GoDaddy Airo (AI site builder)",
+        "Managed WordPress",
+        "Online Store"
+      ]
+    },
+    {
+      "name": "Squarespace",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "$1.01B FY2023 revenue; FY2024 guided to $1.17–$1.19B",
+      "rank": 3,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1496963/000149696324000007/sqsp-02282024x8kexhibit991.htm",
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "Design-led builder with 4.6M+ subscriptions (end-2023). Taken private by Permira in October 2024 (~$7.2B), so the latest public figures are FY2023 actuals and FY2024 guidance; no fresh 2026 revenue is public.",
+      "products": [
+        "Squarespace websites",
+        "Squarespace Commerce",
+        "Acuity Scheduling",
+        "Bio Sites"
+      ]
+    },
+    {
+      "name": "Automattic (WordPress.com)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": null,
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "Private; no audited 2026 revenue disclosed. Runs the hosted, managed WordPress.com builder. Separately, the free open-source WordPress software it stewards powers a very large share of all websites, but that is self-hosted and unpriced, so it is not counted as builder revenue here.",
+      "products": [
+        "WordPress.com (hosted)",
+        "WooCommerce",
+        "Jetpack",
+        "Pressable / WordPress VIP"
+      ]
+    },
+    {
+      "name": "IONOS",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": null,
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "European hosting-and-domains group (listed in Frankfurt) whose MyWebsite builder is one of the largest in Europe; builder revenue is not broken out from its hosting and domains business.",
+      "products": [
+        "IONOS MyWebsite",
+        "Website Builder",
+        "Managed hosting + domains"
+      ]
+    },
+    {
+      "name": "Webflow",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 6,
+      "source_url": null,
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "Private; last disclosed run-rate roughly $250M ARR (2024), not re-verified this run. A professional, visual builder aimed at designers and agencies, with a built-in CMS — a step up from the mass-market drag-and-drop tools.",
+      "products": [
+        "Webflow Designer",
+        "Webflow CMS",
+        "Webflow Ecommerce"
+      ]
+    },
+    {
+      "name": "Square (Weebly)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 7,
+      "source_url": null,
+      "as_of_date": "2026-12-05",
+      "teardown": null,
+      "note": "Weebly, acquired by Square (Block) in 2018, now sold mainly as Square Online; builder revenue is folded into Block's seller business and not reported separately.",
+      "products": [
+        "Square Online",
+        "Weebly"
+      ]
+    }
+  ],
+  "rank_basis": "approximate scale as a website builder — revenue/ARR and user base; figures from public filings for Wix, GoDaddy and Squarespace, with Automattic, IONOS, Webflow and Square/Weebly ranked on estimated builder scale because builder revenue is private or not broken out",
+  "rank_short": "builder scale (revenue & users)",
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-05",
+  "products_note": "Flagship products as of Dec 2026 from each company's current product line and 2025–2026 coverage; public companies' products appear in their latest filings, private companies' (Automattic, Webflow) from general knowledge and not individually re-verified against their sites this run. Companies are ranked, not shares: no single comparable market-share series was freshly sourced this run, so share_pct is left null rather than estimated, and the map has no meaningful 'All others' remainder for this industry."
+}
