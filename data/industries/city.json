@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-11-29",
+  "as_of_date": "2026-12-06",
   "chains": [
     "AI stack",
     "Money",
@@ -43,7 +43,8 @@
     "ad-measurement",
     "sms-messaging",
     "identity-verification",
-    "website-builders"
+    "website-builders",
+    "domain-registrars"
   ],
   "roads": [
     {
@@ -357,6 +358,18 @@
       "to": "website-builders",
       "what": "Payment acceptance (checkout, cards, payouts) embedded in the builders' commerce and booking features",
       "basis": "industry structure (Wix, Squarespace and GoDaddy embed PSPs or their own payments so sites can take money)"
+    },
+    {
+      "from": "domain-registrars",
+      "to": "website-builders",
+      "what": "The domain names site builders register and connect for customers, often bundled free with a paid plan",
+      "basis": "industry structure (Wix, Squarespace and GoDaddy register or resell domains as part of their website plans)"
+    },
+    {
+      "from": "domain-registrars",
+      "to": "e-commerce-platforms",
+      "what": "Custom domains that online stores buy and connect so the storefront runs on the merchant's own address",
+      "basis": "industry structure (Shopify and peers sell or connect a custom domain for each store)"
     }
   ],
   "locked": [
@@ -609,18 +622,26 @@
       "target": "identity-verification"
     },
     {
-      "id": "domain-registrars",
-      "name": "Domain name registrars",
-      "chain": "Online work",
-      "naics": "518210",
-      "rel": "supplier",
-      "target": "website-builders"
-    },
-    {
       "id": "email-productivity-suites",
       "name": "Business email & productivity suites",
       "chain": "Online work",
       "naics": "513210",
+      "rel": "supplier",
+      "target": "website-builders"
+    },
+    {
+      "id": "domain-registries",
+      "name": "Domain registries",
+      "chain": "Online work",
+      "naics": "518210",
+      "rel": "supplier",
+      "target": "domain-registrars"
+    },
+    {
+      "id": "ssl-certificate-authorities",
+      "name": "SSL/TLS certificate authorities",
+      "chain": "Online work",
+      "naics": "518210",
       "rel": "supplier",
       "target": "website-builders"
     }

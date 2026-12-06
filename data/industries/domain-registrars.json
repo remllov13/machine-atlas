@@ -1,0 +1,193 @@
+{
+  "id": "domain-registrars",
+  "name": "Domain name registrars",
+  "chain": "Online work",
+  "stage": 1,
+  "naics": {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services"
+  },
+  "one_line": "Sells and renews the internet addresses every site needs. A crowded resale counter in front of a few price-capped registries.",
+  "sells": "Domain name registrations and renewals (the one-year right to use a web address), plus DNS, WHOIS privacy, email and other add-ons",
+  "customers": "Anyone who needs a web address: website builders, hosts, online sellers, creators, businesses and individuals",
+  "suppliers": "Domain registries that run each extension (Verisign for .com/.net, Public Interest Registry for .org, ccTLD operators) and ICANN, which accredits registrars and caps wholesale prices",
+  "revenue": {
+    "value_usd": 2670000000.0,
+    "display": "~$2.7B/yr",
+    "metric": "global domain name registrar market revenue",
+    "period": "2026 (estimate)",
+    "basis": "industry (market-research estimate)",
+    "confidence": "low",
+    "source_url": "https://straitsresearch.com/report/domain-name-registrar-market",
+    "note": "Vendor estimate; the report does not say whether it counts registrars' own service revenue or also the pass-through registry fees, so treat it as order of magnitude. Gross billings are larger: ~411.6M domains were registered worldwide in Q3 2026 (Verisign DNIB) at roughly $10-20 each.",
+    "as_of_date": "2026-12-06"
+  },
+  "structure": {
+    "type": "Fragmented / monopolistic competition",
+    "why": "Thousands of ICANN-accredited registrars sell an identical product. GoDaddy leads with about a fifth of all domains, but no one else holds even a tenth, and the ten largest owners together manage under half the world's domains.",
+    "hhi_note": "Lower bound: sum of squared shares of the 10 listed owners, which together hold only ~43% of domains under management; the long tail of thousands of small registrars is excluded. An HHI this low marks an unconcentrated, competitive market.",
+    "hhi": 463
+  },
+  "econ": "Commoditized resale on top of a regulated monopoly. Every registrar sells the same names at the same wholesale price set by each domain registry (Verisign runs .com under a government price cap), so none can compete on the product itself. They compete on price, bundling and renewal rates instead, which keeps the market crowded and margins thin.",
+  "companies": [
+    {
+      "name": "GoDaddy",
+      "share_pct": 19.64,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "note": "Corroborated by its own 10-Q: 82.4M domains under management at Sep 30, 2026, ~20% of the 411.6M registered worldwide (https://www.sec.gov/Archives/edgar/data/1609711/000160971126000120/gddy-20260930.htm).",
+      "products": [
+        "Domain registration & renewals",
+        "Afternic domain aftermarket",
+        "Website + hosting bundles"
+      ]
+    },
+    {
+      "name": "Namecheap",
+      "share_pct": 6.06,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "products": [
+        "Low-cost domain registration",
+        "Free WHOIS privacy",
+        "Shared hosting"
+      ]
+    },
+    {
+      "name": "Squarespace",
+      "share_pct": 3.13,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "note": "Includes the ~10M-domain Google Domains book it acquired in 2023.",
+      "products": [
+        "Squarespace Domains",
+        "Website builder + domain bundles"
+      ]
+    },
+    {
+      "name": "Tucows",
+      "share_pct": 2.55,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "note": "Mostly wholesale: resellers register through OpenSRS/Enom.",
+      "products": [
+        "OpenSRS / Enom wholesale registrar",
+        "Hover retail domains"
+      ]
+    },
+    {
+      "name": "Dynadot",
+      "share_pct": 2.40,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "products": [
+        "Domain registration",
+        "Domain marketplace & auctions"
+      ]
+    },
+    {
+      "name": "Alibaba Cloud (HiChina / Wanwang)",
+      "share_pct": 2.20,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "note": "Dominant registrar for .cn and Chinese-market domains.",
+      "products": [
+        "HiChina / Wanwang domain registration",
+        ".cn domains"
+      ]
+    },
+    {
+      "name": "Hostinger",
+      "share_pct": 1.95,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "products": [
+        "Domain registration",
+        "Web hosting bundles"
+      ]
+    },
+    {
+      "name": "IONOS",
+      "share_pct": 1.90,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "products": [
+        "Domain registration",
+        "Hosting & email"
+      ]
+    },
+    {
+      "name": "NameSilo",
+      "share_pct": 1.78,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "products": [
+        "Low-cost domain registration",
+        "Domain marketplace"
+      ]
+    },
+    {
+      "name": "Gname",
+      "share_pct": 1.78,
+      "share_basis": "share of domains under management, webatla June 2026 index (~405M domains), consolidated by owner",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://webatla.com/blog/dns-registrar-market-share-2026",
+      "as_of_date": "2026-12-06",
+      "teardown": null,
+      "products": [
+        "Domain registration",
+        "Domain investor / aftermarket services"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-06",
+  "products_note": "Shares are domains under management from webatla's June 2026 index (~405M domains), consolidated by owner; all listed shares measure the same thing from the same source. GoDaddy's share is corroborated by its own 10-Q (82.4M domains at Sep 30, 2026, ~20% of the 411.6M registered worldwide per Verisign). Flagship products checked against each registrar's site and recent coverage, Dec 2026."
+}
