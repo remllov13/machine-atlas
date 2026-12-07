@@ -1,0 +1,129 @@
+{
+  "id": "advertising-agencies",
+  "name": "Advertising agencies",
+  "chain": "Media",
+  "stage": 6,
+  "naics": {
+    "code": "541810",
+    "title": "Advertising Agencies"
+  },
+  "one_line": "The hired brains and buyers of advertising: brands pay them to make the ads and place the media.",
+  "sells": "Advertising strategy, creative work, and media planning and buying, sold as fees or commissions",
+  "customers": "Brands and advertisers of every kind, from Coca-Cola and Mars to PayPal and Paramount",
+  "suppliers": "Media and ad inventory (TV, digital, podcasts), ad-tech, data and measurement, and production",
+  "revenue": {
+    "value_usd": 386360000000.0,
+    "display": "~$386B/yr",
+    "metric": "global advertising agencies market size",
+    "period": "2025",
+    "basis": "market research estimate",
+    "confidence": "medium",
+    "source_url": "https://www.openpr.com/news/4002808/advertising-agencies-market-size-projected-to-reach-464-32",
+    "note": "The Business Research Company's market-size estimate ($369.56B in 2024 to $386.36B in 2025). This covers the whole agency market and is far larger than the holding companies' own net revenue (the top five together are roughly $55-60B); the basis (agency fee revenue vs. billings) is not precisely stated, so confidence is medium.",
+    "as_of_date": "2026-12-07"
+  },
+  "structure": {
+    "type": "Fragmented",
+    "why": "Thousands of independent shops serve the market, but a handful of global holding companies win the largest multinational accounts. A 2025 merger wave, led by Omnicom absorbing Interpublic to form the biggest group, concentrated that top tier further.",
+    "hhi_note": "Shares not computed: the holding companies report in different currencies and on different revenue bases, and the long tail of independents is unmeasured, so a market-wide HHI would mislead.",
+    "hhi": null
+  },
+  "econ": "The principal-agent problem, in its textbook form: an advertiser (the principal) hires an agency (the agent) to spend its money well, but the agency is paid by billings, media commissions or time, so its incentives never perfectly match the client's goal of effective spend. That gap is why the business moved from media commissions to fees, why big advertisers now audit their media buying, and why many are pulling work in-house.",
+  "rank_basis": "2025 net (fee) revenue from company filings; non-USD figures converted to USD at approximate late-2025 exchange rates",
+  "rank_short": "2025 net revenue",
+  "companies": [
+    {
+      "name": "Omnicom Group",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 17271900000.0,
+      "revenue_display": "$17.3B (FY2025 revenue); ~$26B combined with IPG",
+      "rank": 1,
+      "source_url": "https://investor.omc.com/news/news-details/2026/Omnicom-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+      "as_of_date": "2026-12-07",
+      "teardown": null,
+      "products": [
+        "Omnicom Media Group (OMD, PHD)",
+        "BBDO & TBWA creative networks",
+        "Acxiom (identity data)",
+        "Flywheel (commerce media)"
+      ],
+      "note": "Acquired Interpublic (IPG) in November 2025 to form the world's largest ad group; reported 2025 revenue of $17.3B includes about one month of IPG, so combined full-year net revenue is roughly $26B (Omnicom $17.3B plus IPG, whose last trailing-year revenue was about $8.7B). Posted a small net loss on merger costs."
+    },
+    {
+      "name": "Publicis Groupe",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 16300000000.0,
+      "revenue_display": "EUR 14.5B net revenue (FY2025), about $16B",
+      "rank": 2,
+      "source_url": "https://www.publicisgroupe.com/sites/default/files/press-releases/2026-02/CP_FY%202025_ENG.pdf",
+      "as_of_date": "2026-12-07",
+      "teardown": null,
+      "products": [
+        "Epsilon (data & identity)",
+        "Publicis Media (Starcom, Zenith)",
+        "Leo creative network (Leo Burnett, Saatchi)",
+        "Publicis Sapient (digital transformation)"
+      ],
+      "note": "Reports 'net revenue' of EUR 14,547M; +5.6% organic in 2025, the strongest of the majors, winning Coca-Cola, Mars, PayPal and Paramount media accounts. Converted at about 1.12 EUR/USD."
+    },
+    {
+      "name": "WPP",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 13600000000.0,
+      "revenue_display": "GBP 10.2B revenue less pass-through (FY2025), about $13.6B",
+      "rank": 3,
+      "source_url": "https://www.wpp.com/en/news/2026/02/strategy-update-and-2025-preliminary-results",
+      "as_of_date": "2026-12-07",
+      "teardown": null,
+      "products": [
+        "WPP Media (GroupM)",
+        "Ogilvy",
+        "VML",
+        "Hogarth (production)"
+      ],
+      "note": "Net revenue (revenue less pass-through costs) of GBP 10,176M, down 5.4% like-for-like; lost Coca-Cola, Mars and PayPal to Publicis and dropped out of the FTSE 100 in December 2025. Converted at about 1.34 GBP/USD."
+    },
+    {
+      "name": "Dentsu Group",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 7800000000.0,
+      "revenue_display": "JPY 1.19T net revenue (FY2025), about $7.8B",
+      "rank": 4,
+      "source_url": "https://www.group.dentsu.com/en/ir/common/pdf/FY2025_finance.pdf",
+      "as_of_date": "2026-12-07",
+      "teardown": null,
+      "products": [
+        "Carat & dentsu X (media)",
+        "Merkle (data & CRM)",
+        "Dentsu Creative",
+        "iProspect (performance)"
+      ],
+      "note": "Japan's dominant agency group and the largest outside the US/Europe; posted net revenue of about JPY 1.19 trillion and a JPY 327.6B net loss in 2025 amid restructuring. Converted at about 153 JPY/USD."
+    },
+    {
+      "name": "Havas",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 3100000000.0,
+      "revenue_display": "EUR 2.78B net revenue (FY2025), about $3.1B",
+      "rank": 5,
+      "source_url": "https://www.havas.com/wp-content/uploads/2026/02/pr_full-year-2025-results_vdef.pdf",
+      "as_of_date": "2026-12-07",
+      "teardown": null,
+      "products": [
+        "Havas Media Network",
+        "Havas Creative (BETC)",
+        "Havas Health & You",
+        "Converged (data platform)"
+      ],
+      "note": "Spun off from Vivendi and separately listed in 2024; +3.1% organic in 2025. Reported as a possible WPP acquisition target. Converted at about 1.12 EUR/USD."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-07",
+  "products_note": "Flagship networks and platforms as of Dec 2026, checked against each group's FY2025 results and 2025-2026 merger coverage (Omnicom retired the DDB, FCB and MullenLowe brands after the IPG deal). Consultancy rivals such as Accenture Song also rank among the largest 'agencies' but fall outside the pure advertising-agency definition used here."
+}

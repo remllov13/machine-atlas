@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-06",
+  "as_of_date": "2026-12-07",
   "chains": [
     "AI stack",
     "Money",
@@ -44,7 +44,8 @@
     "sms-messaging",
     "identity-verification",
     "website-builders",
-    "domain-registrars"
+    "domain-registrars",
+    "advertising-agencies"
   ],
   "roads": [
     {
@@ -370,6 +371,18 @@
       "to": "e-commerce-platforms",
       "what": "Custom domains that online stores buy and connect so the storefront runs on the merchant's own address",
       "basis": "industry structure (Shopify and peers sell or connect a custom domain for each store)"
+    },
+    {
+      "from": "podcasting",
+      "to": "advertising-agencies",
+      "what": "Podcast ad inventory and host-read sponsorships that agencies buy on behalf of brand clients",
+      "basis": "industry structure (agencies plan and place podcast advertising for advertisers as part of audio and media budgets)"
+    },
+    {
+      "from": "digital-advertising",
+      "to": "advertising-agencies",
+      "what": "The digital ad inventory and audience that agencies plan and buy for their clients, directly and programmatically",
+      "basis": "industry structure (agencies are the intermediaries that buy most large brands' digital media; the holding companies' media arms are among the biggest buyers of ad inventory)"
     }
   ],
   "locked": [
@@ -412,14 +425,6 @@
       "naics": "522320",
       "rel": "customer",
       "target": "card-networks"
-    },
-    {
-      "id": "advertising-agencies",
-      "name": "Advertising agencies",
-      "chain": "Media",
-      "naics": "541810",
-      "rel": "customer",
-      "target": "podcasting"
     },
     {
       "id": "venture-capital",
@@ -644,6 +649,22 @@
       "naics": "518210",
       "rel": "supplier",
       "target": "website-builders"
+    },
+    {
+      "id": "marketing-research",
+      "name": "Marketing research & consumer insights",
+      "chain": "Media",
+      "naics": "541910",
+      "rel": "supplier",
+      "target": "advertising-agencies"
+    },
+    {
+      "id": "commercial-production",
+      "name": "Commercial production & ad film",
+      "chain": "Media",
+      "naics": "512110",
+      "rel": "supplier",
+      "target": "advertising-agencies"
     }
   ],
   "focus": {
