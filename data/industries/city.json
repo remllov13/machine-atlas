@@ -45,7 +45,8 @@
     "identity-verification",
     "website-builders",
     "domain-registrars",
-    "advertising-agencies"
+    "advertising-agencies",
+    "domain-registries"
   ],
   "roads": [
     {
@@ -383,6 +384,12 @@
       "to": "advertising-agencies",
       "what": "The digital ad inventory and audience that agencies plan and buy for their clients, directly and programmatically",
       "basis": "industry structure (agencies are the intermediaries that buy most large brands' digital media; the holding companies' media arms are among the biggest buyers of ad inventory)"
+    },
+    {
+      "from": "domain-registries",
+      "to": "domain-registrars",
+      "what": "Wholesale domain names: the registry runs the authoritative database for an extension (.com, .org, .de) and sells registrations to registrars, who resell them to the public",
+      "basis": "industry structure (registries sell names only through accredited registrars at a fixed wholesale fee; e.g. Verisign's .com wholesale price is $10.97 as of Nov 1, 2026)"
     }
   ],
   "locked": [
@@ -635,12 +642,20 @@
       "target": "website-builders"
     },
     {
-      "id": "domain-registries",
-      "name": "Domain registries",
+      "id": "registry-backend-services",
+      "name": "Registry backend services",
       "chain": "Online work",
       "naics": "518210",
       "rel": "supplier",
-      "target": "domain-registrars"
+      "target": "domain-registries"
+    },
+    {
+      "id": "web-hosting",
+      "name": "Web hosting",
+      "chain": "Online work",
+      "naics": "518210",
+      "rel": "supplier",
+      "target": "website-builders"
     },
     {
       "id": "ssl-certificate-authorities",

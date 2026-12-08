@@ -1,0 +1,167 @@
+{
+  "id": "domain-registries",
+  "name": "Domain registries",
+  "chain": "Online work",
+  "stage": 1,
+  "naics": {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services"
+  },
+  "one_line": "Keeps the master list of every name under one extension, like .com. Register a domain and this is the ledger it lands in.",
+  "sells": "The wholesale right to register names under a top-level domain, sold through registrars at a fixed per-name fee",
+  "customers": "Domain registrars (GoDaddy, Namecheap, Cloudflare and peers), who resell names to the public",
+  "suppliers": "ICANN (which grants the registry contract), DNS and data-center infrastructure, registry-backend operators",
+  "revenue": {
+    "value_usd": 3000000000.0,
+    "display": "~$3B/yr (est.)",
+    "metric": "estimated global domain-registry wholesale revenue",
+    "period": "2026",
+    "basis": "illustrative estimate",
+    "confidence": "illustrative",
+    "source_url": "https://investor.verisign.com/news-releases/news-release-details/dnibcom-reports-internet-has-4116-million-domain-name",
+    "note": "Bottom-up estimate. Verisign, the largest operator, reported $1.66B revenue (FY2025). The rest of the industry's ~224M names sell at a lower blended wholesale price, adding roughly $1.0-1.5B. Only Verisign's slice is company-reported; the total is not cleanly published.",
+    "as_of_date": "2026-12-08"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "By registered names, Verisign holds about 46%; by revenue it holds far more, because its .com registry is the internet's main street and the single most valuable extension. The rest is a long tail of country-code and new-gTLD operators.",
+    "hhi_note": "Computed from the listed registered-name shares only (top 8 operators, ~70% of all names; a third-party aggregation, not registry-published). The long tail is excluded, and revenue concentration is higher still because .com commands premium pricing.",
+    "hhi": 2168
+  },
+  "econ": "A government-granted monopoly with capped prices. Each top-level domain needs one authoritative database, so ICANN grants each operator the exclusive right to run it. For .com there is no rival to undercut the price, so the U.S. government caps what Verisign may charge and how fast it may rise.",
+  "companies": [
+    {
+      "name": "Verisign",
+      "share_pct": 45.6,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": 1656600000.0,
+      "revenue_display": "$1.66B FY2025 revenue",
+      "rank": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000005/q42025earningsrelease.htm",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".com",
+        ".net",
+        ".cc",
+        ".name"
+      ],
+      "note": "Operates .com (169.8M names) and .net (12.6M) under a U.S. government and ICANN contract. Revenue is company-reported; share is by registered names."
+    },
+    {
+      "name": "DENIC",
+      "share_pct": 4.6,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".de"
+      ],
+      "note": "German country-code registry; a member cooperative, not a for-profit firm."
+    },
+    {
+      "name": "Identity Digital",
+      "share_pct": 3.9,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".info",
+        ".live",
+        ".email (250+ new gTLDs)"
+      ],
+      "note": "Largest new-gTLD operator (formerly Donuts + Afilias)."
+    },
+    {
+      "name": "CNNIC",
+      "share_pct": 3.9,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".cn",
+        ".中国"
+      ],
+      "note": "China's country-code registry."
+    },
+    {
+      "name": "XYZ Registry",
+      "share_pct": 3.2,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".xyz"
+      ],
+      "note": "New-gTLD operator built around the cheap, high-volume .xyz extension."
+    },
+    {
+      "name": "Public Interest Registry",
+      "share_pct": 3.1,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".org",
+        ".ngo",
+        ".ong"
+      ],
+      "note": "Nonprofit operator of .org."
+    },
+    {
+      "name": "GoDaddy Registry",
+      "share_pct": 3.0,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".co",
+        ".us",
+        ".biz"
+      ],
+      "note": "Registry arm (formerly Neustar's registry business); runs many ccTLDs and gTLDs on the backend."
+    },
+    {
+      "name": "Nominet",
+      "share_pct": 2.9,
+      "share_basis": "share of all registered domain names worldwide (Toyroom aggregation of ICANN/IANA data, Dec 4, 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://toyroom.ai/registry",
+      "as_of_date": "2026-12-08",
+      "teardown": null,
+      "products": [
+        ".uk"
+      ],
+      "note": "UK country-code registry; a nonprofit."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-08",
+  "products_note": "Products are each operator's flagship TLDs, checked against known registry operations as of Dec 2026. Shares are registered-name shares from the Toyroom aggregation of ICANN/IANA data (Dec 4, 2026), not registry-published figures; listed operators cover about 70% of names, with the long tail of ccTLDs and new gTLDs in 'All others'."
+}
