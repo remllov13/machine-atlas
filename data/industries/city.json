@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-07",
+  "as_of_date": "2026-12-09",
   "chains": [
     "AI stack",
     "Money",
@@ -46,7 +46,8 @@
     "website-builders",
     "domain-registrars",
     "advertising-agencies",
-    "domain-registries"
+    "domain-registries",
+    "performance-rights-orgs"
   ],
   "roads": [
     {
@@ -390,6 +391,18 @@
       "to": "domain-registrars",
       "what": "Wholesale domain names: the registry runs the authoritative database for an extension (.com, .org, .de) and sells registrations to registrars, who resell them to the public",
       "basis": "industry structure (registries sell names only through accredited registrars at a fixed wholesale fee; e.g. Verisign's .com wholesale price is $10.97 as of Nov 1, 2026)"
+    },
+    {
+      "from": "performance-rights-orgs",
+      "to": "music-publishing",
+      "what": "Performance and (outside the US) mechanical royalties collected from music users and paid through to publishers and songwriters",
+      "basis": "industry structure; music-publishing already lists collecting societies among its suppliers (CISAC member societies collect and distribute these royalties)"
+    },
+    {
+      "from": "performance-rights-orgs",
+      "to": "music-streaming",
+      "what": "Blanket licences to stream the world's songs; services pay societies for the public-performance (and, abroad, mechanical) rights in the underlying compositions",
+      "basis": "industry structure (streaming services license composition performance rights from the collecting society in each territory)"
     }
   ],
   "locked": [
@@ -538,14 +551,6 @@
       "target": "fraud-prevention"
     },
     {
-      "id": "performance-rights-orgs",
-      "name": "Collecting societies & PROs",
-      "chain": "Media",
-      "naics": "512290",
-      "rel": "supplier",
-      "target": "music-publishing"
-    },
-    {
       "id": "production-music",
       "name": "Production & royalty-free music libraries",
       "chain": "Media",
@@ -680,6 +685,22 @@
       "naics": "512110",
       "rel": "supplier",
       "target": "advertising-agencies"
+    },
+    {
+      "id": "radio-broadcasting",
+      "name": "Radio broadcasting",
+      "chain": "Media",
+      "naics": "516110",
+      "rel": "customer",
+      "target": "performance-rights-orgs"
+    },
+    {
+      "id": "background-music-services",
+      "name": "Background music services",
+      "chain": "Media",
+      "naics": "512290",
+      "rel": "customer",
+      "target": "performance-rights-orgs"
     }
   ],
   "focus": {

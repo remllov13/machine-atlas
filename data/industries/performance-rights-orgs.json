@@ -1,0 +1,138 @@
+{
+  "id": "performance-rights-orgs",
+  "name": "Music collecting societies (PROs)",
+  "chain": "Media",
+  "stage": 1,
+  "naics": {
+    "code": "512290",
+    "title": "Other Sound Recording Industries"
+  },
+  "one_line": "The toll-collectors of music rights: they collect the royalty owed every time a song is performed, broadcast or streamed, and pay it to songwriters and publishers.",
+  "sells": "Blanket licences to publicly perform, broadcast or stream a whole repertoire of songs, plus the tracking of usage and collection and payout of the resulting royalties",
+  "customers": "Anyone who plays music in public or transmits it: streaming and video services, radio and TV broadcasters, bars, shops and venues - and foreign societies that collect on one another's behalf",
+  "suppliers": "Songwriters, composers and music publishers (the members who assign the right to license their works), plus usage-reporting and data systems",
+  "revenue": {
+    "value_usd": 13630000000.0,
+    "display": "~$13.6B/yr (EUR12.59B)",
+    "metric": "global music-royalty collections by CISAC member societies",
+    "period": "2024",
+    "basis": "industry",
+    "confidence": "high",
+    "source_url": "https://www.ciamcreators.org/Newsroom/creators-news-releases/cisac-releases-global-collections-report-2025",
+    "note": "CISAC Global Collections Report 2025 (covers 2024): music was EUR12.59B of a EUR13.97B all-repertoire total (90%), collected by 228 societies in 111 countries. A later CISAC report cites a new all-repertoire record near EUR15.5B for 2025, but 2024 is used here because the per-society breakdown is complete for that year. USD figure converted at the 2024 average rate (~1.082).",
+    "as_of_date": "2026-12-09"
+  },
+  "structure": {
+    "type": "National monopolies (regulated)",
+    "why": "Globally the business looks fragmented - no single society collects even a seventh of world music royalties - but that is an illusion of adding up separate countries. Inside most countries there is exactly one society (SACEM in France, GEMA in Germany, PRS in the UK, JASRAC in Japan), a monopoly usually run as a non-profit and watched by a regulator. The United States is the rare competitive market, with ASCAP and BMI (both under federal consent decrees) plus smaller SESAC and GMR.",
+    "hhi": 622,
+    "hhi_note": "Sum of squared listed global shares, a lower bound: it excludes BMI (no public 2024 total) and the long tail of ~220 smaller societies. Global HHI badly understates real market power, because the market that matters is national - in a single-society country the home HHI is effectively 10,000."
+  },
+  "econ": "Collective licensing exists to kill transaction costs. It would be impossibly expensive for every bar, broadcaster and streaming service to find and pay each songwriter one by one, and for each songwriter to police every use of their song. A collecting society bundles millions of works into one blanket licence and monitors usage for everyone at once; because that one clearing house is cheapest when there is only one per territory, most countries end up with a single society - a natural monopoly that is then regulated or run not-for-profit to keep its pricing power in check.",
+  "companies": [
+    {
+      "name": "ASCAP",
+      "share_pct": 13.5,
+      "share_basis": "2024 collections (USD1.835B) as a share of CISAC 2024 global music collections (EUR12.59B), converted at the 2024 average rate",
+      "revenue_usd": 1835000000.0,
+      "revenue_display": "$1.835B collected (2024)",
+      "rank": null,
+      "source_url": "https://www.musicbusinessworldwide.com/ascaps-payouts-to-songwriters-and-publishers-rose-6-5-to-1-7bn-in-2024-as-membership-soared-past-1m-mark/",
+      "as_of_date": "2026-12-09",
+      "teardown": null,
+      "note": "US, non-profit, under a federal consent decree. Distributed $1.696B to members in 2024; ~10% overhead.",
+      "products": [
+        "Blanket performance licence (radio, TV, venues, digital)",
+        "Streaming & online licensing",
+        "ACE repertory lookup"
+      ]
+    },
+    {
+      "name": "SACEM",
+      "share_pct": 12.7,
+      "share_basis": "2024 collections (EUR1.60B) as a share of CISAC 2024 global music collections (EUR12.59B)",
+      "revenue_usd": 1730000000.0,
+      "revenue_display": "EUR1.60B collected (2024)",
+      "rank": null,
+      "source_url": "https://musicinafrica.net/magazine/sacem-reports-record-17b-global-collections-2024/",
+      "as_of_date": "2026-12-09",
+      "teardown": null,
+      "note": "France's society; the largest by 2024 collections. Also licenses on behalf of writers in other territories.",
+      "products": [
+        "Blanket public-performance licence",
+        "Digital & streaming licensing",
+        "Mechanical royalty collection"
+      ]
+    },
+    {
+      "name": "BMI",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.bmi.com/pdfs/YIR2024.pdf",
+      "as_of_date": "2026-12-09",
+      "teardown": null,
+      "note": "The other big US society and historically a peer of ASCAP (~$1.5-1.7B). It became a for-profit company (New Mountain Capital) in February 2024 and stopped publishing dollar totals, so no comparable 2024 share is available; it sits unquantified in 'All others'. Still under a federal consent decree.",
+      "products": [
+        "Blanket performance licence",
+        "Digital & streaming licensing"
+      ]
+    },
+    {
+      "name": "PRS for Music",
+      "share_pct": 10.8,
+      "share_basis": "2024 collections (GBP1.1515B) as a share of CISAC 2024 global music collections (EUR12.59B), converted at the 2024 average rate",
+      "revenue_usd": 1700000000.0,
+      "revenue_display": "GBP1.15B collected (2024)",
+      "rank": null,
+      "source_url": "https://en.wikipedia.org/wiki/PRS_for_Music",
+      "as_of_date": "2026-12-09",
+      "teardown": null,
+      "note": "UK society for songwriters and publishers; public-performance licensing is run jointly with PPL as PPL PRS. Collections rose to GBP1.24B in 2025.",
+      "products": [
+        "Public-performance & broadcast licences (via PPL PRS)",
+        "Online & streaming licensing",
+        "Mechanical royalties"
+      ]
+    },
+    {
+      "name": "GEMA",
+      "share_pct": 10.6,
+      "share_basis": "2024 revenue (EUR1.33B) as a share of CISAC 2024 global music collections (EUR12.59B)",
+      "revenue_usd": 1440000000.0,
+      "revenue_display": "EUR1.33B revenue (2024)",
+      "rank": null,
+      "source_url": "https://www.digitalmusicnews.com/2025/04/08/gema-2024-report/",
+      "as_of_date": "2026-12-09",
+      "teardown": null,
+      "note": "Germany's society; distributed EUR1.13B to members in 2024. Prominent in the European legal push over AI training on copyrighted songs.",
+      "products": [
+        "Public-performance & broadcast licences",
+        "Streaming & online licensing",
+        "Mechanical royalties"
+      ]
+    },
+    {
+      "name": "JASRAC",
+      "share_pct": 7.0,
+      "share_basis": "FY2024 collections (JPY144.59B) as a share of CISAC 2024 global music collections (EUR12.59B), converted at the 2024 average rate",
+      "revenue_usd": 960000000.0,
+      "revenue_display": "JPY144.6B collected (FY2024)",
+      "rank": null,
+      "source_url": "https://www.jasrac.or.jp/en/about/facts-figures/pdf/press-en-2025.pdf",
+      "as_of_date": "2026-12-09",
+      "teardown": null,
+      "note": "Japan's society (fiscal year ends March). A record year, driven by interactive/streaming transmissions.",
+      "products": [
+        "Public-performance licences",
+        "Interactive/streaming transmission licences",
+        "Broadcast & reproduction royalties"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-09",
+  "products_note": "Services listed are each society's standard collective-licensing lines, from general knowledge of how collective management works, not individually cited. Shares are each society's 2024 collections (its own annual report) converted to euros at 2024 average exchange rates and divided by CISAC's 2024 global music total (EUR12.59B); because this mixes each society's own report and a currency conversion, share confidence is medium and the comparison is approximate. BMI is a top-two society but stopped publishing totals after going private, so it is listed without a share."
+}
