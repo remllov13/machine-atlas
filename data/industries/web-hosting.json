@@ -1,0 +1,125 @@
+{
+  "id": "web-hosting",
+  "name": "Web hosting",
+  "chain": "Online work",
+  "stage": 1,
+  "naics": {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services"
+  },
+  "one_line": "Rents the server space that keeps a website online, so a small business or creator doesn't run its own machine.",
+  "sells": "Server space and managed hosting to put a website online, sold by subscription",
+  "customers": "Small businesses, solopreneurs, developers and web agencies running websites",
+  "suppliers": "Data center space, power and bandwidth, servers, hyperscale cloud, domains, and control-panel/CMS software",
+  "revenue": {
+    "value_usd": 182280000000.0,
+    "display": "~$182B/yr",
+    "metric": "global web hosting market revenue (all hosting types)",
+    "period": "2026 (estimate)",
+    "basis": "industry (research-firm estimate)",
+    "confidence": "medium",
+    "source_url": "https://www.mordorintelligence.com/industry-reports/web-hosting-market",
+    "note": "Mordor Intelligence estimate. Definitions vary widely across firms (Fortune Business Insights puts 2025 near $149B). The figure includes the public-cloud-hosting tier, which overlaps the Cloud computing industry, so read it as an order of magnitude, not a clean count of dedicated web hosts.",
+    "as_of_date": "2026-12-10"
+  },
+  "structure": {
+    "type": "Fragmented",
+    "why": "No provider hosts even 6% of the world's websites. Hundreds of hosts sell near-identical server space, so the market stays splintered; the biggest names (Newfold, GoDaddy, team.blue, Group.one) grew mainly by buying up smaller hosts.",
+    "hhi": null,
+    "hhi_note": "Shares are W3Techs' share of all websites by hosting provider (Dec 2026, via Openprovider), not a revenue partition, so they do not sum to a market and no HHI is computed. W3Techs' own top ranks are site builders (Shopify 5.5%, Wix 4.2%, Squarespace 2.5%) and Amazon (4.5%), which the atlas maps as Website builders and Cloud; the dedicated web hosts listed here each sit near 2-5%."
+  },
+  "econ": "Monopolistic competition: shared hosting is close to a commodity, so no firm has real pricing power and the market stays fragmented. Hosts compete on brand, bundles (free domain, email, a site builder) and switching costs, since moving a live site to another host is painful and locks customers in; the large players grow less by winning new customers than by rolling up smaller hosts.",
+  "companies": [
+    {
+      "name": "Hostinger",
+      "share_pct": 5.3,
+      "share_basis": "share of all websites using the provider, W3Techs, Dec 2026 (via Openprovider)",
+      "revenue_usd": 297000000.0,
+      "revenue_display": "€275.4M 2025 revenue (+51% YoY)",
+      "rank": null,
+      "source_url": "https://www.openprovider.com/blog/web-hosting-market-data",
+      "as_of_date": "2026-12-10",
+      "teardown": null,
+      "note": "Fast-growing low-cost host; €275.4M 2025 revenue, 4.6M customers (Hostinger FY2025 release).",
+      "products": [
+        "Shared & cloud hosting (hPanel)",
+        "Managed WordPress",
+        "Website builder (Horizons AI)",
+        "VPS hosting"
+      ]
+    },
+    {
+      "name": "IONOS (United Internet)",
+      "share_pct": 2.5,
+      "share_basis": "share of all websites using the provider, W3Techs, Dec 2026 (via Openprovider)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.openprovider.com/blog/web-hosting-market-data",
+      "as_of_date": "2026-12-10",
+      "teardown": null,
+      "note": "United Internet's hosting arm (IONOS Group); runs its own European data centers.",
+      "products": [
+        "Web & WordPress hosting",
+        "VPS & dedicated servers",
+        "IONOS website builder",
+        "Cloud Compute Engine"
+      ]
+    },
+    {
+      "name": "OVHcloud",
+      "share_pct": 2.3,
+      "share_basis": "share of all websites using the provider, W3Techs, Dec 2026 (via Openprovider)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.openprovider.com/blog/web-hosting-market-data",
+      "as_of_date": "2026-12-10",
+      "teardown": null,
+      "note": "French host that owns and builds its own data centers; ~€897M revenue (FY2023, latest on record checked).",
+      "products": [
+        "Web hosting",
+        "VPS",
+        "Dedicated/bare-metal servers",
+        "Public & private cloud"
+      ]
+    },
+    {
+      "name": "GoDaddy Group",
+      "share_pct": 2.3,
+      "share_basis": "share of all websites using the provider, W3Techs, Dec 2026 (via Openprovider)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.openprovider.com/blog/web-hosting-market-data",
+      "as_of_date": "2026-12-10",
+      "teardown": null,
+      "note": "Hosting is one line of a much larger domains-and-SMB-platform business.",
+      "products": [
+        "Web & WordPress hosting",
+        "cPanel & VPS hosting",
+        "Managed WordPress"
+      ]
+    },
+    {
+      "name": "Newfold Digital Group",
+      "share_pct": 2.3,
+      "share_basis": "share of all websites using the provider, W3Techs, Dec 2026 (via Openprovider)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.openprovider.com/blog/web-hosting-market-data",
+      "as_of_date": "2026-12-10",
+      "teardown": null,
+      "note": "A roll-up of many hosting brands: Bluehost, HostGator, Web.com, Network Solutions, Domain.com, Yoast.",
+      "products": [
+        "Bluehost",
+        "HostGator",
+        "Network Solutions"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-10",
+  "products_note": "Flagship hosting products as of Dec 2026, checked against each provider's site and 2026 coverage. Shares are W3Techs' share-of-websites ranking for Dec 2026 as reported by Openprovider; W3Techs' own page could not be fetched directly this run."
+}

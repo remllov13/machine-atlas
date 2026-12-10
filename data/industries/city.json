@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-09",
+  "as_of_date": "2026-12-10",
   "chains": [
     "AI stack",
     "Money",
@@ -47,7 +47,8 @@
     "domain-registrars",
     "advertising-agencies",
     "domain-registries",
-    "performance-rights-orgs"
+    "performance-rights-orgs",
+    "web-hosting"
   ],
   "roads": [
     {
@@ -403,6 +404,18 @@
       "to": "music-streaming",
       "what": "Blanket licences to stream the world's songs; services pay societies for the public-performance (and, abroad, mechanical) rights in the underlying compositions",
       "basis": "industry structure (streaming services license composition performance rights from the collecting society in each territory)"
+    },
+    {
+      "from": "cloud",
+      "to": "web-hosting",
+      "what": "Hyperscale compute, storage and bandwidth that the cloud-hosting tier and managed hosts resell or run on (independent hosts like OVHcloud, IONOS and Hetzner also run their own data centers)",
+      "basis": "industry structure (cloud and managed hosting tiers sit on hyperscale cloud; some hosts operate owned data centers)"
+    },
+    {
+      "from": "web-hosting",
+      "to": "website-builders",
+      "what": "The hosting and infrastructure layer that the big hosts' own site builders run on; GoDaddy, IONOS, Hostinger and Newfold bundle a website builder on top of their hosting",
+      "basis": "industry structure (major web hosts bundle and serve their own website builders from their hosting infrastructure)"
     }
   ],
   "locked": [
@@ -655,14 +668,6 @@
       "target": "domain-registries"
     },
     {
-      "id": "web-hosting",
-      "name": "Web hosting",
-      "chain": "Online work",
-      "naics": "518210",
-      "rel": "supplier",
-      "target": "website-builders"
-    },
-    {
       "id": "ssl-certificate-authorities",
       "name": "SSL/TLS certificate authorities",
       "chain": "Online work",
@@ -701,6 +706,22 @@
       "naics": "512290",
       "rel": "customer",
       "target": "performance-rights-orgs"
+    },
+    {
+      "id": "data-center-colocation",
+      "name": "Data center colocation",
+      "chain": "Online work",
+      "naics": "518210",
+      "rel": "supplier",
+      "target": "web-hosting"
+    },
+    {
+      "id": "control-panel-software",
+      "name": "Hosting control-panel software",
+      "chain": "Online work",
+      "naics": "513210",
+      "rel": "supplier",
+      "target": "web-hosting"
     }
   ],
   "focus": {
