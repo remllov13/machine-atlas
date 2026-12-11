@@ -48,7 +48,8 @@
     "advertising-agencies",
     "domain-registries",
     "performance-rights-orgs",
-    "web-hosting"
+    "web-hosting",
+    "ssl-certificate-authorities"
   ],
   "roads": [
     {
@@ -416,6 +417,18 @@
       "to": "website-builders",
       "what": "The hosting and infrastructure layer that the big hosts' own site builders run on; GoDaddy, IONOS, Hostinger and Newfold bundle a website builder on top of their hosting",
       "basis": "industry structure (major web hosts bundle and serve their own website builders from their hosting infrastructure)"
+    },
+    {
+      "from": "ssl-certificate-authorities",
+      "to": "website-builders",
+      "what": "The TLS certificates that site builders provision automatically for every site, so the padlock shows without the customer buying a certificate",
+      "basis": "industry structure (Wix, Squarespace and GoDaddy auto-provision Let's Encrypt or their own CA certificates for customer sites)"
+    },
+    {
+      "from": "ssl-certificate-authorities",
+      "to": "web-hosting",
+      "what": "Free and bundled TLS certificates that hosts auto-install (via Let's Encrypt/ACME or cPanel's AutoSSL) so every hosted site is encrypted",
+      "basis": "industry structure (cPanel AutoSSL and one-click SSL provision Let's Encrypt and Sectigo certificates for hosted sites)"
     }
   ],
   "locked": [
@@ -668,12 +681,12 @@
       "target": "domain-registries"
     },
     {
-      "id": "ssl-certificate-authorities",
-      "name": "SSL/TLS certificate authorities",
+      "id": "certificate-lifecycle-mgmt",
+      "name": "Certificate lifecycle management (PKI automation)",
       "chain": "Online work",
-      "naics": "518210",
-      "rel": "supplier",
-      "target": "website-builders"
+      "naics": "513210",
+      "rel": "customer",
+      "target": "ssl-certificate-authorities"
     },
     {
       "id": "marketing-research",

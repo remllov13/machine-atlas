@@ -1,0 +1,122 @@
+{
+  "id": "ssl-certificate-authorities",
+  "name": "SSL/TLS certificate authorities",
+  "chain": "Online work",
+  "stage": 1,
+  "naics": {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services"
+  },
+  "one_line": "Issue the digital certificates that let a browser trust a site and encrypt the connection — the padlock. A free nonprofit gives most of them away; the money is in proving who you are.",
+  "sells": "Trusted TLS/SSL certificates: basic domain-validated (DV) certs, higher-assurance organization- and extended-validation (OV/EV) certs, code-signing certs, and the software to manage certificates at scale.",
+  "customers": "Website owners, online stores and enterprises; hosting providers and website builders bundle certificates for their customers, and hyperscalers issue them free inside their clouds.",
+  "suppliers": "The browser and OS 'root programs' (Chrome, Apple, Microsoft, Mozilla) that decide which CAs to trust; WebTrust/ETSI audit firms; cloud and data-center infrastructure.",
+  "revenue": {
+    "value_usd": 232310000.0,
+    "display": "~$232M/yr",
+    "metric": "commercial certificate-authority market revenue",
+    "period": "2026 (estimate)",
+    "basis": "market research estimate",
+    "confidence": "low",
+    "source_url": "https://www.mordorintelligence.com/industry-reports/certificate-authority-market",
+    "note": "Paid/commercial CA market only. The usage majority (Let's Encrypt) is free and earns no certificate revenue, so revenue is tiny next to usage. SSL-certificate market estimates vary widely across research firms, hence low confidence.",
+    "as_of_date": "2026-12-11"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "By certificate usage one free nonprofit, Let's Encrypt, issues more than two-thirds of the web's certificates. By revenue it is a moderately consolidated oligopoly: five paid CAs (DigiCert, Sectigo, GoDaddy, GlobalSign, Entrust) hold an estimated 55-60% of a small commercial market.",
+    "hhi_note": "Sum of squared listed usage shares on W3Techs' market-share basis (Dec 2026), so it reflects certificate usage, not revenue. Let's Encrypt's 67.7% drives the high figure; paid-market revenue is far less concentrated (top-5 ~55-60%, Mordor Intelligence).",
+    "hhi": 5109
+  },
+  "econ": "Commoditization. Once browsers treated every basic domain-validated certificate as equally trustworthy, the certificate became a commodity whose marginal cost is near zero, so a free nonprofit could give most of them away. The surviving paid firms do not sell the certificate; they sell what the free tier will not: verified identity (OV/EV), warranties, and software to manage thousands of certificates.",
+  "companies": [
+    {
+      "name": "Let's Encrypt",
+      "share_pct": 67.7,
+      "share_basis": "SSL certificate authority market share, i.e. share of websites using a known CA (W3Techs, Dec 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://w3techs.com/technologies/overview/ssl_certificate",
+      "as_of_date": "2026-12-11",
+      "teardown": null,
+      "products": [
+        "Free automated DV certificates (ACME)",
+        "6-day short-lived certificates",
+        "IP-address certificates"
+      ],
+      "note": "Nonprofit (Internet Security Research Group); certificates are free, so it earns essentially no certificate revenue despite the largest usage share. Its 6-day and IP-address certs reached general availability in Jan 2026."
+    },
+    {
+      "name": "GlobalSign",
+      "share_pct": 22.2,
+      "share_basis": "SSL certificate authority market share, i.e. share of websites using a known CA (W3Techs, Dec 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://w3techs.com/technologies/overview/ssl_certificate",
+      "as_of_date": "2026-12-11",
+      "teardown": null,
+      "products": [
+        "OV/EV TLS certificates",
+        "Atlas high-volume CA platform",
+        "Code-signing & S/MIME certificates"
+      ],
+      "note": "Owned by GMO. On W3Techs' usage basis its share far exceeds its share of paid-market revenue."
+    },
+    {
+      "name": "Sectigo",
+      "share_pct": 4.3,
+      "share_basis": "SSL certificate authority market share, i.e. share of websites using a known CA (W3Techs, Dec 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://w3techs.com/technologies/overview/ssl_certificate",
+      "as_of_date": "2026-12-11",
+      "teardown": null,
+      "products": [
+        "OV/EV TLS certificates",
+        "Sectigo Certificate Manager (CLM)",
+        "Code-signing certificates"
+      ],
+      "note": "Formerly Comodo CA; one of the largest commercial CAs by paid certificates."
+    },
+    {
+      "name": "GoDaddy Group",
+      "share_pct": 3.5,
+      "share_basis": "SSL certificate authority market share, i.e. share of websites using a known CA (W3Techs, Dec 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://w3techs.com/technologies/overview/ssl_certificate",
+      "as_of_date": "2026-12-11",
+      "teardown": null,
+      "products": [
+        "DV/OV SSL certificates",
+        "Managed SSL",
+        "Certificates bundled with hosting and domains"
+      ],
+      "note": "Sells certificates mostly as an add-on to its domain and hosting customers."
+    },
+    {
+      "name": "DigiCert Group",
+      "share_pct": 1.6,
+      "share_basis": "SSL certificate authority market share, i.e. share of websites using a known CA (W3Techs, Dec 2026)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://w3techs.com/technologies/overview/ssl_certificate",
+      "as_of_date": "2026-12-11",
+      "teardown": null,
+      "products": [
+        "OV/EV TLS certificates",
+        "DigiCert ONE / Trust Lifecycle Manager (CLM)",
+        "Code-signing & IoT device certificates"
+      ],
+      "note": "Enterprise and high-assurance focus; small usage share but a revenue leader through enterprise PKI."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-11",
+  "products_note": "Flagship products as of Dec 2026, checked against each CA's website and 2025-2026 coverage: Let's Encrypt's 6-day and IP-address certs via letsencrypt.org (GA Jan 2026); DigiCert Trust Lifecycle Manager / DigiCert ONE via digicert.com. CLM = certificate lifecycle management."
+}
