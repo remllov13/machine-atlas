@@ -49,7 +49,8 @@
     "domain-registries",
     "performance-rights-orgs",
     "web-hosting",
-    "ssl-certificate-authorities"
+    "ssl-certificate-authorities",
+    "data-center-colocation"
   ],
   "roads": [
     {
@@ -429,6 +430,18 @@
       "to": "web-hosting",
       "what": "Free and bundled TLS certificates that hosts auto-install (via Let's Encrypt/ACME or cPanel's AutoSSL) so every hosted site is encrypted",
       "basis": "industry structure (cPanel AutoSSL and one-click SSL provision Let's Encrypt and Sectigo certificates for hosted sites)"
+    },
+    {
+      "from": "data-center-colocation",
+      "to": "web-hosting",
+      "what": "The physical data center space, power and cooling that hosts rent (rather than build) to put their servers in, plus the interconnection that links them to networks",
+      "basis": "industry structure (managed and cloud hosts place servers in colocation facilities and cross-connect to carriers there)"
+    },
+    {
+      "from": "data-center-colocation",
+      "to": "cloud",
+      "what": "Leased data center capacity that hyperscalers take rather than building every facility themselves; Synergy says hyperscale is now 42% of colocation demand",
+      "basis": "Synergy Research Q3 2026: hyperscale customers account for 42% of the worldwide colocation market"
     }
   ],
   "locked": [
@@ -721,12 +734,20 @@
       "target": "performance-rights-orgs"
     },
     {
-      "id": "data-center-colocation",
-      "name": "Data center colocation",
+      "id": "data-center-cooling",
+      "name": "Data center cooling & thermal",
       "chain": "Online work",
-      "naics": "518210",
+      "naics": "333415",
       "rel": "supplier",
-      "target": "web-hosting"
+      "target": "data-center-colocation"
+    },
+    {
+      "id": "data-center-construction",
+      "name": "Data center construction",
+      "chain": "Online work",
+      "naics": "236220",
+      "rel": "supplier",
+      "target": "data-center-colocation"
     },
     {
       "id": "control-panel-software",

@@ -1,0 +1,135 @@
+{
+  "id": "data-center-colocation",
+  "name": "Data center colocation",
+  "chain": "Online work",
+  "stage": 0,
+  "naics": {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services"
+  },
+  "one_line": "Rents physical space, power and cooling inside a data center, plus the cross-connects that let everyone in the building wire up to each other.",
+  "sells": "Rack space, power and cooling in carrier-neutral data centers, and interconnection between the tenants",
+  "customers": "Cloud and internet giants, enterprises, telecom networks, and increasingly AI and neocloud operators",
+  "suppliers": "Data center land and buildings, electricity, power and cooling equipment, networking gear",
+  "revenue": {
+    "value_usd": 67300000000.0,
+    "display": "~$67B/yr",
+    "metric": "worldwide colocation revenue, trailing 12 months",
+    "period": "through Q3 2026 (Q3 alone $20.3B, +18% YoY)",
+    "basis": "industry",
+    "confidence": "high",
+    "source_url": "https://www.srgresearch.com/articles/hyperscale-demand-pushes-quarterly-colocation-revenues-past-20-billion",
+    "note": "Synergy Research, Dec 8 2026. Covers wholesale and retail colocation together; hyperscale demand is now 42% of the market.",
+    "as_of_date": "2026-12-12"
+  },
+  "structure": {
+    "type": "Fragmented market",
+    "why": "No company holds even an eighth of the market. The three leaders — Equinix, Digital Realty and NTT — together take only about 28%; the rest is a long tail of national and regional operators, six of them at roughly 2% each and the remainder at 1% or less.",
+    "hhi_note": "Computed from the top three published shares only (Synergy, Q3 2026). With a long tail of sub-2% operators the true figure is only modestly higher. A number this low marks a highly competitive, fragmented market.",
+    "hhi": 290
+  },
+  "econ": "Network effects from interconnection: a data center hub is worth more the more networks and companies already sit inside it, because they can cross-connect to each other cheaply in the same building. That moat holds only in a few dense hubs, so away from them colocation stays a local business of land and power that regional operators keep entering — which is why the market, unlike cloud, stays fragmented.",
+  "companies": [
+    {
+      "name": "Equinix",
+      "share_pct": 12,
+      "share_basis": "share of worldwide colocation revenue incl. xScale JVs, Q3 2026 (Synergy)",
+      "revenue_usd": 10345000000.0,
+      "revenue_display": "~$10.3B FY2026E revenue",
+      "rank": null,
+      "source_url": "https://www.srgresearch.com/articles/hyperscale-demand-pushes-quarterly-colocation-revenues-past-20-billion",
+      "as_of_date": "2026-12-12",
+      "teardown": null,
+      "note": "Revenue is Equinix's own full-year 2026 company guidance ($10.325-10.365B, Oct 28 2026); almost all of it is colocation and interconnection.",
+      "products": [
+        "IBX colocation data centers",
+        "Equinix Fabric (interconnection)",
+        "xScale hyperscale data centers"
+      ]
+    },
+    {
+      "name": "Digital Realty",
+      "share_pct": 11,
+      "share_basis": "share of worldwide colocation revenue incl. JVs, Q3 2026 (Synergy)",
+      "revenue_usd": 7090000000.0,
+      "revenue_display": "~$7.1B FY2026E revenue",
+      "rank": null,
+      "source_url": "https://www.srgresearch.com/articles/hyperscale-demand-pushes-quarterly-colocation-revenues-past-20-billion",
+      "as_of_date": "2026-12-12",
+      "teardown": null,
+      "note": "Revenue is Digital Realty's own full-year 2026 outlook for total revenue excluding promote income ($7.05-7.125B, Oct 29 2026).",
+      "products": [
+        "PlatformDIGITAL",
+        "Turn-key Flex (wholesale space)",
+        "ServiceFabric interconnection"
+      ]
+    },
+    {
+      "name": "NTT",
+      "share_pct": 5,
+      "share_basis": "share of worldwide colocation revenue, Q3 2026 (Synergy)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.srgresearch.com/articles/hyperscale-demand-pushes-quarterly-colocation-revenues-past-20-billion",
+      "as_of_date": "2026-12-12",
+      "teardown": null,
+      "note": "NTT Global Data Centers, part of Japan's NTT; no standalone colocation revenue figure in sources checked.",
+      "products": [
+        "Global Data Centers colocation",
+        "Hyperscale data center campuses"
+      ]
+    },
+    {
+      "name": "DigitalBridge",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.srgresearch.com/articles/equinix-digital-realty-and-ntt-control-30-of-the-growing-worldwide-colocation-market",
+      "as_of_date": "2026-12-12",
+      "teardown": null,
+      "note": "An infrastructure investor whose portfolio (Vantage, Switch, DataBank) is a major operator by capacity; Synergy names the group among the leaders but does not publish its individual 2026 share.",
+      "products": [
+        "Vantage Data Centers",
+        "Switch",
+        "DataBank"
+      ]
+    },
+    {
+      "name": "CyrusOne",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.srgresearch.com/articles/equinix-digital-realty-and-ntt-control-30-of-the-growing-worldwide-colocation-market",
+      "as_of_date": "2026-12-12",
+      "teardown": null,
+      "note": "A large US-based wholesale operator (private, owned by KKR and GIP); Synergy lists it among the followers without a published 2026 share.",
+      "products": [
+        "Wholesale and hyperscale data centers"
+      ]
+    },
+    {
+      "name": "GDS Holdings",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.srgresearch.com/articles/equinix-digital-realty-and-ntt-control-30-of-the-growing-worldwide-colocation-market",
+      "as_of_date": "2026-12-12",
+      "teardown": null,
+      "note": "One of the largest Chinese operators (with China Telecom and VNET); Synergy groups the Chinese operators together without publishing GDS's individual 2026 share.",
+      "products": [
+        "China data centers",
+        "International (DayOne) data centers"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-12",
+  "products_note": "Flagship products as of Dec 2026, checked against each company's site and 2026 investor materials. Shares are Synergy Research's worldwide colocation shares for Q3 2026; only the top three have published individual shares, so the rest are listed without one and the map draws the large unlisted remainder as 'All others'."
+}
