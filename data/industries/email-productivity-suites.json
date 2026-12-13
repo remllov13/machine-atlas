@@ -1,0 +1,121 @@
+{
+  "id": "email-productivity-suites",
+  "name": "Business email & productivity suites",
+  "chain": "Online work",
+  "stage": 2,
+  "naics": {
+    "code": "513210",
+    "title": "Software Publishers"
+  },
+  "one_line": "The email, documents and chat that nearly every laptop worker signs into each morning, sold as one subscription per seat.",
+  "sells": "Hosted business email, calendars, documents, storage, chat and meetings, bundled and priced per user per month",
+  "customers": "Businesses, schools and governments of every size, and the solo freelancers and sellers who run on a paid mailbox",
+  "suppliers": "Cloud compute and storage, data centers, and the vendors' own software engineering",
+  "revenue": {
+    "value_usd": 55720000000.0,
+    "display": "~$56B/yr",
+    "metric": "worldwide office productivity software market (incl. email, collaboration, documents and related services)",
+    "period": "2026",
+    "basis": "industry (commercial research estimate)",
+    "confidence": "medium",
+    "source_url": "https://www.thebusinessresearchcompany.com/report/office-productivity-software-market-report",
+    "note": "Commercial-research estimate (TBRC, Sept 2026). Its definition spans email, collaboration, document, spreadsheet and presentation software plus related services, so it is broader than office apps alone; forecast to $81.8B by 2030 at ~10% a year.",
+    "as_of_date": "2026-12-13"
+  },
+  "structure": {
+    "type": "Duopoly",
+    "why": "Two suites anchor the market. Microsoft leads on paid business seats and revenue (450M+ Microsoft 365 commercial seats); Google leads on raw company and domain counts, lifted by free Gmail and SMB sign-ups (3B+ users, 11M+ paying businesses). A long tail of regional and niche suites (Zoho, Kingsoft's WPS, Apple iWork, Yandex) holds the rest.",
+    "hhi_note": "Not computed. The one metric with both leaders from a single source (Enlyft company counts) badly understates Microsoft's revenue lead, and no public source gives comparable revenue shares across every player.",
+    "hhi": null
+  },
+  "econ": "Switching costs and bundling: once a company's email, files and logins live inside one suite, moving is slow and risky, so the two leaders fold ever more tools (chat, storage, security, meetings) into a single subscription and keep customers who rarely leave.",
+  "companies": [
+    {
+      "name": "Microsoft 365",
+      "share_pct": 31,
+      "share_basis": "share of companies with the product installed, Enlyft 'Office Productivity' category, Sept 2026 (via makerstations.io)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.makerstations.io/office-suite-market-share-microsoft-365-vs-google-workspace",
+      "as_of_date": "2026-12-13",
+      "teardown": "microsoft",
+      "note": "Teardown covers all of Microsoft; productivity (Microsoft 365) is one of its two largest segments. Microsoft reports 450M+ paid commercial seats (FY26).",
+      "products": [
+        "Outlook / Exchange email",
+        "Teams",
+        "Word, Excel, PowerPoint",
+        "SharePoint & OneDrive"
+      ]
+    },
+    {
+      "name": "Google Workspace",
+      "share_pct": 29,
+      "share_basis": "share of companies with the product installed, Enlyft 'Office Productivity' category, Sept 2026 (via makerstations.io)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.makerstations.io/office-suite-market-share-microsoft-365-vs-google-workspace",
+      "as_of_date": "2026-12-13",
+      "teardown": null,
+      "note": "Part of Google Cloud. Google reports 3B+ users and 11M+ paying Workspace businesses (Dec 2025). By 6sense's domain-based count Google leads with ~73-76% to Microsoft's ~14-16%, because it counts free and SMB Gmail/Workspace domains.",
+      "products": [
+        "Gmail",
+        "Google Docs, Sheets, Slides",
+        "Google Drive",
+        "Google Meet"
+      ]
+    },
+    {
+      "name": "Zoho Workplace",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.thebusinessresearchcompany.com/report/office-productivity-software-market-report",
+      "as_of_date": "2026-12-13",
+      "teardown": null,
+      "note": "The largest challenger outside the two leaders; privately held and bootstrapped, strong with SMBs and in India.",
+      "products": [
+        "Zoho Mail",
+        "Writer, Sheet, Show",
+        "Cliq chat"
+      ]
+    },
+    {
+      "name": "WPS Office (Kingsoft)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.thebusinessresearchcompany.com/report/office-productivity-software-market-report",
+      "as_of_date": "2026-12-13",
+      "teardown": null,
+      "note": "Kingsoft's WPS Office; dominant in China with hundreds of millions of monthly users, reads and writes Microsoft file formats.",
+      "products": [
+        "WPS Writer, Spreadsheets, Presentation"
+      ]
+    },
+    {
+      "name": "Apple iWork",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.thebusinessresearchcompany.com/report/office-productivity-software-market-report",
+      "as_of_date": "2026-12-13",
+      "teardown": null,
+      "note": "Free with Apple devices and iCloud; a consumer complement rather than a per-seat business suite.",
+      "products": [
+        "Pages, Numbers, Keynote",
+        "iCloud Mail"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-13",
+  "products_note": "Flagship products as of Dec 2026, checked against each vendor's current product pages and recent coverage; the two leaders' lines are their headline apps, the tail players' are their core suite."
+}

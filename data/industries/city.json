@@ -50,7 +50,8 @@
     "performance-rights-orgs",
     "web-hosting",
     "ssl-certificate-authorities",
-    "data-center-colocation"
+    "data-center-colocation",
+    "email-productivity-suites"
   ],
   "roads": [
     {
@@ -442,6 +443,18 @@
       "to": "cloud",
       "what": "Leased data center capacity that hyperscalers take rather than building every facility themselves; Synergy says hyperscale is now 42% of colocation demand",
       "basis": "Synergy Research Q3 2026: hyperscale customers account for 42% of the worldwide colocation market"
+    },
+    {
+      "from": "email-productivity-suites",
+      "to": "website-builders",
+      "what": "Business email (Microsoft 365, Google Workspace) that website builders bundle and resell with a domain or site plan, so a new site comes with a professional mailbox",
+      "basis": "industry structure (Wix, Squarespace and GoDaddy resell Microsoft 365 or Google Workspace email with their plans)"
+    },
+    {
+      "from": "email-productivity-suites",
+      "to": "domain-registrars",
+      "what": "Business email sold alongside a domain name, the classic 'buy a domain, add a mailbox' upsell",
+      "basis": "industry structure (registrars like GoDaddy and IONOS resell Microsoft 365 and Google Workspace email with domain registrations)"
     }
   ],
   "locked": [
@@ -678,14 +691,6 @@
       "target": "identity-verification"
     },
     {
-      "id": "email-productivity-suites",
-      "name": "Business email & productivity suites",
-      "chain": "Online work",
-      "naics": "513210",
-      "rel": "supplier",
-      "target": "website-builders"
-    },
-    {
       "id": "registry-backend-services",
       "name": "Registry backend services",
       "chain": "Online work",
@@ -756,6 +761,22 @@
       "naics": "513210",
       "rel": "supplier",
       "target": "web-hosting"
+    },
+    {
+      "id": "email-security",
+      "name": "Email security & anti-phishing",
+      "chain": "Online work",
+      "naics": "513210",
+      "rel": "customer",
+      "target": "email-productivity-suites"
+    },
+    {
+      "id": "managed-it-services",
+      "name": "Managed IT services (MSPs)",
+      "chain": "Online work",
+      "naics": "541512",
+      "rel": "customer",
+      "target": "email-productivity-suites"
     }
   ],
   "focus": {
