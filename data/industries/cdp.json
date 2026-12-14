@@ -1,0 +1,162 @@
+{
+  "id": "cdp",
+  "name": "Customer data platforms (CDP)",
+  "chain": "Media",
+  "stage": 0,
+  "naics": {
+    "code": "513210",
+    "title": "Software Publishers"
+  },
+  "one_line": "Pulls a company's scattered customer data into one profile, then feeds it to the tools that market, advertise and sell.",
+  "sells": "Unified customer profiles and audience segments, piped out to marketing, advertising and analytics tools",
+  "customers": "Marketing and data teams at retailers, media, banks and consumer brands",
+  "suppliers": "Cloud compute and data warehouses, identity and consumer data, the apps that generate customer events",
+  "revenue": {
+    "value_usd": 8200000000.0,
+    "display": "~$8.2B/yr",
+    "metric": "worldwide CDP software market revenue",
+    "period": "2025 (Grand View Research)",
+    "basis": "industry (market-research estimate)",
+    "confidence": "medium",
+    "source_url": "https://www.grandviewresearch.com/industry-analysis/customer-data-platform-market",
+    "note": "Grand View values the market at $8.2B in 2025 and estimates $10.4B in 2026, growing ~27.8% a year to $58.4B by 2033. A research-firm estimate, not a filing; figures vary between research houses.",
+    "as_of_date": "2026-12-14"
+  },
+  "structure": {
+    "type": "Fragmented (monopolistic competition)",
+    "why": "No firm dominates. The big marketing-suite vendors (Salesforce, Oracle, Adobe) fold a CDP into their broader clouds, while best-of-breed independents (Twilio Segment, Tealium, Treasure Data, Hightouch) compete on specialization. Gartner's 2026 quadrant evaluated only 11 vendors and dropped several for failing its revenue and customer thresholds.",
+    "hhi_note": "No comparable public vendor revenue shares. Most CDP revenue sits inside larger suites and is not broken out, and Gartner ranks vendors by position, not share, so an HHI cannot be computed honestly.",
+    "hhi": null
+  },
+  "econ": "Bundling and switching costs. Once a company routes all its customer data into one platform, moving is expensive (data gravity), so vendors compete on lock-in. The large marketing-suite firms bundle a CDP into their wider clouds to defend the bigger sale, which squeezes the standalone specialists.",
+  "rank_basis": "grouped by Gartner's Magic Quadrant for Customer Data Platforms, Feb 2026 (Leaders, then Challengers, then Visionaries, then Niche Players), not an ability-to-execute order; within Leaders, led by Salesforce. Gartner publishes no vendor market shares, and CDP revenue is rarely disclosed on its own.",
+  "rank_short": "Gartner MQ position",
+  "companies": [
+    {
+      "name": "Salesforce",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 1,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Leader. Reported 141% year-over-year growth in paying Data 360 customers in fiscal Q3 2026.",
+      "products": [
+        "Data Cloud (Data 360)"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 2,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Leader, up from Visionary in 2025.",
+      "products": [
+        "Oracle Unity CDP"
+      ]
+    },
+    {
+      "name": "Hightouch",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Leader, a new entrant. Sells a composable CDP that runs on the customer's own data warehouse.",
+      "products": [
+        "Composable CDP",
+        "AI Decisioning"
+      ]
+    },
+    {
+      "name": "Uniphore (ActionIQ)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Leader, a new entrant via Uniphore's acquisition of ActionIQ.",
+      "products": [
+        "ActionIQ CDP"
+      ]
+    },
+    {
+      "name": "Tealium",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Challenger, down from Leader in 2025. Independent, tag-management roots.",
+      "products": [
+        "AudienceStream CDP",
+        "Tealium iQ tag management"
+      ]
+    },
+    {
+      "name": "Treasure Data",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 6,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Challenger, down from Leader in 2025. Independent enterprise CDP.",
+      "products": [
+        "Treasure Data CDP"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 7,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner's only Visionary in 2026. CDP sits inside Adobe Experience Platform.",
+      "products": [
+        "Adobe Real-Time CDP",
+        "Adobe Experience Platform"
+      ]
+    },
+    {
+      "name": "Twilio",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 8,
+      "source_url": "https://www.cxtoday.com/customer-analytics-intelligence/gartner-magic-quadrant-cdp-2026/",
+      "as_of_date": "2026-12-14",
+      "teardown": null,
+      "note": "Gartner Niche Player. Segment is the developer-first CDP; others in the Niche tier include Amperity and BlueConic.",
+      "products": [
+        "Twilio Segment"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-14",
+  "products_note": "CDP product lines current as of Dec 2026, checked against the Gartner Feb 2026 Magic Quadrant coverage and each vendor's positioning; individual product names are not separately cited. Vendor shares are not published, so companies are listed by Gartner quadrant position rather than market share."
+}

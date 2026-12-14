@@ -51,7 +51,8 @@
     "web-hosting",
     "ssl-certificate-authorities",
     "data-center-colocation",
-    "email-productivity-suites"
+    "email-productivity-suites",
+    "cdp"
   ],
   "roads": [
     {
@@ -455,6 +456,18 @@
       "to": "domain-registrars",
       "what": "Business email sold alongside a domain name, the classic 'buy a domain, add a mailbox' upsell",
       "basis": "industry structure (registrars like GoDaddy and IONOS resell Microsoft 365 and Google Workspace email with domain registrations)"
+    },
+    {
+      "from": "cloud",
+      "to": "cdp",
+      "what": "Compute and storage that CDPs run on to ingest and resolve billions of customer events",
+      "basis": "industry structure (CDPs run ingestion and identity resolution on cloud infrastructure; composable CDPs query the customer's own cloud warehouse)"
+    },
+    {
+      "from": "cdp",
+      "to": "email-infrastructure",
+      "what": "Unified customer profiles and audience segments that email and SMS tools target and personalize against",
+      "basis": "industry structure (marketing platforms activate CDP audiences; e.g. Salesforce Data Cloud feeds Marketing Cloud)"
     }
   ],
   "locked": [
@@ -635,14 +648,6 @@
       "target": "parcel-carriers"
     },
     {
-      "id": "cdp",
-      "name": "Customer data platforms (CDP)",
-      "chain": "Media",
-      "naics": "513210",
-      "rel": "supplier",
-      "target": "email-infrastructure"
-    },
-    {
       "id": "mobile-carriers",
       "name": "Mobile network operators",
       "chain": "Media",
@@ -777,6 +782,14 @@
       "naics": "541512",
       "rel": "customer",
       "target": "email-productivity-suites"
+    },
+    {
+      "id": "data-warehouses",
+      "name": "Cloud data warehouses",
+      "chain": "AI stack",
+      "naics": "513210",
+      "rel": "supplier",
+      "target": "cdp"
     }
   ],
   "focus": {
