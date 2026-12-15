@@ -1,0 +1,159 @@
+{
+  "id": "warehouse-automation",
+  "name": "Warehouse automation",
+  "chain": "Online work",
+  "stage": 1,
+  "naics": {
+    "code": "333924",
+    "title": "Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing"
+  },
+  "one_line": "Builds the cranes, conveyors, robots and software that move goods through a warehouse so people don't have to carry them.",
+  "sells": "Automated storage and retrieval systems, conveyors, sortation, mobile robots and the software that runs them, usually as an engineered, installed system",
+  "customers": "E-commerce and 3PL fulfillment operators, parcel carriers, grocers, retailers and manufacturers",
+  "suppliers": "Industrial robots and motors, steel racking, sensors and machine vision, control software, electronics",
+  "revenue": {
+    "value_usd": 27000000000.0,
+    "display": "~$27B (2025 est.)",
+    "metric": "global warehouse automation market revenue",
+    "period": "2025 estimate",
+    "basis": "industry estimate (back-calculated from a forecast)",
+    "confidence": "illustrative",
+    "source_url": "https://manufacturing.asia/manufacturing/in-focus/warehouse-automation-market-hit-55b-2030",
+    "note": "LogisticsIQ forecasts the market reaches $55B by 2030 at a 15% CAGR (2024-2030). No current-year dollar figure was directly sourced; ~$27B is that $55B discounted back to 2025 at the stated 15% rate.",
+    "as_of_date": "2026-12-15"
+  },
+  "structure": {
+    "type": "Fragmented",
+    "why": "Dozens of integrators and robotics vendors compete. The largest, Daifuku, is the world's biggest material-handling company but still holds only a modest slice of a market split across cranes, conveyors, sortation, mobile robots and software. Most installations are custom-engineered to a building, so buyers choose on fit, not a single dominant supplier.",
+    "hhi": null,
+    "hhi_note": "Shares not computed: vendors report different scopes (Daifuku's total spans semiconductor, airport and warehouse automation; KION's figure is its Supply Chain Solutions segment), so a comparable share basis isn't available. Ranked by latest full-year systems revenue instead."
+  },
+  "econ": "Derived demand and capital-for-labor substitution: warehouses buy automation when order volumes and wages rise faster than they can staff up, so orders swing with the e-commerce cycle. Because most installations are custom-engineered to a building, buyers choose on fit rather than a single dominant supplier, and the market stays split among many integrators.",
+  "rank_basis": "latest full fiscal-year revenue from material-handling / warehouse-automation systems (company filings); scopes vary, see notes",
+  "rank_short": "systems revenue",
+  "companies": [
+    {
+      "name": "Daifuku",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 4400000000.0,
+      "revenue_display": "¥660.7B FY2025 (~$4.4B)",
+      "rank": 1,
+      "source_url": "https://www.daifuku.com/ir/assets/profile2026_en.pdf",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "World's largest material-handling company (FY2025 = calendar 2025). Total net sales span warehouse, semiconductor-fab, airport and other automation, so not all is warehouse; USD approximate at ~¥150/USD.",
+      "products": [
+        "AS/RS (automated storage & retrieval)",
+        "Sorting & conveyor systems",
+        "Clean-room & semiconductor fab automation",
+        "Airport baggage handling"
+      ]
+    },
+    {
+      "name": "Dematic (KION Group)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 3000000000.0,
+      "revenue_display": "~€2.7B/yr (H1 2025 €1.37B external x2)",
+      "rank": 2,
+      "source_url": "https://reports.kiongroup.com/2025/ir/2/interim-management-report/financial-position-and-financial-performance/business-situation-and-financial-performance-of-the-kion-group/revenue.html",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "Dematic is KION's Supply Chain Solutions segment; figure is H1 2025 external revenue (€1,369.9M) annualized, USD approximate.",
+      "products": [
+        "Multishuttle AS/RS",
+        "Automated sortation & conveyor",
+        "Dematic iQ software (WMS/WES)"
+      ]
+    },
+    {
+      "name": "Symbotic",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 2247000000.0,
+      "revenue_display": "$2.25B FY2025",
+      "rank": 3,
+      "source_url": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2025-results",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "Fiscal year ended Sept 27, 2025; US-focused, systems built largely for Walmart.",
+      "products": [
+        "Symbotic System (AI robotic case handling)",
+        "SymBot autonomous robots",
+        "BreakPack & palletizing"
+      ]
+    },
+    {
+      "name": "AutoStore",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 538600000.0,
+      "revenue_display": "$538.6M FY2025 (down 10.4%)",
+      "rank": 4,
+      "source_url": "https://www.autostoresystem.com/investors/reports-presentations",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "Cube-storage AS/RS specialist; full-year 2025 revenue USD 538.6M vs 601.4M in 2024 (Q4 2025 report).",
+      "products": [
+        "Cube storage AS/RS (grid + bins)",
+        "R5 Pro & B1 robots",
+        "Ports (CarouselAO, FusionPort)"
+      ]
+    },
+    {
+      "name": "Honeywell Intelligrated",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.honeywell.com/us/en/products/productivity/warehouse-automation",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "Major US integrator; warehouse-automation revenue not broken out within Honeywell, so not ranked.",
+      "products": [
+        "Automated conveyor & sortation",
+        "Robotic palletizing/depalletizing",
+        "Momentum WES software"
+      ]
+    },
+    {
+      "name": "Vanderlande (Toyota Industries)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.vanderlande.com/warehousing/",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "Owned by Toyota Industries; strong in airport baggage and parcel as well as warehousing. Revenue not separately disclosed, so not ranked.",
+      "products": [
+        "ADAPTO shuttle AS/RS",
+        "FASTPICK goods-to-person",
+        "Parcel & baggage sortation"
+      ]
+    },
+    {
+      "name": "SSI Schaefer",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.ssi-schaefer.com/en-us/products/picking/automated-storage-retrieval-systems",
+      "as_of_date": "2026-12-15",
+      "teardown": null,
+      "note": "Privately held German integrator; revenue not publicly broken out, so not ranked.",
+      "products": [
+        "AS/RS & shuttle systems",
+        "Automated conveyor & picking",
+        "WAMAS software"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-15",
+  "products_note": "Flagship product lines as of Dec 2026, from each company's own site and recent coverage. Revenue figures are from each company's latest full-year filing (Daifuku FY2025, Symbotic FY2025, AutoStore FY2025) or interim report (KION H1 2025, annualized); scopes differ, so companies are ranked only where a comparable systems-revenue figure was available."
+}
