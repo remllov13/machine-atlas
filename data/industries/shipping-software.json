@@ -1,0 +1,147 @@
+{
+  "id": "shipping-software",
+  "name": "Multi-carrier shipping software",
+  "chain": "Online work",
+  "stage": 2,
+  "naics": {
+    "code": "513210",
+    "title": "Software Publishers"
+  },
+  "one_line": "The label-printing layer online sellers live in: software that rate-shops across carriers, buys discounted postage and prints shipping labels.",
+  "sells": "Software to compare carrier rates, buy discounted postage and print shipping labels (web app and API), plus tracking, address validation and returns",
+  "customers": "Online sellers and marketplace merchants, plus 3PLs and fulfillment operators",
+  "suppliers": "Parcel carriers (USPS, UPS, FedEx, DHL), label printers, address and insurance data",
+  "revenue": {
+    "value_usd": 2930000000.0,
+    "display": "~$2.9B/yr",
+    "metric": "parcel management and multi-carrier shipping software market",
+    "period": "2026 (estimate)",
+    "basis": "research-firm estimate",
+    "confidence": "medium",
+    "source_url": "https://www.mordorintelligence.com/industry-reports/parcel-management-and-multi-carrier-shipping-software-market",
+    "note": "Mordor Intelligence's proprietary estimate (USD 2.93B for 2026; USD 2.63B in 2025), forecast to ~$4.98B by 2031 at ~11% CAGR. One research firm's number, not a primary filing; the firm rates concentration 'medium' and the supplier base 'moderately fragmented'.",
+    "as_of_date": "2026-12-16"
+  },
+  "structure": {
+    "type": "Monopolistic competition",
+    "why": "Many differentiated vendors compete on interface, carrier mix and price: web apps vs APIs, SMB vs enterprise, US vs Europe, paid SaaS vs free. One large group, ShipStation Global, leads the SMB segment after the June 2026 WWEX-Auctane merger, but no vendor dominates the whole market.",
+    "hhi": null,
+    "hhi_note": "Per-vendor market shares are not published, so HHI cannot be computed. Mordor Intelligence rates the market 'moderately fragmented' with 'medium' concentration."
+  },
+  "econ": "Buying power in numbers: a lone small seller cannot negotiate carrier discounts, so these tools pool many sellers' parcels to earn the 'commercial' postage rates carriers reserve for high-volume shippers, then charge a subscription or take a cut. Because the carriage itself is a commodity, vendors compete on software, and once a seller's labels, saved addresses and store integrations live in one tool, switching is costly.",
+  "rank_basis": "overall reach: customers served and annual parcel volume, from company statements and analyst estimates (not one comparable market-share source)",
+  "rank_short": "overall reach",
+  "companies": [
+    {
+      "name": "ShipStation Global",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 1,
+      "source_url": "https://www.thomabravo.com/press-releases/wwex-group-and-auctane-complete-merger-creating-leading-logistics-provider-shipstation-global",
+      "as_of_date": "2026-12-16",
+      "teardown": null,
+      "products": [
+        "ShipStation",
+        "Stamps.com",
+        "ShipEngine API",
+        "Packlink / Metapack"
+      ],
+      "note": "Formed June 1, 2026 by the WWEX Group-Auctane merger, backed by Thoma Bravo. The release states it 'serves more than 3 million customers and moves over 3 billion shipments per year' and covers 350+ parcel carriers; the clear leader in SMB shipping software."
+    },
+    {
+      "name": "EasyPost",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 2,
+      "source_url": "https://sacra.com/c/easypost/",
+      "as_of_date": "2026-12-16",
+      "teardown": null,
+      "products": [
+        "Shipping API",
+        "Address verification",
+        "Parcel tracking",
+        "Shipping insurance"
+      ],
+      "note": "API-first: merchants connect once instead of integrating each carrier. 100+ carriers across 200+ countries and 'more than one billion packages annually'; Sacra estimates ~$110M revenue in 2025 and a last valuation of $1.52B (2021). Private."
+    },
+    {
+      "name": "Pitney Bowes",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://www.businesswire.com/news/home/20260217119288/en/Pitney-Bowes-Discloses-Financial-Results-for-Fourth-Quarter-and-Full-Year-2025-and-Issues-CEO-Letter",
+      "as_of_date": "2026-12-16",
+      "teardown": null,
+      "products": [
+        "SendPro",
+        "Shipping 360",
+        "Postage meters",
+        "Shipping APIs"
+      ],
+      "note": "Public (NYSE: PBI); the listed incumbent. Its SendTech Solutions segment booked $1,256M in FY2025, but that spans physical and digital mailing and shipping (meters, supplies, financing), so it overstates the shipping-software line alone."
+    },
+    {
+      "name": "Shippo",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://en.wikipedia.org/wiki/Shippo_(company)",
+      "as_of_date": "2026-12-16",
+      "teardown": null,
+      "products": [
+        "Shippo web app",
+        "Shipping API",
+        "Rate comparison",
+        "Returns & tracking"
+      ],
+      "note": "Independent (San Francisco; legal name Popout, Inc.). Reportedly ~100,000 businesses use it; connects major carriers and store platforms (Shopify, eBay, Amazon, Etsy) via web app and API."
+    },
+    {
+      "name": "Sendcloud",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": "https://www.sendcloud.com/",
+      "as_of_date": "2026-12-16",
+      "teardown": null,
+      "products": [
+        "Sendcloud shipping platform",
+        "Checkout delivery options",
+        "Returns portal",
+        "Tracking"
+      ],
+      "note": "Europe's leading e-commerce shipping platform by its own description (Eindhoven, Netherlands); multi-carrier across European couriers. Private; a per-vendor share is not published."
+    },
+    {
+      "name": "Pirate Ship",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 6,
+      "source_url": "https://www.pirateship.com/",
+      "as_of_date": "2026-12-16",
+      "teardown": null,
+      "products": [
+        "Free label buying (no monthly fee)",
+        "USPS commercial rates",
+        "UPS rates",
+        "Batch labels"
+      ],
+      "note": "Free US web tool that earns on carrier economics rather than a subscription; popular with small and occasional sellers. Private; user count not published."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-16",
+  "products_note": "Flagship products as of Dec 2026, checked against each vendor's site and 2026 coverage (ShipStation Global's brands from the June 2026 Thoma Bravo merger release). Every vendor is private except Pitney Bowes; relative ranks are editorial, blending company-stated reach with analyst estimates, because per-vendor market shares are not published."
+}

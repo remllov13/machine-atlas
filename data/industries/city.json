@@ -53,7 +53,8 @@
     "data-center-colocation",
     "email-productivity-suites",
     "cdp",
-    "warehouse-automation"
+    "warehouse-automation",
+    "shipping-software"
   ],
   "roads": [
     {
@@ -481,6 +482,18 @@
       "to": "parcel-carriers",
       "what": "High-speed parcel sortation systems that carriers install in hubs to sort packages for delivery",
       "basis": "industry structure (parcel carriers are among the largest buyers of automated cross-belt and tilt-tray sortation)"
+    },
+    {
+      "from": "parcel-carriers",
+      "to": "shipping-software",
+      "what": "Carrier capacity and postage (USPS, UPS, FedEx, DHL) that the software buys at pooled 'commercial' rates and resells to sellers as ready-to-print labels",
+      "basis": "industry structure (multi-carrier tools aggregate sellers' volume to access discounted carrier rates and resell postage)"
+    },
+    {
+      "from": "shipping-software",
+      "to": "e-commerce-platforms",
+      "what": "Rate-shopping and discounted multi-carrier label buying that online stores plug into their shipping workflow (e.g. ShipStation or Shippo alongside Shopify, or built-in store shipping)",
+      "basis": "industry structure (sellers on hosted stores run fulfillment through multi-carrier shipping tools; platforms integrate or bundle them)"
     }
   ],
   "locked": [
@@ -661,14 +674,6 @@
       "target": "music-streaming"
     },
     {
-      "id": "shipping-software",
-      "name": "Multi-carrier shipping software",
-      "chain": "Online work",
-      "naics": "513210",
-      "rel": "customer",
-      "target": "parcel-carriers"
-    },
-    {
       "id": "mobile-carriers",
       "name": "Mobile network operators",
       "chain": "Media",
@@ -811,6 +816,22 @@
       "naics": "513210",
       "rel": "supplier",
       "target": "cdp"
+    },
+    {
+      "id": "shipping-insurance",
+      "name": "Parcel & shipping insurance",
+      "chain": "Online work",
+      "naics": "524126",
+      "rel": "supplier",
+      "target": "shipping-software"
+    },
+    {
+      "id": "label-printers",
+      "name": "Label printers & shipping hardware",
+      "chain": "Online work",
+      "naics": "334118",
+      "rel": "supplier",
+      "target": "shipping-software"
     }
   ],
   "focus": {
