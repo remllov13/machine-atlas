@@ -1,0 +1,167 @@
+{
+  "id": "industrial-robotics",
+  "name": "Industrial robots & robotic arms",
+  "chain": "Online work",
+  "stage": 0,
+  "naics": {
+    "code": "333249",
+    "title": "Other Industrial Machinery Manufacturing"
+  },
+  "one_line": "Builds the programmable arms that weld, assemble, and move things on factory and warehouse floors. The muscle that replaces hands on the line.",
+  "sells": "Programmable robot arms and collaborative robots (cobots), plus their controllers and programming software",
+  "customers": "Carmakers, electronics and metal factories, and warehouse-automation integrators who build robots into picking and sortation systems",
+  "suppliers": "Servo motors and drives, precision reducers (harmonic and cycloidal gears), machine-vision sensors, motion controllers and chips, cast and machined metal",
+  "revenue": {
+    "value_usd": null,
+    "display": "542,076 robots installed in 2024; 4.66M in service worldwide",
+    "metric": "new industrial-robot installations (units) and operational stock",
+    "period": "2024 calendar year",
+    "basis": "units counted by the International Federation of Robotics (IFR)",
+    "confidence": "reported",
+    "source_url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+    "note": "IFR counts units, not dollars. A dollar market size depends on where the line is drawn: Statista Market Insights puts robot-arm sales near $10B for 2025, while figures that add systems integration run several times higher. Interact Analysis reported that global industrial-robot revenue fell 5.8% in 2024.",
+    "as_of_date": "2026-12-17"
+  },
+  "structure": {
+    "type": "Fragmented",
+    "why": "No single maker holds more than about an eighth of the market by value, and the familiar names together hold roughly two-thirds; the rest is a long tail of regional and specialist builders, led by a fast-growing cohort of Chinese makers. The market is less concentrated than the 'big four' reputation suggests.",
+    "hhi_note": "HHI from the eight listed shares (Statista Market Insights, by value, 2023). It omits the fragmented ~33% held by others, so true concentration is even lower than this number.",
+    "hhi": 655
+  },
+  "econ": "Capital-labor substitution: an industrial robot is capital a firm buys to do work a person would otherwise be paid to do. A factory adds robots when the cost of a robot per task falls below the wage for that task, which is why adoption rises fastest where labor is scarce or costly, and why robot use is tracked as a density per worker.",
+  "companies": [
+    {
+      "name": "ABB",
+      "share_pct": 13,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "Swiss-Swedish; robotics unit being carved out as a standalone company.",
+      "products": [
+        "IRB industrial robot arms",
+        "YuMi collaborative robots",
+        "OmniCore controllers"
+      ]
+    },
+    {
+      "name": "Epson",
+      "share_pct": 13,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "Long-time leader in small SCARA assembly robots for electronics.",
+      "products": [
+        "SCARA robots (G-series)",
+        "6-axis C-series robots"
+      ]
+    },
+    {
+      "name": "FANUC",
+      "share_pct": 11,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "Japanese; also a leader in CNC factory controls, which pulls robot sales.",
+      "products": [
+        "LR Mate and M-series robot arms",
+        "CRX collaborative robots",
+        "CNC controllers"
+      ]
+    },
+    {
+      "name": "Kawasaki Heavy Industries",
+      "share_pct": 8,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "One of the oldest robot makers; strong in automotive and painting.",
+      "products": [
+        "R-series robot arms",
+        "duAro dual-arm cobot"
+      ]
+    },
+    {
+      "name": "Yaskawa",
+      "share_pct": 8,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "Japanese; sells the Motoman arms plus the servo motors many rivals use.",
+      "products": [
+        "Motoman GP-series robot arms",
+        "HC-series collaborative robots"
+      ]
+    },
+    {
+      "name": "KUKA",
+      "share_pct": 6,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "German; owned by China's Midea since 2016. Heavy in automotive body shops.",
+      "products": [
+        "KR Quantec and KR Agilus robot arms",
+        "LBR iiwa collaborative robot"
+      ]
+    },
+    {
+      "name": "Denso",
+      "share_pct": 4,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "Toyota-group supplier; focuses on small, fast assembly robots.",
+      "products": [
+        "VS and VP-series compact robots",
+        "COBOTTA cobot"
+      ]
+    },
+    {
+      "name": "Universal Robots",
+      "share_pct": 4,
+      "share_basis": "share of global industrial-robot market by value, 2023 (Statista Market Insights)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.visualcapitalist.com/the-worlds-top-industrial-robotics-companies-by-market-share/",
+      "as_of_date": "2026-12-17",
+      "teardown": null,
+      "note": "Danish; owned by Teradyne. Created and leads the collaborative-robot segment.",
+      "products": [
+        "UR e-Series cobots (UR5e, UR10e)",
+        "UR20 and UR30 heavy cobots"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-17",
+  "products_note": "Flagship robot lines as of Dec 2026, from general knowledge of each maker's current catalog (e.g. ABB IRB/YuMi, FANUC CRX, Universal Robots e-Series); long-standing lines, not individually cited."
+}

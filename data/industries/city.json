@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-10",
+  "as_of_date": "2026-12-17",
   "chains": [
     "AI stack",
     "Money",
@@ -54,7 +54,8 @@
     "email-productivity-suites",
     "cdp",
     "warehouse-automation",
-    "shipping-software"
+    "shipping-software",
+    "industrial-robotics"
   ],
   "roads": [
     {
@@ -169,7 +170,7 @@
       "from": "cloud",
       "to": "ai-labs",
       "what": "Rented compute",
-      "basis": "company filings and disclosed deals (Anthropic–AWS, OpenAI–Azure/CoreWeave)"
+      "basis": "company filings and disclosed deals (Anthropic\u2013AWS, OpenAI\u2013Azure/CoreWeave)"
     },
     {
       "from": "card-networks",
@@ -211,7 +212,7 @@
       "from": "ai-labs",
       "to": "developer-tools",
       "what": "Frontier models behind AI coding assistants",
-      "basis": "GitHub Copilot and Cursor build on OpenAI/Anthropic frontier models (2025–2026 coverage)"
+      "basis": "GitHub Copilot and Cursor build on OpenAI/Anthropic frontier models (2025\u20132026 coverage)"
     },
     {
       "from": "cloud",
@@ -494,6 +495,12 @@
       "to": "e-commerce-platforms",
       "what": "Rate-shopping and discounted multi-carrier label buying that online stores plug into their shipping workflow (e.g. ShipStation or Shippo alongside Shopify, or built-in store shipping)",
       "basis": "industry structure (sellers on hosted stores run fulfillment through multi-carrier shipping tools; platforms integrate or bundle them)"
+    },
+    {
+      "from": "industrial-robotics",
+      "to": "warehouse-automation",
+      "what": "Robot arms and mobile robots that warehouse-automation integrators build into picking, packing and palletizing cells (e.g. the arms inside a piece-picking station)",
+      "basis": "industry structure (integrators like Dematic and Symbotic buy arms from ABB, FANUC, KUKA and others and wrap them in material-handling systems)"
     }
   ],
   "locked": [
@@ -648,14 +655,6 @@
       "naics": "512230",
       "rel": "supplier",
       "target": "video-platforms"
-    },
-    {
-      "id": "industrial-robotics",
-      "name": "Industrial robots & robotic arms",
-      "chain": "Online work",
-      "naics": "333249",
-      "rel": "supplier",
-      "target": "warehouse-automation"
     },
     {
       "id": "machine-vision",
@@ -832,6 +831,22 @@
       "naics": "334118",
       "rel": "supplier",
       "target": "shipping-software"
+    },
+    {
+      "id": "precision-reducers",
+      "name": "Precision reducers (robot gears)",
+      "chain": "Online work",
+      "naics": "333612",
+      "rel": "supplier",
+      "target": "industrial-robotics"
+    },
+    {
+      "id": "servo-motors",
+      "name": "Servo motors & drives",
+      "chain": "Online work",
+      "naics": "335312",
+      "rel": "supplier",
+      "target": "industrial-robotics"
     }
   ],
   "focus": {
