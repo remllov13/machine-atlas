@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-17",
+  "as_of_date": "2026-12-18",
   "chains": [
     "AI stack",
     "Money",
@@ -55,7 +55,8 @@
     "cdp",
     "warehouse-automation",
     "shipping-software",
-    "industrial-robotics"
+    "industrial-robotics",
+    "audiobooks"
   ],
   "roads": [
     {
@@ -170,7 +171,7 @@
       "from": "cloud",
       "to": "ai-labs",
       "what": "Rented compute",
-      "basis": "company filings and disclosed deals (Anthropic\u2013AWS, OpenAI\u2013Azure/CoreWeave)"
+      "basis": "company filings and disclosed deals (Anthropic–AWS, OpenAI–Azure/CoreWeave)"
     },
     {
       "from": "card-networks",
@@ -212,7 +213,7 @@
       "from": "ai-labs",
       "to": "developer-tools",
       "what": "Frontier models behind AI coding assistants",
-      "basis": "GitHub Copilot and Cursor build on OpenAI/Anthropic frontier models (2025\u20132026 coverage)"
+      "basis": "GitHub Copilot and Cursor build on OpenAI/Anthropic frontier models (2025–2026 coverage)"
     },
     {
       "from": "cloud",
@@ -501,6 +502,12 @@
       "to": "warehouse-automation",
       "what": "Robot arms and mobile robots that warehouse-automation integrators build into picking, packing and palletizing cells (e.g. the arms inside a piece-picking station)",
       "basis": "industry structure (integrators like Dematic and Symbotic buy arms from ABB, FANUC, KUKA and others and wrap them in material-handling systems)"
+    },
+    {
+      "from": "audiobooks",
+      "to": "music-streaming",
+      "what": "Audiobooks bundled into music apps: Spotify Premium includes ~15 hours of audiobook listening a month and sells Audiobooks+ add-ons on top",
+      "basis": "company disclosures (Spotify audiobook plans, Dec 2026)"
     }
   ],
   "locked": [
@@ -663,14 +670,6 @@
       "naics": "334519",
       "rel": "supplier",
       "target": "warehouse-automation"
-    },
-    {
-      "id": "audiobooks",
-      "name": "Audiobooks & spoken-word",
-      "chain": "Media",
-      "naics": "512290",
-      "rel": "supplier",
-      "target": "music-streaming"
     },
     {
       "id": "mobile-carriers",
@@ -847,6 +846,22 @@
       "naics": "335312",
       "rel": "supplier",
       "target": "industrial-robotics"
+    },
+    {
+      "id": "book-publishing",
+      "name": "Book publishing",
+      "chain": "Media",
+      "naics": "513130",
+      "rel": "supplier",
+      "target": "audiobooks"
+    },
+    {
+      "id": "audiobook-narration",
+      "name": "Audiobook narration & voice acting",
+      "chain": "Media",
+      "naics": "711510",
+      "rel": "supplier",
+      "target": "audiobooks"
     }
   ],
   "focus": {

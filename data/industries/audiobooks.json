@@ -1,0 +1,140 @@
+{
+  "id": "audiobooks",
+  "name": "Audiobooks",
+  "chain": "Media",
+  "stage": 2,
+  "naics": {
+    "code": "512290",
+    "title": "Other Sound Recording Industries"
+  },
+  "one_line": "Records books and spoken-word works and sells the listening, by credit, subscription, or bundled into a music app.",
+  "sells": "Audiobooks and spoken-word recordings, sold one at a time, by monthly credit, or by subscription, plus listening hours bundled into music apps",
+  "customers": "Listeners (direct, by credit or subscription), and music-streaming apps that bundle audiobooks for their subscribers",
+  "suppliers": "Book publishers (who license audio rights), authors and narrators, voiceover and recording studios, and increasingly AI text-to-speech",
+  "revenue": {
+    "value_usd": 2430000000.0,
+    "display": "~$2.4B/yr (US)",
+    "metric": "US audiobook sales revenue",
+    "period": "2025 full year (+9% over 2024)",
+    "basis": "industry",
+    "confidence": "high",
+    "source_url": "https://www.infodocket.com/2026/06/05/audio-publishers-association-reports-audiobook-sales-jump-9-to-2-43-billion/",
+    "note": "Audio Publishers Association annual Sales Survey, conducted by Toluna, reported June 2026. US only; the global audiobook market is several times larger (Grand View Research put 2024 global revenue near $8.7B). Publishers reported 750,000+ active titles in 2025 (up 43%); AI-narrated titles were just 0.03% of 2025 sales.",
+    "as_of_date": "2026-12-18"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "Audible, owned by Amazon, is widely estimated to take roughly two-thirds of US audiobook spending, and it also runs ACX, the main pipeline through which independent authors and narrators get their books produced and sold. Spotify is the fast-growing challenger; Apple and Google round out the large platforms.",
+    "hhi_note": "Not computed: platforms do not disclose shares on a comparable basis (same measure, same source, same period). Per-company shares are left null and the companies are ranked by estimated size instead. The most consistently cited single figure is Audible at about 63% of the US market (attributed to Statista by secondary sources), which platforms do not officially confirm.",
+    "hhi": null
+  },
+  "econ": "Monopsony and platform gatekeeping. One firm that is both the largest store and the main production pipeline can set the terms on both sides at once: through ACX, Audible is the dominant buyer of independent audiobook production and the dominant seller to listeners, which shapes the royalty rates narrators and authors accept and the prices and bundles listeners are offered.",
+  "rank_basis": "estimated US audiobook market size; platforms do not publish comparable shares, so the order reflects widely-cited industry estimates (Audible ~63% per Statista via secondary sources; Spotify and Apple next) and 2025-2026 coverage",
+  "rank_short": "est. US size",
+  "companies": [
+    {
+      "name": "Audible (Amazon)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 1,
+      "source_url": "https://www.audible.com/",
+      "as_of_date": "2026-12-18",
+      "teardown": null,
+      "products": [
+        "Audible Premium Plus (monthly credits)",
+        "Audible Plus (included catalog)",
+        "ACX (self-publishing & royalty platform)",
+        "Audible Originals"
+      ],
+      "note": "The clear market leader and most-cited at roughly 63% of US audiobook spending (Statista, as reported by secondary sources; not officially confirmed). ACX makes Audible both the main retailer and the main production pipeline for independent titles."
+    },
+    {
+      "name": "Spotify",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 2,
+      "source_url": "https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/",
+      "as_of_date": "2026-12-18",
+      "teardown": null,
+      "products": [
+        "15 hrs/month of audiobooks in Premium",
+        "Audiobooks+ add-on (15- and 30-hour tiers)",
+        "Unlimited Listening Catalog (~10,000 titles)",
+        "Catalog of 350,000+ titles"
+      ],
+      "note": "Fast-growing challenger. Launched audiobooks in 2022 and expanded the add-on globally through 2026; on Dec 15, 2026 added a 30-hour tier and an unlimited-listening catalog. Prices were not disclosed in that announcement."
+    },
+    {
+      "name": "Apple Books",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://www.apple.com/apple-books/",
+      "as_of_date": "2026-12-18",
+      "teardown": null,
+      "products": [
+        "Audiobook store (buy per title)",
+        "Apple-narrated (AI digital narration) audiobooks"
+      ],
+      "note": "Sells audiobooks a la carte inside the Books app rather than by subscription; an early mover on AI 'digital narration' for independent titles."
+    },
+    {
+      "name": "Google Play Books",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://play.google.com/books",
+      "as_of_date": "2026-12-18",
+      "teardown": null,
+      "products": [
+        "Audiobook store (buy per title, no subscription)",
+        "Auto-narrated (AI) audiobooks"
+      ],
+      "note": "A la carte store built into Android and the Play ecosystem; offers AI auto-narration to publishers."
+    },
+    {
+      "name": "Kobo (Rakuten)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": "https://www.kobo.com/audiobooks",
+      "as_of_date": "2026-12-18",
+      "teardown": null,
+      "products": [
+        "Kobo Audiobooks subscription (one credit/month)",
+        "Kobo e-reader & app ecosystem"
+      ],
+      "note": "Rakuten's reading platform; the US audiobook partner behind Walmart's store. Strong outside the US, smaller share within it."
+    },
+    {
+      "name": "Libro.fm",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 6,
+      "source_url": "https://libro.fm/",
+      "as_of_date": "2026-12-18",
+      "teardown": null,
+      "products": [
+        "Monthly membership (one credit/month)",
+        "A la carte audiobooks",
+        "Local-bookstore revenue share"
+      ],
+      "note": "The independent-bookstore alternative to Audible: listeners pick a partner bookstore that shares in each sale. Small share but a notable counterweight to the dominant platform."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-18",
+  "products_note": "Flagship products as of December 2026. Spotify's audiobook plans checked against its Dec 15, 2026 announcement (Spotify newsroom, via 9to5mac); Audible, Apple Books, Google Play Books, Kobo and Libro.fm products are current lines from each platform's own site and recent coverage. Library apps (Libby/OverDrive, Hoopla) are a large listening channel but license rather than sell to consumers, so they are not listed as retail players."
+}
