@@ -1,0 +1,172 @@
+{
+  "id": "online-marketplaces",
+  "name": "Online marketplaces",
+  "chain": "Online work",
+  "stage": 3,
+  "naics": {
+    "code": "454110",
+    "title": "Electronic Shopping and Mail-Order Houses"
+  },
+  "one_line": "The venues where independent sellers reach buyers. List your product, the marketplace brings the traffic and takes a cut of the sale.",
+  "sells": "Access to a built-in audience of buyers, plus payments, fraud screening, delivery and ads, in exchange for a commission (take rate) on each sale",
+  "customers": "Independent sellers and brands, and the shoppers they are matched with",
+  "suppliers": "Payment processors, parcel carriers and fulfillment, fraud-prevention tools, cloud hosting",
+  "revenue": {
+    "value_usd": 4000000000000.0,
+    "display": "~$4T GMV/yr",
+    "metric": "combined gross merchandise value (GMV) of the leading global marketplaces, 2025",
+    "period": "2025",
+    "basis": "industry (GMV, bottom-up)",
+    "confidence": "medium",
+    "source_url": "https://www.marketplacepulse.com/articles/amazon-gmv-surpassed-800-billion-in-2025",
+    "note": "GMV is the value of goods sold through the platforms, not the marketplaces' own fee revenue, which is a fraction of it (typically ~10-20% of GMV). Western platforms report their figures; the Chinese platforms (Alibaba, Pinduoduo, Douyin, JD) do not report GMV, so their numbers are third-party estimates that vary by source. The total is a bottom-up sum, so it mixes reported and estimated figures.",
+    "as_of_date": "2026-12-19"
+  },
+  "structure": {
+    "type": "Fragmented (regional champions)",
+    "why": "No single marketplace dominates globally: Alibaba is the largest but holds well under a third of worldwide GMV. Instead each large region is led by one or two platforms, Alibaba, Pinduoduo, Douyin and JD in China, Amazon across North America and much of Europe, Mercado Libre in Latin America, Coupang in South Korea.",
+    "hhi_note": "Shares not computed. Chinese platforms do not report GMV and figures across sources are not measured the same way, so companies are ranked by estimated 2025 GMV rather than given comparable shares.",
+    "hhi": null
+  },
+  "econ": "Two-sided markets with network effects: buyers go where the sellers are and sellers go where the buyers are, so the largest marketplace keeps pulling ahead. But those network effects are mostly local, which is why the market has regional champions rather than one global winner.",
+  "rank_basis": "marketplace GMV, 2025 (Western platforms from company reports; Chinese platforms from third-party estimates, which vary by source)",
+  "rank_short": "GMV",
+  "companies": [
+    {
+      "name": "Alibaba (Taobao + Tmall)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "~$1.15T+ 2025 GMV (est.)",
+      "rank": 1,
+      "source_url": null,
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "The world's largest marketplace group by GMV. Alibaba stopped reporting GMV in 2020, so the figure is a widely cited third-party estimate (illustrative) and varies by source.",
+      "products": [
+        "Taobao",
+        "Tmall",
+        "AliExpress"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 830000000000.0,
+      "revenue_display": "$830B 2025 GMV (3P sellers $575B, 69%)",
+      "rank": 2,
+      "source_url": "https://www.marketplacepulse.com/articles/amazon-gmv-surpassed-800-billion-in-2025",
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "Marketplace Pulse estimate; Amazon does not report GMV. Third-party sellers were 69% of 2025 GMV ($575B). The aws-cloud teardown covers Amazon's cloud arm, a separate business.",
+      "products": [
+        "Amazon Marketplace",
+        "Fulfillment by Amazon (FBA)",
+        "Amazon Ads"
+      ]
+    },
+    {
+      "name": "Pinduoduo (incl. Temu)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "~$780B 2025 GMV (est.); Temu adds ~$90B",
+      "rank": 3,
+      "source_url": null,
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "Third-party estimate (illustrative); PDD does not report GMV. Temu is its international arm.",
+      "products": [
+        "Pinduoduo",
+        "Temu"
+      ]
+    },
+    {
+      "name": "Douyin (ByteDance)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "~$656B 2025 GMV (est.)",
+      "rank": 4,
+      "source_url": null,
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "Third-party estimate (illustrative); ByteDance does not report Douyin e-commerce GMV. Its international sibling is TikTok Shop.",
+      "products": [
+        "Douyin Shop",
+        "TikTok Shop"
+      ]
+    },
+    {
+      "name": "JD.com",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "~$500B 2025 GMV (est.)",
+      "rank": 5,
+      "source_url": null,
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "Third-party estimate (illustrative). JD runs a large first-party retail business alongside its marketplace, so a large share of this value is its own inventory.",
+      "products": [
+        "JD Marketplace",
+        "JD Logistics"
+      ]
+    },
+    {
+      "name": "eBay",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 79600000000.0,
+      "revenue_display": "$79.6B FY2025 GMV",
+      "rank": 6,
+      "source_url": "https://www.chargeflow.io/blog/ebay-statistics",
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "eBay's reported full-year 2025 GMV, as stated in its Q4/full-year 2025 results (reported here via Chargeflow's summary of that release).",
+      "products": [
+        "eBay Marketplace",
+        "eBay Ads",
+        "Authenticity Guarantee"
+      ]
+    },
+    {
+      "name": "Mercado Libre",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 65000000000.0,
+      "revenue_display": "~$65B 2025 GMV",
+      "rank": 7,
+      "source_url": "https://www.morningstar.com/news/business-wire/20260224265595/mercado-libre-caps-stellar-2025-performance-with-45-yoy-revenue-growth-in-q4-as-strategic-investments-accelerate-market-share-gains",
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "Latin America's largest marketplace. 2025 GMV up about 26% year over year, with 120M+ unique buyers.",
+      "products": [
+        "Marketplace",
+        "Mercado Envios",
+        "Mercado Pago"
+      ]
+    },
+    {
+      "name": "Etsy",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": "$8.3B consolidated GMS (9 mo. to Sep 2025)",
+      "rank": 8,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1370637/000137063725000098/exhibit991q32025.htm",
+      "as_of_date": "2026-12-19",
+      "teardown": null,
+      "note": "Consolidated gross merchandise sales for the nine months to Sep 30, 2025 ($8.32B); the Etsy core marketplace alone was $7.17B of that. Full-year 2025 runs higher; this is the last figure in the filing read.",
+      "products": [
+        "Etsy marketplace",
+        "Etsy Ads",
+        "Depop"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-19",
+  "products_note": "Flagship marketplace brands and seller services as of Dec 2026, checked against company sites and 2025 results coverage. Chinese platform GMV figures are third-party estimates marked illustrative; those companies do not report GMV."
+}

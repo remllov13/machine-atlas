@@ -56,7 +56,8 @@
     "warehouse-automation",
     "shipping-software",
     "industrial-robotics",
-    "audiobooks"
+    "audiobooks",
+    "online-marketplaces"
   ],
   "roads": [
     {
@@ -508,6 +509,18 @@
       "to": "music-streaming",
       "what": "Audiobooks bundled into music apps: Spotify Premium includes ~15 hours of audiobook listening a month and sells Audiobooks+ add-ons on top",
       "basis": "company disclosures (Spotify audiobook plans, Dec 2026)"
+    },
+    {
+      "from": "ecommerce-fulfillment",
+      "to": "online-marketplaces",
+      "what": "Third-party logistics that store and ship the goods sold on marketplaces, the model Amazon productized as Fulfillment by Amazon (FBA)",
+      "basis": "industry structure (marketplace sellers outsource storage and shipping to 3PLs and marketplace-run fulfillment)"
+    },
+    {
+      "from": "fraud-prevention",
+      "to": "online-marketplaces",
+      "what": "Payment-fraud and account-abuse screening marketplaces run on buyers and sellers to keep the platform trustworthy",
+      "basis": "industry structure (marketplaces are among the largest buyers of fraud-prevention tools)"
     }
   ],
   "locked": [
@@ -862,6 +875,22 @@
       "naics": "711510",
       "rel": "supplier",
       "target": "audiobooks"
+    },
+    {
+      "id": "marketplace-seller-software",
+      "name": "Marketplace seller software",
+      "chain": "Online work",
+      "naics": "513210",
+      "rel": "supplier",
+      "target": "online-marketplaces"
+    },
+    {
+      "id": "reverse-logistics",
+      "name": "Returns & reverse logistics",
+      "chain": "Online work",
+      "naics": "493110",
+      "rel": "supplier",
+      "target": "online-marketplaces"
     }
   ],
   "focus": {
