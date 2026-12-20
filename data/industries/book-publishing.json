@@ -1,0 +1,124 @@
+{
+  "id": "book-publishing",
+  "name": "Book publishing",
+  "chain": "Media",
+  "stage": 1,
+  "naics": {
+    "code": "513130",
+    "title": "Book Publishers"
+  },
+  "one_line": "Turns manuscripts into books, pays authors an advance against future sales, and sells the result in print, ebook and audio. A handful of houses print most of the bestsellers.",
+  "sells": "Published books in print, ebook and audio, and the rights to them",
+  "customers": "Readers (through bookstores and online retailers), libraries, and audiobook and film adapters",
+  "suppliers": "Authors and literary agents, editors and cover designers, book printers and paper mills",
+  "revenue": {
+    "value_usd": 21700000000.0,
+    "display": "~$21.7B/yr",
+    "metric": "US trade (consumer book) publisher revenue",
+    "period": "calendar 2025",
+    "basis": "industry",
+    "confidence": "high",
+    "source_url": "https://publishers.org/news/aap-statshot-annual-report-publishing-revenues-totaled-33-4-billion-for-calendar-year-2025/",
+    "note": "Trade (consumer) slice only. All US book publishing, including education and scholarly, was $33.4B in 2025 (AAP StatShot, estimated by Industry Insights, Inc.). The listed houses and shares are for the trade market, so trade revenue is the matching figure.",
+    "as_of_date": "2026-12-20"
+  },
+  "structure": {
+    "type": "Oligopoly",
+    "why": "Five houses \u2014 the 'Big Five' \u2014 took 83% of the slots on the national adult hardcover bestseller lists in 2025. A long tail of independent and university presses, led by Sourcebooks, shares the rest.",
+    "hhi_note": "Sum of squared shares of 2025 PW adult hardcover bestseller slots (Circana BookScan via Publishers Weekly). A concentration proxy on a bestseller-slot basis, not revenue.",
+    "hhi": 1938
+  },
+  "econ": "A tight oligopoly: five firms publish most of the bestsellers. The sharp lesson is monopsony. Publishers are the main buyers of authors' manuscripts, so when the Justice Department blocked Penguin Random House from buying Simon & Schuster in 2022, its case was that fewer buyers would mean lower advances for authors, not higher prices for readers.",
+  "companies": [
+    {
+      "name": "Penguin Random House",
+      "share_pct": 38,
+      "share_basis": "share of 2025 PW adult hardcover bestseller slots (Circana BookScan)",
+      "revenue_usd": 5760000000.0,
+      "revenue_display": "~$5.76B global 2025 revenue",
+      "rank": null,
+      "source_url": "https://www.publishersweekly.com/pw/print/20260126/99474-ranking-the-bestselling-adult-publishers.html",
+      "as_of_date": "2026-12-20",
+      "teardown": null,
+      "note": "Owned by Bertelsmann (Germany); the revenue figure (\u20ac4.981B) is global, not US-only.",
+      "products": [
+        "Knopf",
+        "Viking",
+        "Crown",
+        "Random House"
+      ]
+    },
+    {
+      "name": "Simon & Schuster",
+      "share_pct": 13,
+      "share_basis": "share of 2025 PW adult hardcover bestseller slots (Circana BookScan)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.publishersweekly.com/pw/print/20260126/99474-ranking-the-bestselling-adult-publishers.html",
+      "as_of_date": "2026-12-20",
+      "teardown": null,
+      "note": "Owned by private-equity firm KKR since 2023 ($1.62B), after the DOJ blocked Penguin Random House's purchase of it.",
+      "products": [
+        "Scribner",
+        "Atria Books",
+        "Gallery Books"
+      ]
+    },
+    {
+      "name": "Hachette Book Group",
+      "share_pct": 12,
+      "share_basis": "share of 2025 PW adult hardcover bestseller slots (Circana BookScan)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.publishersweekly.com/pw/print/20260126/99474-ranking-the-bestselling-adult-publishers.html",
+      "as_of_date": "2026-12-20",
+      "teardown": null,
+      "note": "US arm of France's Hachette Livre (Lagard\u00e8re).",
+      "products": [
+        "Little, Brown",
+        "Grand Central Publishing",
+        "Orbit"
+      ]
+    },
+    {
+      "name": "Macmillan",
+      "share_pct": 10,
+      "share_basis": "share of 2025 PW adult hardcover bestseller slots (Circana BookScan)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.publishersweekly.com/pw/print/20260126/99474-ranking-the-bestselling-adult-publishers.html",
+      "as_of_date": "2026-12-20",
+      "teardown": null,
+      "note": "Owned by Germany's Holtzbrinck.",
+      "products": [
+        "Farrar, Straus and Giroux",
+        "St. Martin's Press",
+        "Tor"
+      ]
+    },
+    {
+      "name": "HarperCollins",
+      "share_pct": 9,
+      "share_basis": "share of 2025 PW adult hardcover bestseller slots (Circana BookScan)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.publishersweekly.com/pw/print/20260126/99474-ranking-the-bestselling-adult-publishers.html",
+      "as_of_date": "2026-12-20",
+      "teardown": null,
+      "note": "Owned by News Corp.",
+      "products": [
+        "Harper",
+        "William Morrow",
+        "Harlequin",
+        "Avon"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-20",
+  "products_note": "Flagship items are each house's best-known imprints, not single titles, taken from each publisher's own imprint list (Dec 2026). Company shares are bestseller-slot shares (Circana BookScan via Publishers Weekly, 2025 adult hardcover lists), not revenue shares, so all five are measured the same way."
+}

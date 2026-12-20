@@ -57,7 +57,8 @@
     "shipping-software",
     "industrial-robotics",
     "audiobooks",
-    "online-marketplaces"
+    "online-marketplaces",
+    "book-publishing"
   ],
   "roads": [
     {
@@ -521,6 +522,18 @@
       "to": "online-marketplaces",
       "what": "Payment-fraud and account-abuse screening marketplaces run on buyers and sellers to keep the platform trustworthy",
       "basis": "industry structure (marketplaces are among the largest buyers of fraud-prevention tools)"
+    },
+    {
+      "from": "book-publishing",
+      "to": "audiobooks",
+      "what": "Publishers license the audio rights to their titles, which audiobook producers turn into narrated editions",
+      "basis": "industry structure (audiobook catalogs are built mostly from licensed print titles)"
+    },
+    {
+      "from": "book-publishing",
+      "to": "online-marketplaces",
+      "what": "Publishers sell print books and ebooks wholesale to Amazon, by far the largest book retailer",
+      "basis": "industry structure (online retail was the largest US book channel at $12.3B in 2025, AAP)"
     }
   ],
   "locked": [
@@ -861,14 +874,6 @@
       "target": "industrial-robotics"
     },
     {
-      "id": "book-publishing",
-      "name": "Book publishing",
-      "chain": "Media",
-      "naics": "513130",
-      "rel": "supplier",
-      "target": "audiobooks"
-    },
-    {
       "id": "audiobook-narration",
       "name": "Audiobook narration & voice acting",
       "chain": "Media",
@@ -891,6 +896,22 @@
       "naics": "493110",
       "rel": "supplier",
       "target": "online-marketplaces"
+    },
+    {
+      "id": "literary-agencies",
+      "name": "Literary agencies",
+      "chain": "Media",
+      "naics": "711410",
+      "rel": "supplier",
+      "target": "book-publishing"
+    },
+    {
+      "id": "book-printing",
+      "name": "Book printing",
+      "chain": "Media",
+      "naics": "323117",
+      "rel": "supplier",
+      "target": "book-publishing"
     }
   ],
   "focus": {
