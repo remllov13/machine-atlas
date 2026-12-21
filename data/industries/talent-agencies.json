@@ -1,0 +1,120 @@
+{
+  "id": "talent-agencies",
+  "name": "Talent agencies",
+  "chain": "Media",
+  "stage": 1,
+  "naics": {
+    "code": "711410",
+    "title": "Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures"
+  },
+  "one_line": "Represents talent \u2014 actors, athletes, musicians and now digital creators \u2014 and takes a cut of every deal it lands for them.",
+  "sells": "Representation: finding, negotiating and managing paid work for clients in exchange for a commission",
+  "customers": "The talent who pay commission, plus the buyers of talent \u2014 studios, brands, leagues and platforms",
+  "suppliers": "Little capital \u2014 mainly agents' relationships and time, plus office space and legal and financial services",
+  "revenue": {
+    "value_usd": 15000000000.0,
+    "display": "~$15B/yr (illustrative)",
+    "metric": "global talent, sports & creator representation revenue \u2014 rough scale anchor only",
+    "period": "2026",
+    "basis": "illustrative (no authoritative public total)",
+    "confidence": "illustrative",
+    "source_url": null,
+    "note": "There is no authoritative public figure for the size of the talent-representation business: the firms are mostly private, and the numbers that do exist (deal valuations like WME Group's $13B or CAA's $7B, or creator-campaign values) are not revenue. This ~$15B is a rough scale anchor used only to size the building; commission revenue across film/TV, music, sports and creator representation is far smaller than the $386B advertising-agencies market next door. Treat it as illustrative, not measured.",
+    "as_of_date": "2026-12-21"
+  },
+  "structure": {
+    "type": "Fragmented",
+    "why": "Thousands of agencies and management firms serve the market, but a traditional 'big three' \u2014 WME, CAA and UTA \u2014 win most of the largest film, TV, music and sports deals. Alongside them a fast-growing tier of creator-native firms represents digital talent, and in 2026 consultancies, ad groups and private equity bought a record number of them.",
+    "hhi_note": "Shares not computed: comparable market shares are not published (most firms are private and report nothing), and the metrics that do exist \u2014 deal valuations, campaign value, media billings \u2014 are not revenue, so a market-wide HHI would mislead.",
+    "hhi": null
+  },
+  "econ": "Intermediation paid on commission: the agency is a middleman that matches talent to the buyers who will pay most (studios, brands, leagues, platforms) and negotiates the deal, taking a percentage so it earns only when its client does. Because the real asset is relationships, not capital, the business is cheap to enter and stays fragmented \u2014 the opposite of the capital-heavy industries upstream.",
+  "rank_basis": "the traditional 'big three', ordered by most recent company / majority-stake valuation (WME Group ~$13B, 2024\u201325; CAA ~$7B, 2023; UTA private, undisclosed); creator-native firms are not comparably valued and are left unranked",
+  "rank_short": "agency standing",
+  "companies": [
+    {
+      "name": "WME (WME Group)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 7110000000.0,
+      "revenue_display": "$7.11B (WME Group, FY2024)",
+      "rank": 1,
+      "source_url": "https://en.wikipedia.org/wiki/WME_Group",
+      "as_of_date": "2026-12-21",
+      "teardown": null,
+      "products": [
+        "WME (talent representation)",
+        "IMG (sports & events)",
+        "160over90 (brand marketing)"
+      ],
+      "note": "The largest agency group. Silver Lake took its parent, Endeavor, private in a deal valuing the company at $13B ($27.50/share), completed March 2025, and renamed it WME Group. The $7.11B is group revenue (2024), including IMG and events, not representation alone; it also holds a majority stake in TKO (UFC, WWE)."
+    },
+    {
+      "name": "CAA (Creative Artists Agency)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 2,
+      "source_url": "https://en.wikipedia.org/wiki/Creative_Artists_Agency",
+      "as_of_date": "2026-12-21",
+      "teardown": null,
+      "products": [
+        "CAA (talent representation)",
+        "CAA Sports",
+        "ICM Partners (merged in 2022)"
+      ],
+      "note": "The other half of the traditional 'big two'. French billionaire Fran\u00e7ois-Henri Pinault's Art\u00e9mis bought a majority stake in September 2023 in a deal valued at about $7B. Private; revenue not disclosed. Absorbed rival ICM Partners in 2022 (~$750M)."
+    },
+    {
+      "name": "UTA (United Talent Agency)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://en.wikipedia.org/wiki/United_Talent_Agency",
+      "as_of_date": "2026-12-21",
+      "teardown": null,
+      "products": [
+        "UTA (talent representation)",
+        "UTA Sports",
+        "Digital creator representation"
+      ],
+      "note": "The third of the 'big three'. Private, with a strategic partnership and stake held by European investment firm EQT (deal terms not found in the sources checked). Has pushed hard into digital-creator and sports representation."
+    },
+    {
+      "name": "Night",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://en.wikipedia.org/wiki/Night_(company)",
+      "as_of_date": "2026-12-21",
+      "teardown": null,
+      "products": [
+        "Creator management (YouTube & digital talent)"
+      ],
+      "note": "Creator-native example. A talent-management company founded by Reed Duchscher that represents top YouTubers, including MrBeast \u2014 the kind of digital-first firm the big agencies are now buying or building against. Private; revenue not disclosed."
+    },
+    {
+      "name": "Whalar Group",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://hellopartner.com/creator-ma-report-2026-agency-acquisitions/",
+      "as_of_date": "2026-12-21",
+      "teardown": null,
+      "products": [
+        "Creator representation & influencer campaigns"
+      ],
+      "note": "Creator-economy agency. Accenture's Song division agreed to acquire a majority stake in 2026 (terms undisclosed; one adviser estimate put enterprise value above $500M) \u2014 one of a record ~30 creator-agency acquisitions in 2026 as consultancies and ad groups buy into the creator economy."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-21",
+  "products_note": "Flagship divisions and representation lines as of Dec 2026, from each firm's Wikipedia/company pages and 2024\u20132026 deal coverage; the agencies are private, so these are known business lines rather than audited product data."
+}

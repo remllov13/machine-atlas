@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-18",
+  "as_of_date": "2026-12-21",
   "chains": [
     "AI stack",
     "Money",
@@ -58,9 +58,22 @@
     "industrial-robotics",
     "audiobooks",
     "online-marketplaces",
-    "book-publishing"
+    "book-publishing",
+    "talent-agencies"
   ],
   "roads": [
+    {
+      "from": "talent-agencies",
+      "to": "influencer-marketing",
+      "what": "Represented creators and the deal-making that turns their audience into paid brand campaigns; agencies and management firms source the talent and negotiate the terms",
+      "basis": "industry structure (influencer and creator campaigns are increasingly booked through talent agencies and creator-management firms; the big agencies and creator-native firms like Whalar sit between brands and creators)"
+    },
+    {
+      "from": "talent-agencies",
+      "to": "podcasting",
+      "what": "Representation and deal-making for top podcast hosts \u2014 the network, platform and ad/sponsorship deals that the big agencies negotiate on their behalf",
+      "basis": "industry structure (leading podcasters are represented by WME, CAA and UTA, which negotiated the nine-figure platform and ad deals of 2024\u20132025)"
+    },
     {
       "from": "sms-messaging",
       "to": "email-infrastructure",
@@ -658,14 +671,6 @@
       "target": "online-courses"
     },
     {
-      "id": "talent-agencies",
-      "name": "Creator & talent agencies",
-      "chain": "Media",
-      "naics": "711410",
-      "rel": "supplier",
-      "target": "influencer-marketing"
-    },
-    {
       "id": "ecommerce-apps",
       "name": "E-commerce apps & themes",
       "chain": "Online work",
@@ -912,6 +917,22 @@
       "naics": "323117",
       "rel": "supplier",
       "target": "book-publishing"
+    },
+    {
+      "id": "film-tv-studios",
+      "name": "Film & TV studios",
+      "chain": "Media",
+      "naics": "512110",
+      "rel": "customer",
+      "target": "talent-agencies"
+    },
+    {
+      "id": "live-events-promotion",
+      "name": "Live events & concert promotion",
+      "chain": "Media",
+      "naics": "711310",
+      "rel": "customer",
+      "target": "talent-agencies"
     }
   ],
   "focus": {
