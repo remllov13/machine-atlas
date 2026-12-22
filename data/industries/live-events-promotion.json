@@ -1,0 +1,124 @@
+{
+  "id": "live-events-promotion",
+  "name": "Live events & concert promotion",
+  "chain": "Media",
+  "stage": 2,
+  "naics": {
+    "code": "711310",
+    "title": "Promoters of Performing Arts, Sports, and Similar Events with Facilities"
+  },
+  "one_line": "Puts on the show: a promoter pays the artist a guaranteed fee, books the venue, sells the tickets, and keeps whatever is left after the bills.",
+  "sells": "Live concerts, tours and festivals \u2014 the promoter takes the financial risk on a show in exchange for the gate, ticket fees and sponsorship",
+  "customers": "Fans who buy tickets; brands that sponsor tours and festivals",
+  "suppliers": "Touring artists and their booking agents, venues and arenas, ticketing platforms, staging/sound/lighting production",
+  "revenue": {
+    "value_usd": 37700000000.0,
+    "display": "~$38B/yr",
+    "metric": "global live music revenue (concert tickets, festivals, sponsorship)",
+    "period": "2024",
+    "basis": "research estimate",
+    "confidence": "medium",
+    "source_url": "https://musicianstoday.com/goldman-sachs-highlights-38b-live-music-boom-in-new-report/",
+    "note": "Goldman Sachs 'Music in the Air' (June 2025) estimate of global live music revenue, reported secondhand. Live Nation alone reported $25.2B in total 2025 revenue (its 10-K), but that includes Ticketmaster fees for events it does not promote, so a single firm's revenue and this market estimate are not directly comparable.",
+    "as_of_date": "2026-12-22"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "Live Nation is the clear global leader \u2014 it hosted 159 million fans across 55,000 shows in 2025 \u2014 well ahead of AEG Presents, the world's number-two promoter, and regional leaders like CTS Eventim in Europe; a long tail of independent and local promoters fills the rest.",
+    "hhi": null,
+    "hhi_note": "No HHI: promoters' market shares are not published on one comparable basis. Pollstar's global Top Promoters chart is behind a paywall, and the free figures are split by region (CTS Eventim led Europe in 2024 with 22.4M tickets sold; Live Nation was second there with 13.8M), so a single-source share table is not available."
+  },
+  "econ": "Vertical integration and market power: Live Nation promotes the tour, often owns or operates the venue, sells the ticket through Ticketmaster and may also manage the artist, so it collects a fee at every step and can steer business to its own links in the chain. Owning the whole chain is what turns a large promoter into a gatekeeper \u2014 the heart of the antitrust case the US Justice Department and dozens of states brought against the company in 2024.",
+  "rank_basis": "global concert-promotion reach (Pollstar Year-End Top Promoters 2024 and company reports); the three majors are ordered by global reach, and the two independents are leading examples of a large regional field rather than a precise 4th and 5th place",
+  "rank_short": "promoter reach",
+  "companies": [
+    {
+      "name": "Live Nation Entertainment",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 25201400000.0,
+      "revenue_display": "$25.2B total (2025)",
+      "rank": 1,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
+      "as_of_date": "2026-12-22",
+      "teardown": null,
+      "products": [
+        "Global tour promotion",
+        "Ticketmaster",
+        "Owned festivals (Lollapalooza, Bonnaroo)",
+        "Venue Nation amphitheatres & clubs"
+      ],
+      "note": "Hosted 159M fans across 55,000 shows in 2025; the Concerts segment alone made $20.9B of its $25.2B total revenue (FY2025 10-K)."
+    },
+    {
+      "name": "AEG Presents",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 2,
+      "source_url": "https://en.wikipedia.org/wiki/Anschutz_Entertainment_Group",
+      "as_of_date": "2026-12-22",
+      "teardown": null,
+      "products": [
+        "Coachella (via Goldenvoice)",
+        "British Summer Time Hyde Park",
+        "The O2, London",
+        "Global tour promotion"
+      ],
+      "note": "Live-music arm of the privately held Anschutz Entertainment Group (AEG); widely described as the world's second-largest live-music promoter. Revenue not disclosed."
+    },
+    {
+      "name": "CTS Eventim (Eventim Live)",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://news.pollstar.com/2025/02/25/promote-control-eventim-and-live-nation-dominate-landmark-year-but-many-local-promoters-also-had-a-strong-2024/",
+      "as_of_date": "2026-12-22",
+      "teardown": null,
+      "products": [
+        "Eventim Live tour promotion",
+        "Eventim ticketing platform",
+        "European festivals (Rock am Ring)"
+      ],
+      "note": "Europe's largest promoter and ticketer; led Europe in 2024 with 22.4M tickets sold ($1.5B gross, Pollstar). Smaller than Live Nation and AEG in global reach."
+    },
+    {
+      "name": "SJM Concerts",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 4,
+      "source_url": "https://news.pollstar.com/2025/02/25/promote-control-eventim-and-live-nation-dominate-landmark-year-but-many-local-promoters-also-had-a-strong-2024/",
+      "as_of_date": "2026-12-22",
+      "teardown": null,
+      "products": [
+        "Parklife festival",
+        "UK arena & stadium tour promotion"
+      ],
+      "note": "A leading UK independent promoter, named among the strong local operators in Pollstar's 2024 review. Listed as an example of the independent field, not a precise global rank."
+    },
+    {
+      "name": "FKP Scorpio",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 5,
+      "source_url": "https://news.pollstar.com/2025/02/25/promote-control-eventim-and-live-nation-dominate-landmark-year-but-many-local-promoters-also-had-a-strong-2024/",
+      "as_of_date": "2026-12-22",
+      "teardown": null,
+      "products": [
+        "European festivals (Hurricane, Southside)",
+        "Nordic & German tour promotion"
+      ],
+      "note": "A leading German/Northern-European independent promoter, named among the strong local operators in Pollstar's 2024 review. Listed as an example of the independent field, not a precise global rank."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-22",
+  "products_note": "Flagship products and services as of Dec 2026, checked against each company's FY2025 reporting and recent coverage; festival and venue names are long-standing lines verified against general knowledge, not individually cited."
+}

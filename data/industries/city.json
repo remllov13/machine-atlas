@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-21",
+  "as_of_date": "2026-12-22",
   "chains": [
     "AI stack",
     "Money",
@@ -59,7 +59,8 @@
     "audiobooks",
     "online-marketplaces",
     "book-publishing",
-    "talent-agencies"
+    "talent-agencies",
+    "live-events-promotion"
   ],
   "roads": [
     {
@@ -71,8 +72,8 @@
     {
       "from": "talent-agencies",
       "to": "podcasting",
-      "what": "Representation and deal-making for top podcast hosts \u2014 the network, platform and ad/sponsorship deals that the big agencies negotiate on their behalf",
-      "basis": "industry structure (leading podcasters are represented by WME, CAA and UTA, which negotiated the nine-figure platform and ad deals of 2024\u20132025)"
+      "what": "Representation and deal-making for top podcast hosts — the network, platform and ad/sponsorship deals that the big agencies negotiate on their behalf",
+      "basis": "industry structure (leading podcasters are represented by WME, CAA and UTA, which negotiated the nine-figure platform and ad deals of 2024–2025)"
     },
     {
       "from": "sms-messaging",
@@ -547,6 +548,18 @@
       "to": "online-marketplaces",
       "what": "Publishers sell print books and ebooks wholesale to Amazon, by far the largest book retailer",
       "basis": "industry structure (online retail was the largest US book channel at $12.3B in 2025, AAP)"
+    },
+    {
+      "from": "talent-agencies",
+      "to": "live-events-promotion",
+      "what": "Represented touring artists and the booking agents who route the tour and set the guarantee; the promoter pays the agent's artist to play and takes the risk on the show",
+      "basis": "industry structure (booking agents at CAA, WME and UTA route tours; promoters bid guarantees to put the artist on stage)"
+    },
+    {
+      "from": "performance-rights-orgs",
+      "to": "live-events-promotion",
+      "what": "Public-performance licences: promoters and venues pay the collecting societies for the live performance of songwriters' works at concerts and festivals",
+      "basis": "industry structure (PROs license live concerts and venues; live performance is a standard performance-rights revenue line)"
     }
   ],
   "locked": [
@@ -927,12 +940,20 @@
       "target": "talent-agencies"
     },
     {
-      "id": "live-events-promotion",
-      "name": "Live events & concert promotion",
+      "id": "primary-ticketing",
+      "name": "Primary ticketing",
+      "chain": "Media",
+      "naics": "561599",
+      "rel": "supplier",
+      "target": "live-events-promotion"
+    },
+    {
+      "id": "concert-venues",
+      "name": "Concert venues & arenas",
       "chain": "Media",
       "naics": "711310",
-      "rel": "customer",
-      "target": "talent-agencies"
+      "rel": "supplier",
+      "target": "live-events-promotion"
     }
   ],
   "focus": {
