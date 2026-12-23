@@ -1,6 +1,6 @@
 {
   "schema": "city/v1",
-  "as_of_date": "2026-12-22",
+  "as_of_date": "2026-12-23",
   "chains": [
     "AI stack",
     "Money",
@@ -60,7 +60,8 @@
     "online-marketplaces",
     "book-publishing",
     "talent-agencies",
-    "live-events-promotion"
+    "live-events-promotion",
+    "primary-ticketing"
   ],
   "roads": [
     {
@@ -560,6 +561,12 @@
       "to": "live-events-promotion",
       "what": "Public-performance licences: promoters and venues pay the collecting societies for the live performance of songwriters' works at concerts and festivals",
       "basis": "industry structure (PROs license live concerts and venues; live performance is a standard performance-rights revenue line)"
+    },
+    {
+      "from": "primary-ticketing",
+      "to": "live-events-promotion",
+      "what": "The platform, fee rails and onsale software that promoters and venues use to sell the first ticket; the ticketer is often bundled with the promoter (Live Nation owns Ticketmaster)",
+      "basis": "industry structure (venues and promoters contract a primary ticketer under multi-year exclusive deals; DOJ amended complaint, 2024)"
     }
   ],
   "locked": [
@@ -940,12 +947,20 @@
       "target": "talent-agencies"
     },
     {
-      "id": "primary-ticketing",
-      "name": "Primary ticketing",
+      "id": "ticket-resale",
+      "name": "Secondary ticketing (resale)",
       "chain": "Media",
       "naics": "561599",
+      "rel": "customer",
+      "target": "primary-ticketing"
+    },
+    {
+      "id": "box-office-software",
+      "name": "Box-office & ticketing software",
+      "chain": "Media",
+      "naics": "513210",
       "rel": "supplier",
-      "target": "live-events-promotion"
+      "target": "primary-ticketing"
     },
     {
       "id": "concert-venues",

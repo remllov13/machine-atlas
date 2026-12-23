@@ -1,0 +1,107 @@
+{
+  "id": "primary-ticketing",
+  "name": "Primary ticketing",
+  "chain": "Media",
+  "stage": 1,
+  "naics": {
+    "code": "561599",
+    "title": "All Other Travel Arrangement and Reservation Services"
+  },
+  "one_line": "Sells the ticket the first time, on behalf of the venue or promoter, and takes a fee on top of the face price.",
+  "sells": "The original sale of event tickets, plus the fees and software that run the onsale, for venues and promoters",
+  "customers": "Concert promoters, venues, sports teams and the fans who pay the service fee at checkout",
+  "suppliers": "Box-office and ticketing software, payment processing and card networks, SMS/email for onsale alerts, cloud hosting",
+  "revenue": {
+    "value_usd": 5000000000.0,
+    "display": "~$5B/yr (est.)",
+    "metric": "North American primary-ticketing operating revenue (fees retained by ticketers), order-of-magnitude estimate",
+    "period": "2025",
+    "basis": "illustrative (built up from disclosed firm revenue)",
+    "confidence": "illustrative",
+    "source_url": "https://news.livenationentertainment.com/news/live-nation-entertainment-full-year-and-fourth-quarter-2025-results",
+    "note": "No single market-wide fee figure is published. Ticketmaster's ticketing segment alone earned $3.08B in FY2025 (global, and it includes sports and resale fees), and it is at least eight times its nearest rival (DOJ); Eventbrite added ~$0.29B from small events; AXS and SeatGeek are private. This is an order-of-magnitude estimate of fees retained, not tickets' face value (the gross value sold runs to tens of billions: Live Nation alone reported $26B of concert ticketing GTV in 2025).",
+    "as_of_date": "2026-12-23"
+  },
+  "structure": {
+    "type": "Dominant firm",
+    "why": "Ticketmaster handles at least 80% of the face value of concert tickets sold at major US venues and is at least eight times the size of its nearest competitor; the US Justice Department sued it as a monopoly in May 2024.",
+    "hhi_note": "Only Ticketmaster has a published primary-ticketing share, so a comparable sum of squared shares can't be computed.",
+    "hhi": null
+  },
+  "econ": "Market power held in place by exclusive long-term contracts. Venues sign one ticketer for three to fourteen years, so a rival can't win the venue even with a better, cheaper product, and the leader keeps its share without competing on the fee. Because the same parent also promotes the shows and owns many of the venues, it controls the chain end to end.",
+  "companies": [
+    {
+      "name": "Ticketmaster",
+      "share_pct": 80,
+      "share_basis": "at least 80% of the face value of all concert tickets sold at major US concert venues, 2022 (DOJ amended complaint, 2024)",
+      "revenue_usd": 3081200000.0,
+      "revenue_display": "$3.08B FY2025 ticketing segment (Live Nation)",
+      "rank": 1,
+      "source_url": "https://www.justice.gov/atr/media/1377791/dl",
+      "as_of_date": "2026-12-23",
+      "teardown": null,
+      "note": "Part of Live Nation Entertainment, which also promotes the shows and operates the venues.",
+      "products": [
+        "Ticketmaster onsale",
+        "Verified Fan presale",
+        "Platinum dynamic pricing",
+        "Fan-to-fan resale"
+      ]
+    },
+    {
+      "name": "AXS",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 2,
+      "source_url": "https://www.justice.gov/atr/media/1377791/dl",
+      "as_of_date": "2026-12-23",
+      "teardown": null,
+      "note": "AEG's in-house ticketer, the second largest primary ticketer in the US but, per the DOJ, less than a fifth of Ticketmaster's size; private.",
+      "products": [
+        "AXS ticketing",
+        "AXS Mobile ID",
+        "Flash Seats resale"
+      ]
+    },
+    {
+      "name": "SeatGeek",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": 3,
+      "source_url": "https://www.justice.gov/atr/media/1377791/dl",
+      "as_of_date": "2026-12-23",
+      "teardown": null,
+      "note": "Runs both primary (SeatGeek Enterprise) and resale; trails AXS in arena primary ticketing (DOJ); private, has filed to go public.",
+      "products": [
+        "SeatGeek marketplace",
+        "SeatGeek Enterprise (primary)",
+        "Rally mobile ticketing"
+      ]
+    },
+    {
+      "name": "Eventbrite",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 291800000.0,
+      "revenue_display": "$291.8M net revenue FY2025",
+      "rank": 4,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1475115/000147511526000005/eb-20251231.htm",
+      "as_of_date": "2026-12-23",
+      "teardown": null,
+      "note": "Self-service primary ticketing for small and mid-size events (258M tickets, ~$3B gross sales in 2025), a different niche from major-venue concerts; acquired by Bending Spoons in March 2026 and now private.",
+      "products": [
+        "Eventbrite self-service ticketing",
+        "Eventbrite Ads"
+      ]
+    }
+  ],
+  "rank_basis": "relative size in US primary ticketing (DOJ amended complaint, 2022: AXS less than a fifth of Ticketmaster's size, SeatGeek trailing)",
+  "rank_short": "primary-ticketing size",
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-23",
+  "products_note": "Flagship products as of Dec 2026, checked against each company's site and 2024-2026 coverage (DOJ complaint for Ticketmaster/AXS/SeatGeek roles, Eventbrite 10-K). Secondary resale (StubHub, Vivid Seats) is a separate aftermarket, not listed here."
+}
