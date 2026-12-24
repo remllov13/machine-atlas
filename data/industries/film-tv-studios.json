@@ -1,0 +1,159 @@
+{
+  "id": "film-tv-studios",
+  "name": "Film & TV studios",
+  "chain": "Media",
+  "stage": 2,
+  "naics": {
+    "code": "512110",
+    "title": "Motion Picture and Video Production"
+  },
+  "one_line": "Finance and produce the movies and shows everyone else distributes. The hit factory behind the screens.",
+  "sells": "Films and television series, licensed or sold to cinemas, streamers and broadcasters",
+  "customers": "Cinema chains, streaming services (including the studios' own), broadcasters and, through their own platforms, viewers",
+  "suppliers": "Represented talent (actors, directors, writers), production crews and soundstages, visual-effects houses, and music rights",
+  "revenue": {
+    "value_usd": 33600000000.0,
+    "display": "~$34B/yr (theatrical)",
+    "metric": "worldwide theatrical box office, all distributors",
+    "period": "2025 (full year)",
+    "basis": "industry",
+    "confidence": "high",
+    "source_url": "https://gower.st/articles/tag/end-of-year/",
+    "note": "Worldwide ticket sales, of which studios keep roughly half as rentals. It is a clean, sourced scale marker but understates the industry: the majors now earn more from streaming, TV and licensing than from theatrical.",
+    "as_of_date": "2026-12-24"
+  },
+  "structure": {
+    "type": "Oligopoly",
+    "why": "A handful of studios take the large majority of box office, and the October 2026 Paramount purchase of Warner Bros. Discovery folded the #2 and a mid-tier major into one company, tightening the group from six majors toward five.",
+    "hhi_note": "Sum of squared parent shares of 2025 US/Canada box office, shown pro forma for the Oct 2026 Paramount-Warner merger. A lower bound: it counts only the ~91% of the market the listed studios hold.",
+    "hhi": 2049
+  },
+  "econ": "A hits business with huge fixed costs: a film or series costs about the same to make whether one person watches or a hundred million do, so the studios that can finance the most big swings and spread the flops across a portfolio pull ahead. That scale advantage, sharpened by streaming's reward for deep content libraries, is why mergers keep concentrating the business.",
+  "companies": [
+    {
+      "name": "Paramount Skydance",
+      "share_pct": 28.17,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "Warner Bros. Pictures & DC Studios",
+        "Paramount Pictures",
+        "HBO Max",
+        "CBS / Paramount+"
+      ],
+      "note": "Shown pro forma: combines the 2025 Warner Bros. and Paramount Pictures labels, merged into one company on Oct 6 2026 ($110B deal, Axios)."
+    },
+    {
+      "name": "The Walt Disney Company",
+      "share_pct": 27.74,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "Marvel Studios",
+        "Pixar",
+        "Lucasfilm (Star Wars)",
+        "20th Century Studios"
+      ],
+      "note": "Share combines the Walt Disney and 20th Century Studios labels."
+    },
+    {
+      "name": "Comcast (NBCUniversal)",
+      "share_pct": 20.53,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "Universal Pictures",
+        "Illumination",
+        "DreamWorks Animation",
+        "Focus Features"
+      ],
+      "note": "Share combines Universal Pictures and Focus Features."
+    },
+    {
+      "name": "Sony Pictures",
+      "share_pct": 6.39,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "Columbia Pictures",
+        "Sony's Spider-Man Universe",
+        "Crunchyroll (anime)",
+        "Sony Pictures Television"
+      ],
+      "note": "The only major with no streaming service of its own; it sells content to all of them."
+    },
+    {
+      "name": "Lionsgate",
+      "share_pct": 3.8,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "John Wick",
+        "The Hunger Games",
+        "Lionsgate Television"
+      ],
+      "note": "A standalone studio after separating from the Starz streaming business in 2025."
+    },
+    {
+      "name": "A24",
+      "share_pct": 2.65,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "Prestige independent films",
+        "Horror and awards titles"
+      ],
+      "note": "Independent; the prestige counterweight to the majors."
+    },
+    {
+      "name": "Amazon MGM Studios",
+      "share_pct": 1.42,
+      "share_basis": "2025 US/Canada theatrical box office, distributor gross rolled up to corporate parent (The Numbers)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://www.the-numbers.com/market/2025/distributors",
+      "as_of_date": "2026-12-24",
+      "teardown": null,
+      "products": [
+        "James Bond (007)",
+        "MGM library",
+        "Prime Video originals"
+      ],
+      "note": "Amazon's studio; it took creative control of the James Bond franchise in 2025."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-24",
+  "products_note": "Flagship labels, franchises and services as of December 2026; ownership reflects the Oct 6 2026 Paramount-Warner Bros. Discovery merger (Axios) and Amazon's 2025 control of the James Bond franchise. These are long-standing studio lines from general knowledge, not individually cited."
+}

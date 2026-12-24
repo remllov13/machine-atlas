@@ -61,7 +61,8 @@
     "book-publishing",
     "talent-agencies",
     "live-events-promotion",
-    "primary-ticketing"
+    "primary-ticketing",
+    "film-tv-studios"
   ],
   "roads": [
     {
@@ -567,6 +568,18 @@
       "to": "live-events-promotion",
       "what": "The platform, fee rails and onsale software that promoters and venues use to sell the first ticket; the ticketer is often bundled with the promoter (Live Nation owns Ticketmaster)",
       "basis": "industry structure (venues and promoters contract a primary ticketer under multi-year exclusive deals; DOJ amended complaint, 2024)"
+    },
+    {
+      "from": "talent-agencies",
+      "to": "film-tv-studios",
+      "what": "Represented actors, directors and writers, and the packaging and deals the agencies negotiate; studios are the biggest buyers of represented talent",
+      "basis": "industry structure (WME, CAA and UTA package and sell talent for studio films and series; studios were the original client the agencies served)"
+    },
+    {
+      "from": "music-publishing",
+      "to": "film-tv-studios",
+      "what": "Sync licenses: the rights to use songs and compositions in films and TV, cleared with publishers and songwriters",
+      "basis": "industry structure (studios license synchronization rights from music publishers for soundtracks and scores)"
     }
   ],
   "locked": [
@@ -939,14 +952,6 @@
       "target": "book-publishing"
     },
     {
-      "id": "film-tv-studios",
-      "name": "Film & TV studios",
-      "chain": "Media",
-      "naics": "512110",
-      "rel": "customer",
-      "target": "talent-agencies"
-    },
-    {
       "id": "ticket-resale",
       "name": "Secondary ticketing (resale)",
       "chain": "Media",
@@ -969,6 +974,22 @@
       "naics": "711310",
       "rel": "supplier",
       "target": "live-events-promotion"
+    },
+    {
+      "id": "cinema-exhibition",
+      "name": "Cinema exhibition (movie theaters)",
+      "chain": "Media",
+      "naics": "512131",
+      "rel": "customer",
+      "target": "film-tv-studios"
+    },
+    {
+      "id": "vfx-post-production",
+      "name": "VFX & post-production",
+      "chain": "Media",
+      "naics": "512191",
+      "rel": "supplier",
+      "target": "film-tv-studios"
     }
   ],
   "focus": {
