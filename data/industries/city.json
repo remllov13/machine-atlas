@@ -62,7 +62,8 @@
     "talent-agencies",
     "live-events-promotion",
     "primary-ticketing",
-    "film-tv-studios"
+    "film-tv-studios",
+    "cinema-exhibition"
   ],
   "roads": [
     {
@@ -580,6 +581,12 @@
       "to": "film-tv-studios",
       "what": "Sync licenses: the rights to use songs and compositions in films and TV, cleared with publishers and songwriters",
       "basis": "industry structure (studios license synchronization rights from music publishers for soundtracks and scores)"
+    },
+    {
+      "from": "film-tv-studios",
+      "to": "cinema-exhibition",
+      "what": "Theatrical films licensed to exhibitors, who share box-office receipts with the studio on a sliding rental scale",
+      "basis": "industry structure (studios distribute first-run films to theaters and split ticket sales, the studio's share largest in a film's opening weeks)"
     }
   ],
   "locked": [
@@ -976,20 +983,28 @@
       "target": "live-events-promotion"
     },
     {
-      "id": "cinema-exhibition",
-      "name": "Cinema exhibition (movie theaters)",
-      "chain": "Media",
-      "naics": "512131",
-      "rel": "customer",
-      "target": "film-tv-studios"
-    },
-    {
       "id": "vfx-post-production",
       "name": "VFX & post-production",
       "chain": "Media",
       "naics": "512191",
       "rel": "supplier",
       "target": "film-tv-studios"
+    },
+    {
+      "id": "premium-large-format",
+      "name": "Premium large-format cinema (IMAX, Dolby)",
+      "chain": "Media",
+      "naics": "334310",
+      "rel": "supplier",
+      "target": "cinema-exhibition"
+    },
+    {
+      "id": "cinema-advertising",
+      "name": "Cinema advertising networks",
+      "chain": "Media",
+      "naics": "512199",
+      "rel": "customer",
+      "target": "cinema-exhibition"
     }
   ],
   "focus": {

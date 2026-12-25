@@ -1,0 +1,123 @@
+{
+  "id": "cinema-exhibition",
+  "name": "Cinema exhibition",
+  "chain": "Media",
+  "stage": 3,
+  "naics": {
+    "code": "512131",
+    "title": "Motion Picture Theaters (except Drive-Ins)"
+  },
+  "one_line": "Sells seats to new movies and the popcorn to go with them — the last stop before a film reaches a paying audience.",
+  "sells": "Admission to theatrical film screenings, plus concessions and on-screen advertising",
+  "customers": "Moviegoers, and advertisers who buy the pre-show",
+  "suppliers": "Film studios (who license the movies), premium-format licensors (IMAX, Dolby), landlords and concession suppliers",
+  "revenue": {
+    "value_usd": 8870000000.0,
+    "display": "~$8.9B/yr",
+    "metric": "North American (U.S. + Canada) box office, gross ticket sales",
+    "period": "full-year 2025",
+    "basis": "industry",
+    "confidence": "high",
+    "source_url": "https://www.screendaily.com/news/north-american-box-office-hits-887bn-for-2025-up-15-on-disappointing-2024/5212390.article",
+    "note": "Gross ticket sales; exhibitors keep only about half after the film-rental split with studios. Counting concessions, advertising and other income, total U.S. exhibition revenue is roughly $22B (MMCG, 2025). Box office is still more than a fifth below the 2019 peak of ~$11.4B.",
+    "as_of_date": "2026-12-25"
+  },
+  "structure": {
+    "type": "Oligopoly with a long competitive fringe",
+    "why": "Three national chains — AMC, Regal and Cinemark — together took about 54% of 2025 box-office revenue (AMC 10-K), but they run only about 40% of the country's screens; thousands of independents and regional chains hold the rest.",
+    "hhi_note": "Computed on share of U.S. screens (Filmgrail, 2026) for the five listed chains only, so it is a lower bound. Concentration by box-office dollars is higher, because the big chains run higher-grossing locations.",
+    "hhi": 659
+  },
+  "econ": "Perishable inventory with high fixed costs: once a showing starts, an empty seat earns nothing, and the building, projector and staff cost the same whether the room is full or not. So theatres lean on concessions, where the margin is widest, and split each ticket with the studio on a sliding scale that hands the studio the larger cut in a film's opening weeks and leaves the theatre more as the run ages.",
+  "companies": [
+    {
+      "name": "AMC Theatres",
+      "share_pct": 18.1,
+      "share_basis": "share of U.S. movie screens, 2026 (Filmgrail)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://filmgrail.com/research/largest-cinema-chains/",
+      "as_of_date": "2026-12-25",
+      "teardown": null,
+      "note": "The world's largest exhibitor: 6,958 U.S. screens across 524 theatres (Filmgrail, mid-2026); its own FY2025 10-K reported 7,072 U.S. screens at year-end 2025.",
+      "products": [
+        "AMC Stubs A-List (subscription)",
+        "Dolby Cinema",
+        "IMAX at AMC",
+        "AMC Signature Recliners"
+      ]
+    },
+    {
+      "name": "Regal Cinemas",
+      "share_pct": 14.2,
+      "share_basis": "share of U.S. movie screens, 2026 (Filmgrail)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://filmgrail.com/research/largest-cinema-chains/",
+      "as_of_date": "2026-12-25",
+      "teardown": null,
+      "note": "5,448 U.S. screens across 402 theatres (Filmgrail, mid-2026). Owned by Cineworld, which exited U.S. bankruptcy in 2023.",
+      "products": [
+        "Regal Unlimited (subscription)",
+        "RPX premium large format",
+        "4DX motion seats",
+        "ScreenX"
+      ]
+    },
+    {
+      "name": "Cinemark",
+      "share_pct": 11.0,
+      "share_basis": "share of U.S. movie screens, 2026 (Filmgrail)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://filmgrail.com/research/largest-cinema-chains/",
+      "as_of_date": "2026-12-25",
+      "teardown": null,
+      "note": "4,211 U.S. screens across 301 theatres (Filmgrail, 2026). Publicly traded (NYSE: CNK); most profitable of the big three through the downturn.",
+      "products": [
+        "Cinemark Movie Club (subscription)",
+        "Cinemark XD premium screens",
+        "D-BOX motion seats"
+      ]
+    },
+    {
+      "name": "Marcus Theatres",
+      "share_pct": 2.5,
+      "share_basis": "share of U.S. movie screens, 2026 (Filmgrail)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://filmgrail.com/research/largest-cinema-chains/",
+      "as_of_date": "2026-12-25",
+      "teardown": null,
+      "note": "975 U.S. screens across 77 theatres (Filmgrail, 2026). A Midwest regional chain inside Marcus Corporation (NYSE: MCS), which also owns hotels.",
+      "products": [
+        "UltraScreen DLX large format",
+        "SuperScreen DLX",
+        "Movie Tavern dine-in"
+      ]
+    },
+    {
+      "name": "B&B Theatres",
+      "share_pct": 1.5,
+      "share_basis": "share of U.S. movie screens, 2026 (Filmgrail)",
+      "revenue_usd": null,
+      "revenue_display": null,
+      "rank": null,
+      "source_url": "https://filmgrail.com/research/largest-cinema-chains/",
+      "as_of_date": "2026-12-25",
+      "teardown": null,
+      "note": "564 U.S. screens across 57 theatres (Filmgrail, 2026). Family-owned; among the largest private U.S. circuits.",
+      "products": [
+        "Grand Screen large-format auditoriums",
+        "screenPLAY family auditoriums"
+      ]
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-25",
+  "products_note": "Flagship formats and subscription programs as of Dec 2026, from the chains' own sites and recent coverage; the premium-format and loyalty brands (A-List, Movie Club, XD, IMAX at AMC) are long-standing lines, not individually re-cited."
+}
