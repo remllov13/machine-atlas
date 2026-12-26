@@ -1,0 +1,167 @@
+{
+  "id": "data-center-construction",
+  "name": "Data center construction",
+  "chain": "Online work",
+  "stage": 0,
+  "naics": {
+    "code": "236220",
+    "title": "Commercial and Institutional Building Construction"
+  },
+  "one_line": "Designs and builds the giant halls of servers behind cloud and AI. The general contractors who pour the concrete and wire the power for the buildout.",
+  "sells": "Design, engineering and construction of data center buildings and campuses, usually under a design-build or construction-management contract",
+  "customers": "Hyperscalers (cloud and AI operators), colocation developers, and large enterprises building their own facilities",
+  "suppliers": "Electrical switchgear and transformers, backup power and UPS, cooling systems, structural steel and concrete, power-generation equipment, and skilled trades labor",
+  "revenue": {
+    "value_usd": 287500000000.0,
+    "display": "~$288B/yr",
+    "metric": "global data center construction spend",
+    "period": "2026 estimate",
+    "basis": "analyst estimate",
+    "confidence": "medium",
+    "source_url": "https://www.grandviewresearch.com/industry-analysis/data-center-construction-market",
+    "note": "Grand View Research estimate of 2026 global construction spend on data centers. Estimates vary by firm: Mordor Intelligence puts 2026 at ~$257B and Future Market Insights put 2025 at ~$239B (via OpenSpace), so treat it as a range of roughly $240-290B.",
+    "as_of_date": "2026-12-26"
+  },
+  "structure": {
+    "type": "Fragmented market",
+    "why": "Even the largest builders each hold only low-single-digit shares of a global, project-based market. Hyperscalers award work campus by campus to a rotating set of a dozen-plus qualified contractors, so no firm controls the pipeline.",
+    "hhi": null,
+    "hhi_note": "Shares aren't published on a comparable data-center-only basis. The available ENR figures are US Telecommunications-sector revenue, which mixes data centers with fiber and towers and omits non-US builders, so a reliable HHI can't be computed."
+  },
+  "econ": "Derived demand: nobody wants a data center for its own sake, so demand to build them is derived from demand for cloud and AI compute. The builders sell none of that compute, yet their order books swing with hyperscaler capital budgets, booming when compute demand surges and stalling the moment it pauses.",
+  "rank_basis": "ENR Telecommunications-sector construction revenue, 2025 (Engineering News-Record Top 400 Contractors, May 2026); ENR files data centers under Telecommunications, so figures include some fiber and tower work",
+  "rank_short": "telecom-sector revenue (ENR 2025)",
+  "companies": [
+    {
+      "name": "HITT Contracting",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 10653500000.0,
+      "revenue_display": "$10.65B telecom-sector (82% of firm revenue)",
+      "rank": 1,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Mission-critical data center construction",
+        "Hyperscale campus build-out"
+      ],
+      "note": "ENR ranks it #1 in Telecommunications; 82% of its revenue is in that sector, making it the most data-center-concentrated of the giants."
+    },
+    {
+      "name": "Turner Construction",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 9334400000.0,
+      "revenue_display": "$9.33B telecom-sector (33% of firm revenue)",
+      "rank": 2,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Construction management",
+        "Mission-critical & data center construction"
+      ],
+      "note": "A broad-line GC; data centers are about a third of its revenue, the rest buildings of every kind."
+    },
+    {
+      "name": "Holder Construction",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 8527000000.0,
+      "revenue_display": "$8.53B telecom-sector (83% of firm revenue)",
+      "rank": 3,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Hyperscale data center construction",
+        "Mission-critical facilities"
+      ],
+      "note": "Nearly a pure-play data center builder at 83% of revenue."
+    },
+    {
+      "name": "DPR Construction",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 8059400000.0,
+      "revenue_display": "$8.06B telecom-sector (57% of firm revenue)",
+      "rank": 4,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Mission-critical / data center construction",
+        "Advanced technology facilities"
+      ],
+      "note": "Also a major builder of cleanrooms and advanced-technology plants."
+    },
+    {
+      "name": "Mortenson",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 4833100000.0,
+      "revenue_display": "$4.83B telecom-sector (45% of firm revenue)",
+      "rank": 5,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Data center construction",
+        "Design-build delivery"
+      ],
+      "note": "Also large in renewable energy and sports facilities."
+    },
+    {
+      "name": "Clayco",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 4706200000.0,
+      "revenue_display": "$4.71B telecom-sector (58% of firm revenue)",
+      "rank": 6,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Design-build data center & industrial",
+        "Turnkey facilities"
+      ],
+      "note": "Design-build specialist across data centers and large industrial."
+    },
+    {
+      "name": "Whiting-Turner",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 3895800000.0,
+      "revenue_display": "$3.90B telecom-sector (27% of firm revenue)",
+      "rank": 7,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Construction management",
+        "Mission-critical facilities"
+      ],
+      "note": "A diversified GC; data centers are about a quarter of its work."
+    },
+    {
+      "name": "Fortis Construction",
+      "share_pct": null,
+      "share_basis": null,
+      "revenue_usd": 3289900000.0,
+      "revenue_display": "$3.29B telecom-sector (92% of firm revenue)",
+      "rank": 8,
+      "source_url": "https://datacentergeneralcontractors.com/top-data-center-contractors/",
+      "as_of_date": "2026-12-26",
+      "teardown": null,
+      "products": [
+        "Hyperscale data center construction",
+        "Mission-critical delivery"
+      ],
+      "note": "The most concentrated on the list at 92% of revenue in the sector."
+    }
+  ],
+  "schema": "industry/v1",
+  "as_of_date": "2026-12-26",
+  "products_note": "Services as of Dec 2026. Firm rankings and sector revenue come from trade coverage of ENR's Top 400 Contractors (2025, Telecommunications sector, under which ENR files data centers); per-firm service lines reflect each builder's established mission-critical/data-center positioning and are not individually cited. Shares are omitted because the ENR figures are US telecom-sector revenue, not comparable data-center-only shares."
+}
